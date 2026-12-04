@@ -25,15 +25,15 @@ Figure 3b–e links phyla, metabolic functions and gene symbols. The [Sankey dir
 
 The carbon, nitrogen and sulfur scripts count rows in the original panel input tables and use the shared `fun_key_genedataS7_cleaned.csv` to order the genes. The archived carbon and nitrogen plots both display “Sulfur Metabolism” in the title. The filenames and input tables identify the corresponding panels.
 
-The corrected phosphorus panel uses only `P_metabolism_phylum_gene_2098.csv` and `桑基图磷代谢-corrected.R`. Its link widths use `n_MAGs`, the number of representative MAGs in each phylum carrying the indicated marker (`phoD`, `phoA` or `pstB`). Each panel shows the top 15 phyla by its own count and groups the remaining phyla under “Others”.
+The corrected phosphorus panel uses only `P_metabolism_phylum_gene_2098.csv` and `phosphorus-corrected.R`. Its link widths use `n_MAGs`, the number of representative MAGs in each phylum carrying the indicated marker (`phoD`, `phoA` or `pstB`). Each panel shows the top 15 phyla by its own count and groups the remaining phyla under “Others”.
 
 Run these commands from the repository root with the R packages `ggplot2`, `ggsankeyfier`, `dplyr` and `RColorBrewer` installed. The carbon, nitrogen and sulfur scripts also use `readr`. Each command writes a PNG and a PDF beside the script.
 
 ```sh
-Rscript "figures/sankey/桑基图交叉最少carbon-review.R"
-Rscript "figures/sankey/桑基图交叉最少nitrogen-review.R"
-Rscript "figures/sankey/桑基图交叉最少sulfur-review.R"
-Rscript "figures/sankey/桑基图磷代谢-corrected.R"
+Rscript "figures/sankey/carbon-review.R"
+Rscript "figures/sankey/nitrogen-review.R"
+Rscript "figures/sankey/sulfur-review.R"
+Rscript "figures/sankey/phosphorus-corrected.R"
 ```
 
 ## Rebuild the functional tables from eggNOG annotations
