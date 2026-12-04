@@ -1,0 +1,33 @@
+#!/bin/bash
+#PBS -N gtdbtk_226
+#PBS -q P512
+#PBS -l nodes=1:ppn=24
+#PBS -l mem=256gb
+#PBS -l walltime=100:00:00
+#PBS -j oe
+#PBS -o /public/home/zxy/blacksoil_work/fastp/bylw/logs/gtdbtk_226_job.log
+
+set -eo pipefail
+
+source /public/home/lcy/miniconda3/etc/profile.d/conda.sh
+conda activate gtdbtk-2.6.1
+
+export GTDBTK_DATA_PATH=/data4/release226
+
+GENOME_DIR=/public/home/zxy/blacksoil_work/fastp/Refinement/drep95_1218_all/dereplicated_genomes
+OUT_DIR=/public/home/zxy/blacksoil_work/fastp/bylw/MAGs/GTDB226
+
+echo "Job开始时间: $(date)"
+echo "运行节点: $(hostname)"
+echo "MAG数量:"
+find ${GENOME_DIR} -maxdepth 1 -name "*.fa" | wc -l
+
+gtdbtk classify_wf \
+  --genome_dir ${GENOME_DIR} \
+  --out_dir ${OUT_DIR} \
+  -x fa \
+  --cpus 24 \
+  --pplacer_cpus 4 \
+  --force
+
+echo "Job结束时间: $(date)"

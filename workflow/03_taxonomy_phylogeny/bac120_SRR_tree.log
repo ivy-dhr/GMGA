@@ -1,0 +1,1935 @@
+IQ-TREE multicore version 2.3.0 COVID-edition for Linux 64-bit built Mar 14 2024
+Developed by Bui Quang Minh, James Barbetti, Nguyen Lam Tung,
+Olga Chernomor, Heiko Schmidt, Dominik Schrempf, Michael Woodhams, Ly Trong Nhan.
+
+Host:    node41 (AVX512, FMA3, 503 GB RAM)
+Command: iqtree2 -s /public/home/zxy/blacksoil_work/fastp/bylw/MAGs/GTDB226/align/SRR_only/gtdbtk.bac120.user_msa.fasta.gz -m MFP -B 1000 --bnni -alrt 1000 -T 32 --prefix bac120_SRR_tree
+Seed:    667683 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Nov 16 15:09:29 2026
+Kernel:  AVX+FMA - 32 threads (32 CPU cores detected)
+
+Reading alignment file /public/home/zxy/blacksoil_work/fastp/bylw/MAGs/GTDB226/align/SRR_only/gtdbtk.bac120.user_msa.fasta.gz ... Fasta format detected
+Reading fasta file: done in 0.264231 secs using 78.95% CPU
+Alignment most likely contains protein sequences
+Alignment has 1629 sequences with 5036 columns, 5036 distinct patterns
+5035 parsimony-informative, 1 singleton sites, 0 constant sites
+                     Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.00166068 secs using 3121% CPU
+   1  SRR10011674_bin.1     71.51%    passed     23.76%
+   2  SRR12773045_bin.1     36.50%    failed      0.00%
+   3  SRR12773047_bin.2     39.69%    failed      0.24%
+   4  SRR12773049_bin.1     44.28%    failed      1.38%
+   5  SRR12773050_bin.1     38.20%    failed      0.01%
+   6  SRR12773050_bin.3     57.88%    failed      0.08%
+   7  SRR12773050_bin.5     60.07%    passed     32.99%
+   8  SRR12773051_bin.2     47.38%    failed      1.80%
+   9  SRR12927600_bin.1     33.14%    passed      8.45%
+  10  SRR12927600_bin.2     66.08%    failed      0.27%
+  11  SRR14509986_bin.1      7.47%    failed      4.34%
+  12  SRR14509986_bin.2     50.34%    failed      0.01%
+  13  SRR14509986_bin.3     55.34%    failed      0.06%
+  14  SRR14509986_bin.4     49.54%    passed     91.27%
+  15  SRR14509986_bin.5     29.09%    failed      0.00%
+  16  SRR14509987_bin.1      6.91%    failed      0.13%
+  17  SRR14509987_bin.2     56.43%    passed     90.63%
+  18  SRR14509988_bin.2     24.50%    failed      0.00%
+  19  SRR17938968_bin.3     45.35%    failed      0.00%
+  20  SRR17938969_bin.1     41.20%    failed      0.00%
+  21  SRR17938969_bin.10    49.01%    passed      8.52%
+  22  SRR17938969_bin.6      7.86%    failed      0.65%
+  23  SRR17938969_bin.7     50.24%    failed      0.00%
+  24  SRR17938969_bin.9     44.12%    failed      0.12%
+  25  SRR17938970_bin.4     14.16%    failed      2.52%
+  26  SRR17938970_bin.6      6.87%    failed      4.12%
+  27  SRR17938970_bin.8     20.02%    failed      1.14%
+  28  SRR17938970_bin.9     29.71%    failed      0.00%
+  29  SRR17938971_bin.10    24.82%    failed      4.68%
+  30  SRR17938971_bin.11    65.71%    failed      3.08%
+  31  SRR17938971_bin.17    12.53%    failed      0.02%
+  32  SRR17938971_bin.3     63.13%    failed      0.00%
+  33  SRR17938971_bin.6     23.31%    passed      5.43%
+  34  SRR17938971_bin.8     42.93%    passed     10.01%
+  35  SRR17938972_bin.2     51.61%    failed      3.11%
+  36  SRR17938972_bin.3     12.83%    passed     49.36%
+  37  SRR17938972_bin.5     60.37%    passed     15.49%
+  38  SRR17938972_bin.6     43.84%    failed      0.00%
+  39  SRR17938973_bin.1     59.23%    failed      0.00%
+  40  SRR17938973_bin.10    53.99%    passed     39.01%
+  41  SRR17938973_bin.5     18.76%    failed      2.74%
+  42  SRR17938973_bin.7     55.46%    passed      8.21%
+  43  SRR17938974_bin.12    20.69%    failed      0.00%
+  44  SRR17938974_bin.13     7.05%    failed      0.00%
+  45  SRR17938974_bin.14    46.27%    failed      0.20%
+  46  SRR17938974_bin.17    54.05%    failed      0.31%
+  47  SRR17938974_bin.18    21.56%    failed      1.04%
+  48  SRR17938974_bin.23     3.95%    failed      0.00%
+  49  SRR17938974_bin.28    40.73%    failed      0.19%
+  50  SRR17938974_bin.29    12.91%    failed      0.00%
+  51  SRR17938974_bin.3     17.55%    failed      0.10%
+  52  SRR17938974_bin.30    31.00%    failed      0.00%
+  53  SRR17938974_bin.32    16.28%    passed      6.35%
+  54  SRR17938974_bin.33    35.96%    failed      4.59%
+  55  SRR17938974_bin.4     24.46%    passed     10.41%
+  56  SRR17938974_bin.6      8.94%    passed     19.58%
+  57  SRR17938974_bin.8     50.95%    failed      0.06%
+  58  SRR17938974_bin.9     24.42%    failed      0.07%
+  59  SRR17938979_bin.1     19.26%    failed      0.00%
+  60  SRR17938979_bin.2     61.97%    failed      0.00%
+  61  SRR17938979_bin.4     57.76%    failed      0.00%
+  62  SRR17938980_bin.2     51.31%    passed      6.08%
+  63  SRR17938980_bin.8      9.65%    failed      0.00%
+  64  SRR17938981_bin.1     48.47%    failed      0.00%
+  65  SRR17938981_bin.11    31.00%    failed      0.00%
+  66  SRR17938981_bin.12    10.72%    failed      1.83%
+  67  SRR17938981_bin.13    11.48%    failed      0.00%
+  68  SRR17938981_bin.15    20.55%    failed      0.01%
+  69  SRR17938981_bin.17    16.60%    failed      0.01%
+  70  SRR17938981_bin.19    46.78%    failed      0.04%
+  71  SRR17938981_bin.20    20.29%    failed      0.02%
+  72  SRR17938981_bin.21    13.15%    failed      0.00%
+  73  SRR17938981_bin.23     2.68%    failed      0.02%
+  74  SRR17938981_bin.25    43.69%    failed      0.00%
+  75  SRR17938981_bin.26     7.23%    failed      0.00%
+  76  SRR17938981_bin.27    11.44%    failed      0.00%
+  77  SRR17938981_bin.3     36.70%    passed     13.72%
+  78  SRR17938981_bin.33    34.21%    failed      0.00%
+  79  SRR17938981_bin.36    24.36%    failed      0.00%
+  80  SRR17938981_bin.37    39.30%    failed      0.00%
+  81  SRR17938981_bin.38    11.38%    failed      0.39%
+  82  SRR17938981_bin.41     4.41%    failed      0.00%
+  83  SRR17938981_bin.42    11.34%    failed      0.00%
+  84  SRR17938981_bin.45    27.44%    failed      0.00%
+  85  SRR17938981_bin.48     5.60%    failed      0.06%
+  86  SRR17938981_bin.49    17.14%    failed      0.00%
+  87  SRR17938981_bin.5      9.33%    failed      0.17%
+  88  SRR17938981_bin.51    19.60%    failed      0.00%
+  89  SRR17938981_bin.53    63.44%    failed      0.00%
+  90  SRR17938981_bin.54    25.08%    failed      0.00%
+  91  SRR17938981_bin.56    33.36%    failed      0.81%
+  92  SRR17938981_bin.59     5.48%    failed      0.00%
+  93  SRR17938981_bin.60    51.85%    failed      0.25%
+  94  SRR17938981_bin.61    61.60%    failed      1.62%
+  95  SRR17938981_bin.62    48.01%    failed      0.00%
+  96  SRR17938981_bin.64    52.30%    failed      0.08%
+  97  SRR17938981_bin.66    38.36%    failed      0.00%
+  98  SRR17938981_bin.67    31.22%    failed      0.00%
+  99  SRR17938981_bin.7     12.61%    failed      0.51%
+ 100  SRR17938981_bin.8     50.26%    failed      0.04%
+ 101  SRR17938982_bin.1     47.10%    failed      0.00%
+ 102  SRR17938982_bin.10    16.70%    failed      0.00%
+ 103  SRR17938982_bin.13    33.96%    passed     11.30%
+ 104  SRR17938982_bin.14    46.98%    failed      0.00%
+ 105  SRR17938982_bin.18    53.89%    failed      0.00%
+ 106  SRR17938982_bin.20    14.22%    failed      0.00%
+ 107  SRR17938982_bin.24    18.07%    failed      0.00%
+ 108  SRR17938982_bin.28    24.92%    failed      0.99%
+ 109  SRR17938982_bin.31    57.90%    failed      3.39%
+ 110  SRR17938982_bin.34    34.75%    failed      1.89%
+ 111  SRR17938982_bin.40    55.90%    passed      8.77%
+ 112  SRR17938982_bin.43    54.35%    failed      0.00%
+ 113  SRR17938982_bin.45    20.51%    failed      0.00%
+ 114  SRR17938982_bin.49    66.88%    passed     19.78%
+ 115  SRR17938982_bin.5     41.00%    failed      0.39%
+ 116  SRR17938982_bin.6     37.49%    failed      0.01%
+ 117  SRR18573377_bin.11    48.15%    passed      7.08%
+ 118  SRR18573377_bin.15     2.44%    failed      0.00%
+ 119  SRR18573377_bin.16    58.08%    passed     31.30%
+ 120  SRR18573377_bin.18    43.07%    failed      0.00%
+ 121  SRR18573377_bin.19    17.00%    failed      2.41%
+ 122  SRR18573377_bin.2      3.20%    failed      0.46%
+ 123  SRR18573377_bin.4     47.16%    failed      0.00%
+ 124  SRR18573377_bin.6     40.15%    failed      0.00%
+ 125  SRR18573377_bin.9      6.45%    failed      0.00%
+ 126  SRR18573379_bin.1     63.36%    failed      0.00%
+ 127  SRR18573379_bin.12     8.96%    failed      0.05%
+ 128  SRR18573379_bin.13    26.15%    failed      0.00%
+ 129  SRR18573379_bin.14    11.83%    failed      1.32%
+ 130  SRR18573379_bin.16    22.30%    failed      0.43%
+ 131  SRR18573379_bin.17     0.68%    failed      0.00%
+ 132  SRR18573379_bin.20    22.58%    passed     16.16%
+ 133  SRR18573379_bin.21    18.65%    failed      0.00%
+ 134  SRR18573379_bin.3     15.89%    failed      0.00%
+ 135  SRR18573379_bin.6      1.59%    failed      0.00%
+ 136  SRR18573379_bin.8     55.16%    failed      0.03%
+ 137  SRR18707490_bin.1     40.17%    failed      0.29%
+ 138  SRR18707490_bin.2     44.84%    failed      0.00%
+ 139  SRR18707523_bin.1     43.23%    failed      0.08%
+ 140  SRR18707612_bin.1     40.43%    failed      0.00%
+ 141  SRR18707612_bin.3     46.09%    failed      2.81%
+ 142  SRR18708704_bin.1     57.63%    failed      0.00%
+ 143  SRR18708759_bin.1     51.49%    failed      0.00%
+ 144  SRR18708989_bin.2     48.39%    failed      0.09%
+ 145  SRR18709919_bin.2     51.67%    failed      0.00%
+ 146  SRR18710045_bin.1     57.05%    failed      0.00%
+ 147  SRR18710147_bin.2     53.75%    failed      0.00%
+ 148  SRR18711164_bin.1     50.12%    passed     23.35%
+ 149  SRR18711605_bin.1     41.74%    failed      0.00%
+ 150  SRR22207321_bin.4     58.48%    failed      0.09%
+ 151  SRR22207322_bin.2     45.71%    passed     12.76%
+ 152  SRR22207342_bin.2     62.73%    failed      2.40%
+ 153  SRR22207344_bin.2     27.44%    failed      3.76%
+ 154  SRR22207344_bin.4     15.37%    failed      0.06%
+ 155  SRR22207344_bin.5     16.60%    failed      1.93%
+ 156  SRR22207344_bin.7     12.75%    failed      0.00%
+ 157  SRR22207344_bin.8     55.48%    failed      0.06%
+ 158  SRR22207347_bin.2     72.06%    failed      2.67%
+ 159  SRR22207347_bin.4     28.71%    failed      1.32%
+ 160  SRR22207349_bin.3      4.13%    failed      0.04%
+ 161  SRR22207349_bin.4     36.48%    failed      0.08%
+ 162  SRR22207349_bin.5     39.75%    failed      0.52%
+ 163  SRR22207350_bin.3      8.50%    passed     48.47%
+ 164  SRR22207350_bin.5      5.44%    failed      4.45%
+ 165  SRR22207361_bin.1      9.41%    failed      0.00%
+ 166  SRR22207361_bin.10    30.24%    passed      9.68%
+ 167  SRR22207361_bin.2     12.23%    passed     33.87%
+ 168  SRR22207361_bin.3     15.29%    failed      0.39%
+ 169  SRR22207361_bin.4     24.34%    failed      0.00%
+ 170  SRR22207361_bin.5     49.13%    failed      0.00%
+ 171  SRR22207361_bin.6     29.47%    failed      0.81%
+ 172  SRR22207361_bin.7     15.87%    failed      0.00%
+ 173  SRR22207361_bin.8     56.69%    passed     21.96%
+ 174  SRR22207361_bin.9     12.95%    failed      3.92%
+ 175  SRR22207365_bin.2     63.72%    passed     54.52%
+ 176  SRR22207365_bin.4     62.33%    passed      8.00%
+ 177  SRR22207365_bin.5     42.71%    failed      3.60%
+ 178  SRR22207366_bin.1      1.71%    passed     46.52%
+ 179  SRR22207366_bin.2     61.93%    passed     39.53%
+ 180  SRR22207366_bin.3     30.28%    passed     26.29%
+ 181  SRR22207366_bin.4      8.92%    passed     88.24%
+ 182  SRR22207366_bin.6     36.38%    failed      0.02%
+ 183  SRR22207367_bin.4     56.04%    failed      0.00%
+ 184  SRR22573005_bin.2     50.32%    passed     19.41%
+ 185  SRR22573005_bin.3     45.97%    passed     63.21%
+ 186  SRR22573005_bin.4     38.44%    failed      0.00%
+ 187  SRR22573006_bin.1     24.17%    failed      0.00%
+ 188  SRR22573006_bin.2     42.00%    passed     11.08%
+ 189  SRR22573006_bin.3     20.49%    passed      9.16%
+ 190  SRR22573006_bin.5      7.15%    passed     20.06%
+ 191  SRR22573008_bin.2     43.98%    passed     25.35%
+ 192  SRR22573008_bin.3     22.06%    failed      0.01%
+ 193  SRR22573008_bin.4     44.40%    failed      2.05%
+ 194  SRR22573010_bin.2     39.87%    failed      0.00%
+ 195  SRR22573012_bin.10    60.62%    failed      1.20%
+ 196  SRR22573012_bin.11    44.22%    failed      0.22%
+ 197  SRR22573012_bin.13    60.19%    failed      0.00%
+ 198  SRR22573012_bin.15     8.46%    failed      2.38%
+ 199  SRR22573012_bin.3     46.41%    failed      0.01%
+ 200  SRR22573012_bin.5     12.19%    failed      0.02%
+ 201  SRR22573012_bin.6      8.98%    passed     52.55%
+ 202  SRR22573012_bin.7     18.13%    failed      0.01%
+ 203  SRR22573012_bin.8      8.06%    failed      0.01%
+ 204  SRR22573014_bin.1     27.20%    failed      1.93%
+ 205  SRR22573014_bin.11    50.69%    failed      1.12%
+ 206  SRR22573014_bin.14     5.94%    failed      0.41%
+ 207  SRR22573014_bin.15    21.92%    passed      6.55%
+ 208  SRR22573014_bin.16    27.24%    failed      0.18%
+ 209  SRR22573014_bin.17    33.62%    passed      6.96%
+ 210  SRR22573014_bin.2     58.94%    passed     13.07%
+ 211  SRR22573014_bin.4      9.07%    failed      0.00%
+ 212  SRR22573014_bin.5      8.68%    passed     35.39%
+ 213  SRR22573014_bin.6     15.98%    failed      0.02%
+ 214  SRR22573014_bin.9     64.91%    passed     63.27%
+ 215  SRR22573015_bin.1     46.74%    failed      3.40%
+ 216  SRR22573015_bin.2     37.19%    failed      0.07%
+ 217  SRR22573015_bin.3     61.04%    passed     21.92%
+ 218  SRR22573017_bin.2     62.35%    passed     46.23%
+ 219  SRR22573017_bin.3     28.73%    passed      6.69%
+ 220  SRR22573017_bin.4     36.81%    failed      0.04%
+ 221  SRR22573017_bin.6     37.07%    failed      0.00%
+ 222  SRR22573017_bin.7     56.10%    failed      1.21%
+ 223  SRR22573018_bin.1     31.79%    failed      0.00%
+ 224  SRR22573018_bin.10    34.35%    failed      0.00%
+ 225  SRR22573018_bin.11    58.20%    passed     28.30%
+ 226  SRR22573018_bin.12    17.89%    failed      0.00%
+ 227  SRR22573018_bin.13    53.14%    failed      2.72%
+ 228  SRR22573018_bin.5     57.74%    failed      0.00%
+ 229  SRR22573018_bin.7     48.27%    failed      0.00%
+ 230  SRR22573018_bin.8      7.72%    passed      7.78%
+ 231  SRR22573018_bin.9     18.55%    passed     22.04%
+ 232  SRR22573020_bin.1      7.90%    failed      3.98%
+ 233  SRR22573020_bin.13    33.38%    passed      5.21%
+ 234  SRR22573020_bin.14     7.82%    failed      0.00%
+ 235  SRR22573020_bin.5     53.79%    passed     28.80%
+ 236  SRR22573020_bin.6     17.77%    failed      0.00%
+ 237  SRR22573020_bin.7     46.01%    failed      0.00%
+ 238  SRR22573025_bin.1      6.57%    failed      0.12%
+ 239  SRR22573025_bin.2     42.87%    failed      2.45%
+ 240  SRR22573025_bin.3     56.57%    passed      6.13%
+ 241  SRR22573025_bin.5     51.19%    passed     19.93%
+ 242  SRR22573025_bin.6     17.63%    failed      0.00%
+ 243  SRR22573025_bin.7     63.76%    failed      0.01%
+ 244  SRR22573028_bin.1     10.09%    failed      0.30%
+ 245  SRR22573028_bin.4     22.28%    failed      0.00%
+ 246  SRR22573028_bin.5     32.51%    passed     56.00%
+ 247  SRR22573028_bin.6     23.47%    failed      0.00%
+ 248  SRR22573028_bin.7     22.22%    failed      1.43%
+ 249  SRR22573028_bin.8     64.10%    failed      0.00%
+ 250  SRR22573028_bin.9     59.13%    passed     59.22%
+ 251  SRR22573031_bin.4     47.10%    passed     26.09%
+ 252  SRR22573031_bin.5     40.53%    failed      0.00%
+ 253  SRR22573034_bin.12    31.10%    failed      0.01%
+ 254  SRR22573034_bin.13    10.96%    failed      0.10%
+ 255  SRR22573034_bin.15    16.16%    failed      1.23%
+ 256  SRR22573034_bin.16    53.36%    failed      0.00%
+ 257  SRR22573034_bin.21     7.63%    passed      7.76%
+ 258  SRR22573034_bin.22    19.28%    passed     15.07%
+ 259  SRR22573034_bin.23    35.82%    failed      0.62%
+ 260  SRR22573034_bin.25    45.12%    failed      0.02%
+ 261  SRR22573034_bin.3     46.86%    passed     50.95%
+ 262  SRR22573034_bin.5     43.03%    failed      0.00%
+ 263  SRR22573034_bin.6      9.87%    failed      0.00%
+ 264  SRR22573034_bin.7     33.92%    failed      0.00%
+ 265  SRR22573034_bin.8     30.32%    failed      0.05%
+ 266  SRR22573038_bin.1     17.55%    failed      0.00%
+ 267  SRR22573038_bin.12    52.72%    failed      3.84%
+ 268  SRR22573038_bin.13    18.43%    failed      0.00%
+ 269  SRR22573038_bin.14     8.00%    failed      0.00%
+ 270  SRR22573038_bin.2     10.33%    failed      0.09%
+ 271  SRR22573038_bin.3     43.75%    failed      0.12%
+ 272  SRR22573038_bin.4     13.17%    failed      0.06%
+ 273  SRR22573038_bin.5     17.75%    failed      0.08%
+ 274  SRR22573038_bin.7     64.81%    failed      0.32%
+ 275  SRR22573038_bin.9     50.87%    passed      8.79%
+ 276  SRR22573041_bin.1     63.20%    failed      0.30%
+ 277  SRR22573041_bin.10    31.61%    failed      0.00%
+ 278  SRR22573041_bin.11    64.26%    passed     17.58%
+ 279  SRR22573041_bin.12    24.66%    passed     13.12%
+ 280  SRR22573041_bin.13    59.59%    failed      0.01%
+ 281  SRR22573041_bin.14    49.01%    failed      2.13%
+ 282  SRR22573041_bin.3     40.13%    failed      0.72%
+ 283  SRR22573041_bin.4     22.26%    passed     77.62%
+ 284  SRR22573041_bin.7     15.41%    passed     73.87%
+ 285  SRR22573041_bin.8     51.09%    passed      5.35%
+ 286  SRR22573041_bin.9     32.07%    failed      1.31%
+ 287  SRR22573046_bin.2     30.14%    failed      0.19%
+ 288  SRR22573046_bin.3     26.91%    failed      0.00%
+ 289  SRR22573046_bin.5     23.65%    failed      1.14%
+ 290  SRR22573046_bin.6     52.68%    failed      0.01%
+ 291  SRR22573046_bin.7     42.93%    failed      0.00%
+ 292  SRR22573046_bin.8     39.32%    failed      0.00%
+ 293  SRR22573051_bin.1     60.88%    passed     31.72%
+ 294  SRR22573051_bin.2     24.23%    failed      0.00%
+ 295  SRR22573051_bin.3     41.82%    passed     67.15%
+ 296  SRR22573051_bin.5     32.37%    failed      1.22%
+ 297  SRR22573051_bin.9     22.80%    failed      0.00%
+ 298  SRR22573052_bin.1     22.97%    failed      3.59%
+ 299  SRR22573052_bin.2     54.35%    passed     26.10%
+ 300  SRR22573053_bin.1     14.16%    failed      0.00%
+ 301  SRR22573053_bin.10    40.91%    failed      0.00%
+ 302  SRR22573053_bin.11    37.47%    failed      1.34%
+ 303  SRR22573053_bin.3      7.31%    failed      0.00%
+ 304  SRR22573053_bin.6     17.55%    failed      0.00%
+ 305  SRR22573053_bin.9     18.69%    failed      0.03%
+ 306  SRR22573054_bin.10     6.45%    failed      0.01%
+ 307  SRR22573054_bin.2      8.36%    passed      6.92%
+ 308  SRR22573054_bin.3     33.00%    failed      0.00%
+ 309  SRR22573054_bin.4     18.51%    passed      5.77%
+ 310  SRR22573054_bin.5     24.52%    failed      0.00%
+ 311  SRR22573054_bin.9     51.69%    passed     60.79%
+ 312  SRR22573057_bin.1      5.20%    failed      0.00%
+ 313  SRR22573057_bin.10    42.83%    passed     10.88%
+ 314  SRR22573057_bin.11     9.11%    passed     12.81%
+ 315  SRR22573057_bin.12    47.14%    passed     60.79%
+ 316  SRR22573057_bin.13     7.07%    passed     10.67%
+ 317  SRR22573057_bin.14    53.83%    failed      0.06%
+ 318  SRR22573057_bin.17     7.01%    failed      0.16%
+ 319  SRR22573057_bin.2     49.48%    passed     70.30%
+ 320  SRR22573057_bin.3      0.77%    passed     64.75%
+ 321  SRR22573057_bin.4     43.61%    passed     18.90%
+ 322  SRR22573057_bin.6      7.09%    failed      0.04%
+ 323  SRR22573057_bin.7     17.10%    failed      0.00%
+ 324  SRR22573057_bin.8     18.96%    failed      0.08%
+ 325  SRR22573061_bin.1     15.47%    passed     29.62%
+ 326  SRR22573061_bin.10    32.59%    failed      0.00%
+ 327  SRR22573061_bin.11    67.95%    failed      2.80%
+ 328  SRR22573061_bin.12    11.42%    failed      0.49%
+ 329  SRR22573061_bin.13    52.62%    failed      1.00%
+ 330  SRR22573061_bin.15    19.10%    failed      0.00%
+ 331  SRR22573061_bin.16    10.03%    failed      0.00%
+ 332  SRR22573061_bin.4     58.64%    failed      0.22%
+ 333  SRR22573061_bin.5     14.36%    failed      0.05%
+ 334  SRR22573061_bin.6     41.04%    failed      0.18%
+ 335  SRR22573061_bin.7     12.11%    failed      0.05%
+ 336  SRR22573061_bin.8     32.05%    passed     15.30%
+ 337  SRR22573062_bin.1      9.49%    failed      0.00%
+ 338  SRR22573062_bin.10     8.14%    failed      0.00%
+ 339  SRR22573062_bin.11     9.87%    failed      0.00%
+ 340  SRR22573062_bin.3     42.32%    failed      0.06%
+ 341  SRR22573062_bin.5     30.36%    failed      0.00%
+ 342  SRR22573062_bin.7      8.60%    passed     19.04%
+ 343  SRR22573062_bin.8     53.59%    passed     31.29%
+ 344  SRR22573062_bin.9     16.52%    failed      1.09%
+ 345  SRR22808022_bin.101   10.23%    passed     21.22%
+ 346  SRR22808022_bin.103   14.58%    failed      1.18%
+ 347  SRR22808022_bin.104   36.48%    passed     13.10%
+ 348  SRR22808022_bin.105   31.33%    failed      0.00%
+ 349  SRR22808022_bin.107   33.80%    passed      6.80%
+ 350  SRR22808022_bin.109   39.28%    failed      0.79%
+ 351  SRR22808022_bin.11    50.66%    failed      0.01%
+ 352  SRR22808022_bin.14    17.57%    failed      1.24%
+ 353  SRR22808022_bin.17    15.45%    passed     29.96%
+ 354  SRR22808022_bin.2     19.78%    failed      0.06%
+ 355  SRR22808022_bin.22    36.76%    failed      0.00%
+ 356  SRR22808022_bin.23     8.20%    passed     19.08%
+ 357  SRR22808022_bin.28    57.86%    failed      3.09%
+ 358  SRR22808022_bin.3     10.66%    failed      0.40%
+ 359  SRR22808022_bin.36     3.49%    failed      0.00%
+ 360  SRR22808022_bin.4     13.72%    failed      0.00%
+ 361  SRR22808022_bin.43    15.37%    failed      0.00%
+ 362  SRR22808022_bin.44    39.00%    failed      3.23%
+ 363  SRR22808022_bin.45    33.70%    failed      0.00%
+ 364  SRR22808022_bin.48    10.07%    failed      0.02%
+ 365  SRR22808022_bin.51     9.59%    failed      0.00%
+ 366  SRR22808022_bin.52     8.10%    failed      0.00%
+ 367  SRR22808022_bin.54    19.04%    failed      0.17%
+ 368  SRR22808022_bin.6     27.36%    failed      2.87%
+ 369  SRR22808022_bin.61    30.94%    failed      0.15%
+ 370  SRR22808022_bin.64    39.36%    failed      0.01%
+ 371  SRR22808022_bin.68    45.61%    failed      4.51%
+ 372  SRR22808022_bin.70    28.42%    failed      0.00%
+ 373  SRR22808022_bin.77    10.37%    passed     31.37%
+ 374  SRR22808022_bin.78    51.43%    passed     12.70%
+ 375  SRR22808022_bin.8     48.63%    failed      0.13%
+ 376  SRR22808022_bin.80    37.25%    failed      0.00%
+ 377  SRR22808022_bin.85    15.89%    failed      0.11%
+ 378  SRR22808022_bin.86    25.62%    failed      0.00%
+ 379  SRR22808022_bin.88    13.90%    failed      0.00%
+ 380  SRR22808022_bin.89    31.04%    failed      0.53%
+ 381  SRR22808022_bin.91    26.21%    passed     23.09%
+ 382  SRR22808023_bin.1     42.81%    failed      0.00%
+ 383  SRR22808023_bin.12    15.51%    failed      0.00%
+ 384  SRR22808023_bin.15    21.68%    failed      0.00%
+ 385  SRR22808023_bin.19     6.55%    failed      0.00%
+ 386  SRR22808023_bin.21    16.60%    failed      0.74%
+ 387  SRR22808023_bin.22    32.33%    failed      2.07%
+ 388  SRR22808023_bin.26    22.78%    failed      0.00%
+ 389  SRR22808023_bin.31    52.54%    failed      0.00%
+ 390  SRR22808023_bin.32    27.74%    failed      1.02%
+ 391  SRR22808023_bin.41    19.82%    failed      0.00%
+ 392  SRR22808023_bin.44    16.92%    failed      0.00%
+ 393  SRR22808023_bin.46    13.98%    failed      0.00%
+ 394  SRR22808023_bin.47    22.50%    failed      0.00%
+ 395  SRR22808023_bin.5     42.71%    failed      1.11%
+ 396  SRR22808023_bin.52    48.17%    failed      0.00%
+ 397  SRR22808023_bin.55    27.76%    failed      0.00%
+ 398  SRR22808023_bin.56     3.69%    failed      0.12%
+ 399  SRR22808023_bin.57    26.67%    failed      0.32%
+ 400  SRR22808023_bin.6     16.54%    passed     21.43%
+ 401  SRR22808023_bin.61    30.18%    failed      0.05%
+ 402  SRR22808023_bin.62    16.04%    failed      0.00%
+ 403  SRR22808023_bin.64    39.85%    failed      0.02%
+ 404  SRR22808023_bin.65    14.00%    failed      0.00%
+ 405  SRR22808023_bin.67    27.80%    passed     25.35%
+ 406  SRR22808023_bin.74    48.47%    passed      8.61%
+ 407  SRR22808023_bin.75     8.42%    passed      5.68%
+ 408  SRR22808023_bin.77    31.37%    failed      0.00%
+ 409  SRR22808023_bin.78    31.49%    failed      1.15%
+ 410  SRR22808023_bin.79     6.93%    failed      0.50%
+ 411  SRR22808023_bin.8      3.85%    failed      0.00%
+ 412  SRR22808023_bin.80    18.94%    failed      0.00%
+ 413  SRR22808023_bin.81    51.15%    failed      0.00%
+ 414  SRR22808023_bin.82    15.07%    failed      0.30%
+ 415  SRR22808023_bin.84    63.28%    failed      0.00%
+ 416  SRR22808023_bin.85    17.55%    failed      0.00%
+ 417  SRR22808023_bin.88    43.07%    failed      0.00%
+ 418  SRR22808023_bin.89    48.45%    passed     19.83%
+ 419  SRR22808023_bin.9      8.08%    passed     87.96%
+ 420  SRR22808023_bin.93     7.11%    failed      0.00%
+ 421  SRR22808023_bin.96    56.24%    failed      0.00%
+ 422  SRR22808023_bin.97    61.56%    passed     16.64%
+ 423  SRR22808024_bin.100   55.78%    failed      0.00%
+ 424  SRR22808024_bin.104   60.66%    failed      1.92%
+ 425  SRR22808024_bin.11    14.26%    failed      0.00%
+ 426  SRR22808024_bin.23    14.59%    failed      0.00%
+ 427  SRR22808024_bin.27    42.26%    failed      0.00%
+ 428  SRR22808024_bin.29    23.89%    failed      0.00%
+ 429  SRR22808024_bin.34     7.05%    failed      1.50%
+ 430  SRR22808024_bin.35    54.41%    failed      0.00%
+ 431  SRR22808024_bin.49     9.73%    failed      0.05%
+ 432  SRR22808024_bin.52     8.04%    failed      0.00%
+ 433  SRR22808024_bin.54    33.02%    failed      0.00%
+ 434  SRR22808024_bin.56    45.81%    failed      0.06%
+ 435  SRR22808024_bin.58     5.42%    failed      0.56%
+ 436  SRR22808024_bin.60     5.24%    passed     28.34%
+ 437  SRR22808024_bin.61    21.45%    failed      0.00%
+ 438  SRR22808024_bin.63     2.08%    passed     43.47%
+ 439  SRR22808024_bin.65    23.37%    failed      0.00%
+ 440  SRR22808024_bin.67     7.68%    failed      0.78%
+ 441  SRR22808024_bin.68     9.85%    failed      0.91%
+ 442  SRR22808024_bin.69    13.13%    failed      0.65%
+ 443  SRR22808024_bin.7     14.61%    failed      0.49%
+ 444  SRR22808024_bin.70    17.55%    failed      0.02%
+ 445  SRR22808024_bin.72    54.69%    failed      0.00%
+ 446  SRR22808024_bin.74    19.88%    failed      0.00%
+ 447  SRR22808024_bin.77    65.55%    passed     11.72%
+ 448  SRR22808024_bin.79    43.75%    failed      0.03%
+ 449  SRR22808024_bin.8     46.31%    failed      0.00%
+ 450  SRR22808024_bin.80    54.33%    failed      0.46%
+ 451  SRR22808024_bin.86    17.26%    failed      0.00%
+ 452  SRR22808024_bin.87     7.17%    failed      0.00%
+ 453  SRR22808024_bin.88    18.82%    failed      0.00%
+ 454  SRR22808024_bin.9     18.05%    passed      9.09%
+ 455  SRR22808024_bin.90    11.36%    failed      0.00%
+ 456  SRR22808024_bin.91    37.55%    failed      0.00%
+ 457  SRR22808024_bin.93    11.54%    failed      4.98%
+ 458  SRR22808024_bin.94    46.54%    failed      1.59%
+ 459  SRR22808024_bin.98    33.34%    passed      6.73%
+ 460  SRR22808026_bin.14    32.70%    failed      0.00%
+ 461  SRR22808026_bin.16    55.44%    failed      0.00%
+ 462  SRR22808026_bin.18     6.00%    failed      2.78%
+ 463  SRR22808026_bin.19    14.02%    failed      0.00%
+ 464  SRR22808026_bin.20     7.98%    failed      1.21%
+ 465  SRR22808026_bin.22     7.05%    failed      0.00%
+ 466  SRR22808026_bin.24    57.31%    passed     57.06%
+ 467  SRR22808026_bin.3     34.63%    passed     32.31%
+ 468  SRR22808026_bin.4     36.74%    failed      0.00%
+ 469  SRR22808026_bin.5     16.70%    failed      4.12%
+ 470  SRR22808026_bin.6     17.95%    passed     14.14%
+ 471  SRR22808027_bin.10    25.99%    failed      0.00%
+ 472  SRR22808027_bin.100   48.89%    failed      0.00%
+ 473  SRR22808027_bin.101   52.62%    passed     18.12%
+ 474  SRR22808027_bin.14    13.40%    failed      0.01%
+ 475  SRR22808027_bin.15    38.44%    failed      0.00%
+ 476  SRR22808027_bin.16    17.08%    failed      0.00%
+ 477  SRR22808027_bin.18    28.91%    passed     12.88%
+ 478  SRR22808027_bin.20    36.87%    failed      0.00%
+ 479  SRR22808027_bin.23    57.21%    failed      3.12%
+ 480  SRR22808027_bin.26    53.91%    passed     11.41%
+ 481  SRR22808027_bin.27    21.21%    failed      0.00%
+ 482  SRR22808027_bin.3     65.51%    failed      0.00%
+ 483  SRR22808027_bin.33     9.02%    failed      0.00%
+ 484  SRR22808027_bin.36    52.56%    failed      0.00%
+ 485  SRR22808027_bin.37    28.32%    failed      2.51%
+ 486  SRR22808027_bin.41    32.74%    failed      0.30%
+ 487  SRR22808027_bin.44    52.34%    failed      0.02%
+ 488  SRR22808027_bin.46    23.23%    failed      0.00%
+ 489  SRR22808027_bin.48    25.95%    failed      0.00%
+ 490  SRR22808027_bin.51     4.96%    failed      0.00%
+ 491  SRR22808027_bin.52    23.01%    passed     19.41%
+ 492  SRR22808027_bin.58    11.60%    failed      0.71%
+ 493  SRR22808027_bin.59     9.85%    failed      0.00%
+ 494  SRR22808027_bin.6     32.47%    failed      0.00%
+ 495  SRR22808027_bin.61    20.99%    failed      0.01%
+ 496  SRR22808027_bin.63     7.33%    failed      0.00%
+ 497  SRR22808027_bin.66    48.07%    failed      0.00%
+ 498  SRR22808027_bin.7      7.11%    failed      0.45%
+ 499  SRR22808027_bin.71    21.13%    failed      0.01%
+ 500  SRR22808027_bin.74    24.76%    failed      0.00%
+ 501  SRR22808027_bin.79     1.77%    passed     23.12%
+ 502  SRR22808027_bin.81     7.27%    failed      0.00%
+ 503  SRR22808027_bin.82    11.80%    failed      0.00%
+ 504  SRR22808027_bin.84     8.14%    failed      0.00%
+ 505  SRR22808027_bin.87    51.33%    failed      0.00%
+ 506  SRR22808027_bin.88    57.59%    failed      0.68%
+ 507  SRR22808027_bin.91    27.72%    failed      0.00%
+ 508  SRR22808027_bin.92    32.80%    passed     48.54%
+ 509  SRR22808027_bin.93    30.50%    failed      0.00%
+ 510  SRR22808027_bin.95    13.09%    failed      0.07%
+ 511  SRR22808027_bin.99    65.81%    failed      0.00%
+ 512  SRR22808028_bin.1     38.32%    failed      0.00%
+ 513  SRR22808028_bin.104   34.39%    failed      0.17%
+ 514  SRR22808028_bin.14    40.83%    failed      0.57%
+ 515  SRR22808028_bin.18    17.67%    failed      0.75%
+ 516  SRR22808028_bin.19     8.06%    failed      0.01%
+ 517  SRR22808028_bin.20    16.60%    failed      0.00%
+ 518  SRR22808028_bin.21    12.85%    failed      0.00%
+ 519  SRR22808028_bin.25    37.29%    failed      0.00%
+ 520  SRR22808028_bin.26    22.34%    failed      0.00%
+ 521  SRR22808028_bin.33    16.04%    passed      7.07%
+ 522  SRR22808028_bin.34     8.16%    failed      0.35%
+ 523  SRR22808028_bin.36    62.45%    failed      0.00%
+ 524  SRR22808028_bin.4     21.72%    failed      0.00%
+ 525  SRR22808028_bin.40     7.43%    failed      0.15%
+ 526  SRR22808028_bin.41    38.66%    failed      0.00%
+ 527  SRR22808028_bin.46    11.36%    failed      0.00%
+ 528  SRR22808028_bin.51    10.46%    failed      0.00%
+ 529  SRR22808028_bin.55    11.66%    failed      2.15%
+ 530  SRR22808028_bin.6     14.65%    failed      0.65%
+ 531  SRR22808028_bin.61    14.12%    failed      3.34%
+ 532  SRR22808028_bin.62    38.82%    failed      0.00%
+ 533  SRR22808028_bin.63     5.30%    failed      0.00%
+ 534  SRR22808028_bin.65    15.03%    failed      0.00%
+ 535  SRR22808028_bin.67    17.06%    failed      0.00%
+ 536  SRR22808028_bin.70     7.41%    passed      6.52%
+ 537  SRR22808028_bin.72    29.94%    failed      1.40%
+ 538  SRR22808028_bin.73     8.76%    failed      0.00%
+ 539  SRR22808028_bin.74    13.66%    failed      0.00%
+ 540  SRR22808028_bin.76    42.20%    passed     23.98%
+ 541  SRR22808028_bin.78    20.35%    passed     89.97%
+ 542  SRR22808028_bin.80    50.87%    failed      0.00%
+ 543  SRR22808028_bin.82    16.38%    failed      3.04%
+ 544  SRR22808028_bin.83    24.72%    failed      4.76%
+ 545  SRR22808028_bin.84    57.59%    failed      0.73%
+ 546  SRR22808028_bin.85    29.43%    failed      0.00%
+ 547  SRR22808028_bin.87    33.42%    passed     11.61%
+ 548  SRR22808028_bin.89    21.37%    failed      0.00%
+ 549  SRR22808028_bin.92    46.74%    failed      1.12%
+ 550  SRR22808028_bin.95    41.14%    passed     27.31%
+ 551  SRR22808028_bin.96    33.58%    failed      0.00%
+ 552  SRR22808028_bin.98    58.98%    passed      8.27%
+ 553  SRR22808028_bin.99    10.27%    failed      0.02%
+ 554  SRR22808029_bin.1     28.63%    failed      0.00%
+ 555  SRR22808029_bin.102   30.22%    failed      0.00%
+ 556  SRR22808029_bin.109   57.39%    failed      0.00%
+ 557  SRR22808029_bin.11    50.50%    failed      0.00%
+ 558  SRR22808029_bin.111   60.74%    failed      0.00%
+ 559  SRR22808029_bin.112   59.29%    failed      0.01%
+ 560  SRR22808029_bin.113   57.43%    passed     59.65%
+ 561  SRR22808029_bin.115   46.53%    passed     28.92%
+ 562  SRR22808029_bin.13    20.31%    failed      0.59%
+ 563  SRR22808029_bin.16    28.28%    failed      1.64%
+ 564  SRR22808029_bin.2     43.78%    failed      0.19%
+ 565  SRR22808029_bin.20    46.03%    failed      3.66%
+ 566  SRR22808029_bin.22    16.60%    failed      0.00%
+ 567  SRR22808029_bin.23    56.12%    failed      0.00%
+ 568  SRR22808029_bin.29    11.60%    failed      0.00%
+ 569  SRR22808029_bin.32    49.58%    failed      2.56%
+ 570  SRR22808029_bin.4     55.08%    failed      1.26%
+ 571  SRR22808029_bin.41     9.15%    failed      0.00%
+ 572  SRR22808029_bin.57    64.42%    failed      0.00%
+ 573  SRR22808029_bin.60    28.49%    passed     97.09%
+ 574  SRR22808029_bin.61    54.98%    passed     34.57%
+ 575  SRR22808029_bin.63    39.20%    failed      0.97%
+ 576  SRR22808029_bin.69    14.40%    failed      3.58%
+ 577  SRR22808029_bin.7      1.71%    failed      0.00%
+ 578  SRR22808029_bin.70    48.33%    failed      0.00%
+ 579  SRR22808029_bin.72     6.22%    failed      0.00%
+ 580  SRR22808029_bin.73    23.25%    failed      0.01%
+ 581  SRR22808029_bin.79    10.60%    passed     36.98%
+ 582  SRR22808029_bin.8     38.34%    failed      0.00%
+ 583  SRR22808029_bin.80    12.61%    failed      1.28%
+ 584  SRR22808029_bin.83    22.00%    failed      0.04%
+ 585  SRR22808029_bin.86     1.97%    failed      0.00%
+ 586  SRR22808029_bin.9     25.97%    failed      0.00%
+ 587  SRR22808029_bin.90    43.47%    failed      0.45%
+ 588  SRR22808029_bin.94    42.87%    failed      0.74%
+ 589  SRR22808030_bin.13    11.44%    failed      0.17%
+ 590  SRR22808030_bin.19    39.28%    failed      0.01%
+ 591  SRR22808030_bin.2     59.53%    failed      0.00%
+ 592  SRR22808030_bin.21    63.30%    failed      0.00%
+ 593  SRR22808030_bin.22    48.85%    failed      0.00%
+ 594  SRR22808030_bin.24    21.07%    failed      1.55%
+ 595  SRR22808030_bin.25    47.18%    failed      0.00%
+ 596  SRR22808030_bin.26     3.38%    failed      0.00%
+ 597  SRR22808030_bin.5     14.10%    failed      0.35%
+ 598  SRR22808030_bin.9     51.27%    failed      0.04%
+ 599  SRR22808069_bin.14    51.03%    failed      0.11%
+ 600  SRR22808069_bin.16    33.26%    failed      0.00%
+ 601  SRR22808069_bin.17     2.94%    failed      0.00%
+ 602  SRR22808069_bin.18    38.48%    failed      0.00%
+ 603  SRR22808069_bin.20    70.99%    failed      0.00%
+ 604  SRR22808069_bin.28     6.33%    failed      2.58%
+ 605  SRR22808069_bin.29    17.28%    failed      0.00%
+ 606  SRR22808069_bin.3     29.11%    passed     73.76%
+ 607  SRR22808069_bin.31    33.30%    failed      0.00%
+ 608  SRR22808069_bin.32    50.95%    failed      0.00%
+ 609  SRR22808069_bin.34     3.44%    failed      4.59%
+ 610  SRR22808069_bin.35    57.74%    failed      0.00%
+ 611  SRR22808069_bin.37    36.97%    failed      0.61%
+ 612  SRR22808069_bin.41    12.11%    passed     18.69%
+ 613  SRR22808069_bin.46     7.74%    failed      0.00%
+ 614  SRR22808069_bin.5     14.04%    failed      0.00%
+ 615  SRR22808069_bin.7     30.64%    failed      0.00%
+ 616  SRR22808069_bin.9     37.83%    failed      0.00%
+ 617  SRR22808070_bin.1      9.77%    failed      0.00%
+ 618  SRR22808070_bin.12     5.64%    failed      0.68%
+ 619  SRR22808070_bin.2     53.73%    failed      3.61%
+ 620  SRR22808070_bin.35    14.71%    failed      0.00%
+ 621  SRR22808070_bin.36    11.28%    failed      0.29%
+ 622  SRR22808070_bin.41    57.15%    failed      0.00%
+ 623  SRR22808070_bin.47    28.24%    failed      0.00%
+ 624  SRR22808070_bin.7      8.90%    passed     13.02%
+ 625  SRR22808070_bin.8     57.80%    failed      0.00%
+ 626  SRR22808071_bin.1     24.82%    failed      0.00%
+ 627  SRR22808071_bin.11    37.05%    failed      0.04%
+ 628  SRR22808071_bin.14    63.38%    passed     14.05%
+ 629  SRR22808071_bin.8     33.32%    failed      0.00%
+ 630  SRR22808072_bin.1     19.22%    failed      1.84%
+ 631  SRR22808072_bin.12     2.86%    failed      0.96%
+ 632  SRR22808072_bin.13    62.01%    failed      0.30%
+ 633  SRR22808072_bin.14     7.92%    failed      0.44%
+ 634  SRR22808072_bin.15    24.72%    failed      0.00%
+ 635  SRR22808072_bin.16    48.15%    failed      0.00%
+ 636  SRR22808072_bin.17    10.52%    failed      0.00%
+ 637  SRR22808072_bin.18    44.10%    passed      5.62%
+ 638  SRR22808072_bin.19     3.10%    failed      0.00%
+ 639  SRR22808072_bin.2     34.73%    failed      0.00%
+ 640  SRR22808072_bin.20    55.66%    passed     19.57%
+ 641  SRR22808072_bin.22     6.97%    failed      0.00%
+ 642  SRR22808072_bin.23    59.59%    failed      0.00%
+ 643  SRR22808072_bin.4     51.33%    failed      0.00%
+ 644  SRR22808072_bin.5     13.20%    failed      1.95%
+ 645  SRR22808072_bin.6     41.00%    failed      0.00%
+ 646  SRR22808072_bin.7     14.36%    failed      0.00%
+ 647  SRR22808072_bin.8     47.74%    failed      0.00%
+ 648  SRR22808072_bin.9     37.99%    failed      0.00%
+ 649  SRR22808073_bin.13    50.87%    passed      9.80%
+ 650  SRR22808073_bin.2     10.39%    failed      0.39%
+ 651  SRR22808073_bin.21    55.40%    failed      2.00%
+ 652  SRR22808073_bin.22    35.98%    passed     17.39%
+ 653  SRR22808073_bin.23    42.53%    failed      0.00%
+ 654  SRR22808073_bin.25    53.16%    passed     19.95%
+ 655  SRR22808073_bin.29    29.15%    passed     50.28%
+ 656  SRR22808073_bin.34    73.03%    failed      0.49%
+ 657  SRR22808073_bin.36    12.49%    failed      0.08%
+ 658  SRR22808073_bin.41    18.41%    failed      0.00%
+ 659  SRR22808073_bin.43    15.43%    failed      0.00%
+ 660  SRR22808073_bin.45     8.90%    failed      0.00%
+ 661  SRR22808073_bin.47     9.73%    failed      0.50%
+ 662  SRR22808073_bin.50    47.82%    failed      0.00%
+ 663  SRR22808073_bin.52    17.85%    failed      0.00%
+ 664  SRR22808073_bin.6     10.01%    failed      0.00%
+ 665  SRR22808073_bin.7     12.61%    failed      0.00%
+ 666  SRR22808073_bin.9      6.45%    failed      2.20%
+ 667  SRR22808074_bin.17    54.45%    failed      0.00%
+ 668  SRR22808074_bin.21    11.02%    failed      0.00%
+ 669  SRR22808074_bin.24    48.23%    failed      0.00%
+ 670  SRR22808074_bin.30    40.17%    failed      0.00%
+ 671  SRR22808074_bin.31    43.49%    failed      0.00%
+ 672  SRR22808074_bin.33    39.34%    failed      0.00%
+ 673  SRR22808074_bin.34    26.43%    failed      2.58%
+ 674  SRR22808074_bin.38    44.22%    passed      8.76%
+ 675  SRR22808074_bin.40    10.56%    passed     10.49%
+ 676  SRR22808074_bin.41    43.57%    passed     19.69%
+ 677  SRR22808074_bin.42    11.78%    failed      0.08%
+ 678  SRR22808074_bin.5      1.59%    failed      0.00%
+ 679  SRR22808074_bin.50    58.36%    failed      0.10%
+ 680  SRR22808074_bin.52    15.17%    failed      0.00%
+ 681  SRR22808074_bin.8     34.69%    failed      0.04%
+ 682  SRR22808076_bin.11    28.75%    failed      2.79%
+ 683  SRR22808076_bin.15    37.37%    failed      2.29%
+ 684  SRR22808076_bin.17    22.76%    failed      0.19%
+ 685  SRR22808076_bin.19    22.97%    passed     17.81%
+ 686  SRR22808076_bin.23    12.99%    failed      1.60%
+ 687  SRR22808076_bin.24    32.96%    passed     30.19%
+ 688  SRR22808076_bin.28    54.05%    failed      0.00%
+ 689  SRR22808076_bin.32    49.44%    passed     15.93%
+ 690  SRR22808076_bin.34    47.00%    failed      0.00%
+ 691  SRR22808076_bin.5      4.11%    failed      0.00%
+ 692  SRR22808076_bin.7      9.79%    failed      0.00%
+ 693  SRR22808077_bin.10    38.88%    failed      0.00%
+ 694  SRR22808077_bin.13    39.26%    failed      0.00%
+ 695  SRR22808077_bin.14    33.44%    passed     21.66%
+ 696  SRR22808077_bin.16    40.55%    failed      0.00%
+ 697  SRR22808077_bin.17     0.42%    passed     26.94%
+ 698  SRR22808077_bin.19     7.64%    passed     79.33%
+ 699  SRR22808077_bin.22    32.78%    failed      0.00%
+ 700  SRR22808077_bin.30     2.66%    failed      0.00%
+ 701  SRR22808077_bin.32    11.76%    failed      0.00%
+ 702  SRR22808077_bin.33    31.57%    failed      0.00%
+ 703  SRR22808077_bin.34    11.74%    failed      0.12%
+ 704  SRR22808077_bin.35    55.60%    failed      0.00%
+ 705  SRR22808077_bin.36    36.72%    failed      0.00%
+ 706  SRR22808077_bin.38    15.67%    failed      0.00%
+ 707  SRR22808077_bin.40    59.27%    failed      2.62%
+ 708  SRR22808077_bin.6     54.96%    failed      0.00%
+ 709  SRR22808077_bin.8     34.27%    failed      3.15%
+ 710  SRR22808078_bin.12    28.12%    passed     41.84%
+ 711  SRR22808078_bin.16     4.88%    failed      0.00%
+ 712  SRR22808078_bin.17    38.56%    failed      0.00%
+ 713  SRR22808078_bin.20    35.01%    failed      0.00%
+ 714  SRR22808078_bin.21    19.58%    passed     53.92%
+ 715  SRR22808078_bin.23     2.56%    failed      4.62%
+ 716  SRR22808078_bin.24    11.20%    failed      0.01%
+ 717  SRR22808078_bin.25    56.08%    failed      0.00%
+ 718  SRR22808078_bin.29    39.34%    failed      2.10%
+ 719  SRR22808078_bin.3     53.59%    failed      4.39%
+ 720  SRR22808078_bin.31    57.03%    failed      0.00%
+ 721  SRR22808078_bin.32    36.16%    failed      1.13%
+ 722  SRR22808078_bin.4     19.00%    failed      1.47%
+ 723  SRR22808078_bin.6     21.66%    failed      0.05%
+ 724  SRR22808078_bin.7      6.61%    passed      5.47%
+ 725  SRR22808078_bin.8     13.62%    failed      0.00%
+ 726  SRR23012434_bin.1      6.35%    failed      0.77%
+ 727  SRR23012434_bin.2      9.15%    failed      0.00%
+ 728  SRR23012434_bin.3     14.95%    failed      0.68%
+ 729  SRR23012434_bin.4     28.20%    failed      0.01%
+ 730  SRR23012434_bin.5     60.01%    failed      3.24%
+ 731  SRR24124297_bin.6     44.16%    failed      0.00%
+ 732  SRR24124297_bin.7     12.03%    failed      1.21%
+ 733  SRR24124298_bin.13    44.26%    failed      1.29%
+ 734  SRR24124298_bin.14    13.36%    failed      0.04%
+ 735  SRR24124298_bin.16    28.40%    failed      0.00%
+ 736  SRR24124298_bin.17    38.07%    failed      0.00%
+ 737  SRR24124298_bin.18    22.28%    failed      0.00%
+ 738  SRR24124298_bin.19    28.83%    failed      0.07%
+ 739  SRR24124298_bin.2     37.29%    passed     11.69%
+ 740  SRR24124298_bin.20    37.85%    failed      0.00%
+ 741  SRR24124298_bin.21    11.68%    failed      0.00%
+ 742  SRR24124298_bin.23    20.85%    failed      0.05%
+ 743  SRR24124298_bin.3     29.65%    failed      0.00%
+ 744  SRR24124298_bin.5     45.31%    passed     27.12%
+ 745  SRR24124298_bin.6      5.16%    failed      0.00%
+ 746  SRR24124299_bin.1     63.70%    failed      1.39%
+ 747  SRR24124299_bin.11    11.99%    failed      0.00%
+ 748  SRR24124299_bin.12    25.12%    failed      0.00%
+ 749  SRR24124299_bin.13    18.65%    failed      0.07%
+ 750  SRR24124299_bin.14    18.84%    failed      0.00%
+ 751  SRR24124299_bin.16    11.14%    failed      0.00%
+ 752  SRR24124299_bin.17    23.97%    failed      0.00%
+ 753  SRR24124299_bin.18    59.99%    passed      8.89%
+ 754  SRR24124299_bin.19    25.97%    failed      0.00%
+ 755  SRR24124299_bin.21    12.53%    failed      0.00%
+ 756  SRR24124299_bin.22     2.90%    failed      0.00%
+ 757  SRR24124299_bin.25    44.54%    failed      0.00%
+ 758  SRR24124299_bin.4     44.02%    failed      0.35%
+ 759  SRR24124299_bin.8     34.39%    passed     13.61%
+ 760  SRR24579371_bin.1     43.37%    failed      0.00%
+ 761  SRR25158199_bin.10    60.98%    passed      7.89%
+ 762  SRR25158199_bin.11    54.57%    passed     97.71%
+ 763  SRR25158199_bin.2     45.73%    failed      4.90%
+ 764  SRR25158199_bin.5     50.08%    passed     49.79%
+ 765  SRR25158199_bin.6     51.39%    passed     26.16%
+ 766  SRR25158201_bin.10    61.16%    failed      0.42%
+ 767  SRR25158201_bin.11    57.11%    failed      0.60%
+ 768  SRR25158201_bin.16    47.80%    failed      0.00%
+ 769  SRR25158201_bin.24    42.22%    failed      0.07%
+ 770  SRR25158201_bin.25    17.24%    passed      6.94%
+ 771  SRR25158201_bin.27    42.16%    failed      0.01%
+ 772  SRR25158201_bin.31    59.49%    failed      0.09%
+ 773  SRR25158201_bin.32    67.51%    passed     13.62%
+ 774  SRR25158201_bin.33    50.20%    failed      0.00%
+ 775  SRR25158201_bin.34     8.90%    failed      0.00%
+ 776  SRR25158201_bin.36    21.90%    failed      0.00%
+ 777  SRR25158201_bin.41    38.38%    failed      0.00%
+ 778  SRR25158201_bin.47    48.87%    failed      2.12%
+ 779  SRR25158201_bin.48    58.62%    failed      0.00%
+ 780  SRR25158201_bin.49    65.07%    failed      0.18%
+ 781  SRR25158201_bin.51    55.88%    passed     26.00%
+ 782  SRR25158201_bin.52    40.53%    failed      0.13%
+ 783  SRR25158290_bin.1     53.44%    failed      0.00%
+ 784  SRR25158301_bin.12    56.89%    failed      0.00%
+ 785  SRR25158301_bin.13    48.79%    failed      0.00%
+ 786  SRR25158301_bin.14    35.76%    failed      0.20%
+ 787  SRR25158301_bin.16    54.35%    passed      6.88%
+ 788  SRR25158303_bin.11    39.10%    passed      7.18%
+ 789  SRR25158303_bin.12    55.66%    passed      8.09%
+ 790  SRR25158516_bin.2     39.18%    failed      0.48%
+ 791  SRR25158516_bin.7     57.72%    failed      0.00%
+ 792  SRR25996604_bin.2     37.53%    failed      0.15%
+ 793  SRR25996609_bin.1     28.36%    passed     28.30%
+ 794  SRR25996609_bin.7     58.04%    failed      0.00%
+ 795  SRR25996610_bin.4     38.48%    passed     21.27%
+ 796  SRR25996612_bin.2     66.42%    failed      0.01%
+ 797  SRR25996615_bin.4     43.51%    failed      2.07%
+ 798  SRR25996617_bin.1     43.35%    failed      0.00%
+ 799  SRR25996618_bin.6     51.93%    failed      0.23%
+ 800  SRR25996622_bin.2     66.50%    passed     11.61%
+ 801  SRR25996623_bin.1     59.99%    passed     17.81%
+ 802  SRR25996625_bin.1     59.45%    passed     10.93%
+ 803  SRR25996625_bin.3     45.75%    passed     59.00%
+ 804  SRR25996625_bin.6     58.74%    passed     16.36%
+ 805  SRR25996625_bin.9     64.83%    passed     35.59%
+ 806  SRR25996630_bin.11    54.67%    failed      0.94%
+ 807  SRR25996630_bin.13    55.40%    failed      0.10%
+ 808  SRR25996630_bin.8     57.45%    failed      0.00%
+ 809  SRR25996632_bin.1     44.66%    failed      0.06%
+ 810  SRR25996632_bin.10    40.37%    failed      0.00%
+ 811  SRR25996632_bin.9     44.30%    passed      7.80%
+ 812  SRR25996633_bin.5     40.29%    failed      4.05%
+ 813  SRR25996634_bin.1     36.87%    failed      0.01%
+ 814  SRR25996634_bin.7     64.20%    failed      1.83%
+ 815  SRR25996636_bin.7     62.97%    failed      0.02%
+ 816  SRR25996638_bin.3     60.96%    passed     45.04%
+ 817  SRR25996639_bin.2     36.26%    failed      0.00%
+ 818  SRR25996642_bin.1     74.88%    failed      1.98%
+ 819  SRR25996642_bin.2     65.79%    failed      0.00%
+ 820  SRR25996643_bin.2     61.14%    failed      4.80%
+ 821  SRR25996645_bin.3     54.19%    passed      9.07%
+ 822  SRR25996651_bin.2     68.15%    failed      0.00%
+ 823  SRR25996651_bin.7     67.00%    passed     26.82%
+ 824  SRR25996653_bin.3     40.25%    failed      0.23%
+ 825  SRR25996656_bin.2      2.68%    failed      0.00%
+ 826  SRR25996657_bin.1     64.93%    failed      2.09%
+ 827  SRR25996661_bin.3     62.57%    failed      4.08%
+ 828  SRR26074684_bin.13    56.27%    passed     15.40%
+ 829  SRR26074684_bin.9     36.12%    passed      5.49%
+ 830  SRR26074687_bin.2     50.18%    failed      0.00%
+ 831  SRR26074688_bin.4     23.47%    failed      0.03%
+ 832  SRR26074690_bin.1     20.00%    failed      1.64%
+ 833  SRR26074690_bin.2     52.98%    failed      0.00%
+ 834  SRR26074690_bin.5     39.83%    passed     30.12%
+ 835  SRR26074692_bin.1     41.36%    failed      0.00%
+ 836  SRR26074817_bin.1     11.34%    passed     21.38%
+ 837  SRR26074817_bin.10    49.58%    passed     28.34%
+ 838  SRR26074817_bin.11    60.60%    failed      0.00%
+ 839  SRR26074817_bin.12    35.70%    passed     86.17%
+ 840  SRR26074817_bin.14    16.04%    failed      0.00%
+ 841  SRR26074817_bin.15    46.82%    failed      0.02%
+ 842  SRR26074817_bin.16    38.70%    passed      7.63%
+ 843  SRR26074817_bin.17    10.33%    passed     36.22%
+ 844  SRR26074817_bin.19    11.81%    failed      0.00%
+ 845  SRR26074817_bin.2     36.48%    passed     23.89%
+ 846  SRR26074817_bin.20    54.51%    failed      0.04%
+ 847  SRR26074817_bin.22    42.93%    passed     19.74%
+ 848  SRR26074817_bin.23    55.54%    failed      3.79%
+ 849  SRR26074817_bin.25    23.03%    failed      0.55%
+ 850  SRR26074817_bin.26    21.07%    failed      0.00%
+ 851  SRR26074817_bin.27    17.30%    failed      0.03%
+ 852  SRR26074817_bin.28    26.51%    failed      0.02%
+ 853  SRR26074817_bin.29    53.67%    failed      0.00%
+ 854  SRR26074817_bin.3     54.86%    failed      0.37%
+ 855  SRR26074817_bin.31    14.52%    failed      0.37%
+ 856  SRR26074817_bin.32    34.02%    failed      0.01%
+ 857  SRR26074817_bin.33    51.35%    failed      0.41%
+ 858  SRR26074817_bin.4     47.88%    failed      0.48%
+ 859  SRR26074817_bin.6     56.29%    failed      3.05%
+ 860  SRR26074817_bin.7     57.39%    passed     10.85%
+ 861  SRR26074817_bin.9      6.43%    failed      0.00%
+ 862  SRR26074819_bin.2     58.70%    failed      1.17%
+ 863  SRR26074819_bin.6     49.74%    passed     55.57%
+ 864  SRR26074819_bin.8     11.46%    failed      1.86%
+ 865  SRR26074822_bin.1     27.48%    failed      1.02%
+ 866  SRR26074822_bin.3     36.68%    failed      0.00%
+ 867  SRR26074823_bin.4     39.38%    failed      0.33%
+ 868  SRR26074823_bin.6     35.74%    passed     21.42%
+ 869  SRR26074823_bin.7     21.72%    failed      2.04%
+ 870  SRR26074823_bin.8     54.75%    passed     62.34%
+ 871  SRR26074836_bin.2     19.64%    failed      0.05%
+ 872  SRR26074836_bin.7     25.00%    failed      0.00%
+ 873  SRR26074836_bin.8     49.84%    failed      3.21%
+ 874  SRR26074872_bin.11    61.00%    failed      0.21%
+ 875  SRR26074872_bin.12     8.24%    passed     40.04%
+ 876  SRR26074872_bin.13    24.27%    failed      0.00%
+ 877  SRR26074872_bin.16    66.54%    passed     67.57%
+ 878  SRR26074872_bin.17    35.31%    passed     17.36%
+ 879  SRR26074872_bin.18    24.86%    failed      0.07%
+ 880  SRR26074872_bin.19    16.00%    failed      3.63%
+ 881  SRR26074872_bin.21    43.65%    passed     75.31%
+ 882  SRR26074872_bin.22    20.35%    failed      0.13%
+ 883  SRR26074872_bin.24    58.72%    passed     10.10%
+ 884  SRR26074872_bin.25    20.81%    passed     13.64%
+ 885  SRR26074872_bin.26    11.26%    failed      0.65%
+ 886  SRR26074872_bin.27    17.28%    passed     20.00%
+ 887  SRR26074872_bin.28    33.30%    passed     10.09%
+ 888  SRR26074872_bin.29    45.47%    passed      9.06%
+ 889  SRR26074872_bin.3     42.55%    passed     11.90%
+ 890  SRR26074872_bin.31    25.97%    failed      0.00%
+ 891  SRR26074872_bin.32    55.74%    passed     48.64%
+ 892  SRR26074872_bin.33    11.74%    failed      0.00%
+ 893  SRR26074872_bin.36    52.90%    passed     56.78%
+ 894  SRR26074872_bin.4     12.83%    failed      0.00%
+ 895  SRR26074872_bin.5      8.24%    failed      1.71%
+ 896  SRR26074872_bin.6     24.21%    failed      0.70%
+ 897  SRR26074872_bin.8     53.53%    passed     45.43%
+ 898  SRR26074872_bin.9     47.74%    failed      0.00%
+ 899  SRR26074874_bin.1     56.75%    failed      0.00%
+ 900  SRR26074874_bin.4     50.16%    failed      0.00%
+ 901  SRR26074874_bin.5     14.24%    failed      0.04%
+ 902  SRR26074874_bin.6     46.88%    failed      4.06%
+ 903  SRR26074874_bin.7     47.06%    failed      0.00%
+ 904  SRR26074874_bin.8     53.28%    failed      0.01%
+ 905  SRR26074874_bin.9     72.04%    failed      0.00%
+ 906  SRR26074875_bin.1      5.50%    passed     11.86%
+ 907  SRR26074875_bin.2     61.76%    failed      0.00%
+ 908  SRR26074875_bin.3      2.26%    failed      0.00%
+ 909  SRR26075021_bin.2     35.03%    failed      4.43%
+ 910  SRR26075022_bin.3     52.10%    failed      0.00%
+ 911  SRR26075024_bin.1     62.51%    failed      0.00%
+ 912  SRR26075028_bin.5     34.57%    failed      0.00%
+ 913  SRR26075030_bin.1     55.36%    failed      0.00%
+ 914  SRR26075030_bin.3     53.93%    failed      4.09%
+ 915  SRR26075030_bin.4     14.28%    failed      0.07%
+ 916  SRR26075073_bin.1      9.02%    failed      0.00%
+ 917  SRR26075073_bin.4     46.60%    passed      5.13%
+ 918  SRR26075073_bin.7     31.59%    passed     26.52%
+ 919  SRR26075074_bin.4     49.13%    passed     43.52%
+ 920  SRR26075151_bin.1     53.06%    passed     18.82%
+ 921  SRR26075151_bin.12    51.33%    failed      0.00%
+ 922  SRR26075151_bin.2     13.84%    failed      1.36%
+ 923  SRR26075151_bin.3     53.97%    failed      0.23%
+ 924  SRR26075151_bin.6     65.53%    passed      7.45%
+ 925  SRR26075151_bin.7     46.49%    failed      0.00%
+ 926  SRR26075286_bin.11    26.01%    passed      7.80%
+ 927  SRR26075286_bin.2     70.27%    failed      2.89%
+ 928  SRR26075286_bin.3     54.79%    failed      1.02%
+ 929  SRR26075286_bin.4     33.96%    failed      0.11%
+ 930  SRR26075286_bin.6     21.43%    failed      0.33%
+ 931  SRR26075286_bin.8     20.14%    passed     25.84%
+ 932  SRR26075286_bin.9     62.05%    passed      6.27%
+ 933  SRR26075287_bin.1     61.02%    passed     45.50%
+ 934  SRR26075287_bin.10    40.51%    failed      0.00%
+ 935  SRR26075287_bin.11    41.60%    failed      0.00%
+ 936  SRR26075287_bin.13    59.15%    failed      0.02%
+ 937  SRR26075287_bin.14    21.74%    failed      0.15%
+ 938  SRR26075287_bin.2     25.14%    failed      0.00%
+ 939  SRR26075287_bin.3     58.28%    failed      0.00%
+ 940  SRR26075287_bin.5     33.20%    failed      0.00%
+ 941  SRR26075287_bin.6      9.13%    failed      0.00%
+ 942  SRR26075287_bin.8     44.38%    failed      0.82%
+ 943  SRR26075287_bin.9     60.50%    failed      0.20%
+ 944  SRR26075288_bin.1     47.10%    failed      3.99%
+ 945  SRR26075288_bin.3      7.05%    passed     26.09%
+ 946  SRR26075288_bin.8     23.75%    passed     19.74%
+ 947  SRR26075291_bin.1     26.79%    passed      6.62%
+ 948  SRR26075291_bin.2     60.09%    failed      1.10%
+ 949  SRR26075292_bin.3     47.78%    failed      3.98%
+ 950  SRR26075315_bin.1     66.60%    failed      2.41%
+ 951  SRR26077545_bin.2     62.59%    failed      3.85%
+ 952  SRR26077545_bin.3     11.52%    failed      0.00%
+ 953  SRR26077550_bin.1     62.01%    passed      7.02%
+ 954  SRR26077550_bin.14    39.83%    passed      5.55%
+ 955  SRR26077550_bin.4     25.54%    failed      0.00%
+ 956  SRR26077550_bin.9     29.15%    failed      3.89%
+ 957  SRR26077554_bin.2     50.46%    failed      0.00%
+ 958  SRR26077925_bin.3     36.18%    passed      9.26%
+ 959  SRR26077925_bin.9     25.95%    failed      0.00%
+ 960  SRR26077928_bin.1     43.45%    failed      0.39%
+ 961  SRR26077928_bin.10    23.21%    failed      0.00%
+ 962  SRR26077928_bin.12    44.32%    passed     45.36%
+ 963  SRR26077928_bin.4     60.13%    passed     18.18%
+ 964  SRR26077928_bin.5     43.86%    failed      1.96%
+ 965  SRR26077928_bin.7     13.80%    passed     14.17%
+ 966  SRR26077928_bin.9     54.69%    failed      1.17%
+ 967  SRR26077931_bin.3     54.15%    passed     30.97%
+ 968  SRR26077931_bin.8     57.25%    failed      0.07%
+ 969  SRR26077932_bin.1      6.83%    failed      0.15%
+ 970  SRR26077932_bin.2     45.55%    passed     86.22%
+ 971  SRR26077933_bin.1     56.04%    failed      0.00%
+ 972  SRR26077933_bin.2     45.83%    failed      0.00%
+ 973  SRR26077933_bin.4     56.63%    passed     39.56%
+ 974  SRR26077934_bin.4     60.13%    failed      0.00%
+ 975  SRR26077936_bin.2     27.32%    failed      0.00%
+ 976  SRR26077943_bin.1     70.08%    failed      0.00%
+ 977  SRR26077943_bin.2     48.57%    failed      0.16%
+ 978  SRR26077943_bin.4     39.42%    failed      0.00%
+ 979  SRR26077943_bin.7     31.53%    passed     23.58%
+ 980  SRR26115050_bin.4     44.78%    passed     10.65%
+ 981  SRR26297358_bin.5     62.69%    passed      5.98%
+ 982  SRR26457462_bin.1     63.40%    failed      0.00%
+ 983  SRR26457462_bin.11    48.57%    failed      0.00%
+ 984  SRR26457462_bin.13    39.48%    failed      0.00%
+ 985  SRR26457462_bin.6     38.40%    failed      0.00%
+ 986  SRR26457462_bin.7     13.56%    failed      0.03%
+ 987  SRR26457502_bin.10    36.28%    failed      0.84%
+ 988  SRR26457502_bin.11    32.43%    passed     45.70%
+ 989  SRR26457502_bin.13    32.61%    passed     59.10%
+ 990  SRR26457502_bin.14    48.55%    failed      0.00%
+ 991  SRR26457502_bin.15    21.56%    failed      0.00%
+ 992  SRR26457502_bin.16    12.09%    failed      0.00%
+ 993  SRR26457502_bin.17    71.37%    failed      0.00%
+ 994  SRR26457502_bin.2     24.11%    failed      0.00%
+ 995  SRR26457502_bin.20    20.21%    failed      0.00%
+ 996  SRR26457502_bin.22    55.94%    failed      3.07%
+ 997  SRR26457502_bin.23    47.14%    failed      0.00%
+ 998  SRR26457502_bin.26    23.39%    failed      0.00%
+ 999  SRR26457502_bin.27    59.57%    failed      0.00%
+1000  SRR26457502_bin.28    15.79%    failed      0.00%
+1001  SRR26457502_bin.29    30.34%    failed      0.00%
+1002  SRR26457502_bin.3     24.72%    failed      1.08%
+1003  SRR26457502_bin.30    22.12%    failed      0.00%
+1004  SRR26457502_bin.31    30.16%    failed      0.04%
+1005  SRR26457502_bin.6     37.73%    failed      0.00%
+1006  SRR26457502_bin.7     33.74%    passed     70.87%
+1007  SRR26457502_bin.9     41.44%    failed      0.15%
+1008  SRR26457505_bin.13    41.38%    passed     32.74%
+1009  SRR26457505_bin.14    35.98%    failed      0.21%
+1010  SRR26457505_bin.15    61.50%    failed      0.26%
+1011  SRR26457505_bin.16    60.35%    failed      0.00%
+1012  SRR26457505_bin.2     56.29%    failed      0.00%
+1013  SRR26457505_bin.20    46.49%    passed      5.76%
+1014  SRR26457505_bin.22    48.25%    failed      0.00%
+1015  SRR26457505_bin.5     41.44%    failed      0.02%
+1016  SRR26457505_bin.6     36.72%    failed      0.00%
+1017  SRR26457507_bin.10    22.40%    failed      0.00%
+1018  SRR26457507_bin.12    40.43%    failed      0.00%
+1019  SRR26457507_bin.13    63.32%    failed      2.12%
+1020  SRR26457507_bin.15    27.20%    failed      0.00%
+1021  SRR26457507_bin.16    40.85%    failed      0.02%
+1022  SRR26457507_bin.21    17.71%    failed      0.00%
+1023  SRR26457507_bin.22    18.69%    failed      0.00%
+1024  SRR26457507_bin.24    35.64%    failed      0.00%
+1025  SRR26457507_bin.25    22.74%    failed      0.00%
+1026  SRR26457507_bin.26    47.78%    passed     15.60%
+1027  SRR26457507_bin.27    13.11%    failed      4.68%
+1028  SRR26457507_bin.28    11.99%    failed      0.00%
+1029  SRR26457507_bin.29    39.40%    passed     28.09%
+1030  SRR26457507_bin.30    52.88%    failed      2.80%
+1031  SRR26457507_bin.31    31.79%    failed      0.00%
+1032  SRR26457507_bin.32    41.92%    failed      0.00%
+1033  SRR26457507_bin.35     9.49%    failed      0.00%
+1034  SRR26457507_bin.37    11.56%    failed      0.00%
+1035  SRR26457507_bin.38    34.85%    failed      0.00%
+1036  SRR26457507_bin.39    35.78%    failed      0.00%
+1037  SRR26457507_bin.4     59.07%    passed      6.63%
+1038  SRR26457507_bin.42     9.61%    failed      0.00%
+1039  SRR26457507_bin.7     11.95%    passed      8.43%
+1040  SRR26457507_bin.8     35.62%    failed      1.78%
+1041  SRR26457507_bin.9     36.32%    failed      0.00%
+1042  SRR26457511_bin.13    30.30%    failed      0.00%
+1043  SRR26457511_bin.16    24.82%    failed      0.08%
+1044  SRR26457511_bin.2     55.88%    failed      0.59%
+1045  SRR26457511_bin.20    23.09%    failed      0.00%
+1046  SRR26457511_bin.21    61.00%    failed      0.00%
+1047  SRR26457511_bin.22    40.55%    failed      0.00%
+1048  SRR26457511_bin.23    28.55%    failed      0.00%
+1049  SRR26457511_bin.24    57.88%    passed     24.34%
+1050  SRR26457511_bin.33    30.16%    failed      0.00%
+1051  SRR26457511_bin.34    38.80%    failed      0.00%
+1052  SRR26457511_bin.35    41.68%    passed      5.08%
+1053  SRR26457511_bin.4      6.51%    passed     70.47%
+1054  SRR26457511_bin.5     47.12%    failed      0.00%
+1055  SRR26457511_bin.7     46.01%    passed     88.09%
+1056  SRR26457511_bin.8     43.45%    failed      0.00%
+1057  SRR26457512_bin.10    63.52%    failed      0.00%
+1058  SRR26457512_bin.12    64.71%    failed      0.00%
+1059  SRR26457512_bin.14    50.26%    failed      2.89%
+1060  SRR26457512_bin.15    30.32%    failed      0.52%
+1061  SRR26457512_bin.16    24.07%    failed      0.00%
+1062  SRR26457512_bin.17    13.84%    failed      0.04%
+1063  SRR26457512_bin.2     37.01%    failed      0.00%
+1064  SRR26457512_bin.3     62.17%    passed      9.99%
+1065  SRR26457512_bin.8     29.92%    passed     11.08%
+1066  SRR26457747_bin.1     40.71%    failed      0.06%
+1067  SRR26457747_bin.10    53.93%    failed      2.61%
+1068  SRR26457747_bin.2     51.07%    passed     49.49%
+1069  SRR26457747_bin.3     46.19%    failed      0.00%
+1070  SRR26457747_bin.5     50.77%    failed      0.07%
+1071  SRR26457747_bin.8     44.16%    failed      0.00%
+1072  SRR26457747_bin.9     60.74%    failed      0.00%
+1073  SRR26457749_bin.1     55.02%    failed      0.00%
+1074  SRR26457749_bin.3     66.08%    failed      0.00%
+1075  SRR26457749_bin.4     37.25%    failed      3.60%
+1076  SRR26457749_bin.6     42.26%    failed      0.00%
+1077  SRR26457749_bin.7     61.34%    failed      0.57%
+1078  SRR26457749_bin.9     62.47%    passed      7.27%
+1079  SRR26457752_bin.10    48.97%    failed      0.95%
+1080  SRR26457752_bin.11    33.34%    failed      0.00%
+1081  SRR26457752_bin.13    57.86%    failed      0.00%
+1082  SRR26457752_bin.14    56.24%    failed      0.00%
+1083  SRR26457752_bin.18    26.73%    failed      0.00%
+1084  SRR26457752_bin.19    49.29%    failed      0.00%
+1085  SRR26457752_bin.20    45.87%    failed      0.00%
+1086  SRR26457752_bin.23    53.02%    passed     20.66%
+1087  SRR26457752_bin.24    48.03%    passed     19.56%
+1088  SRR26457752_bin.25    22.66%    failed      0.00%
+1089  SRR26457752_bin.3     32.01%    failed      0.00%
+1090  SRR26457752_bin.4     52.28%    passed     11.76%
+1091  SRR26457752_bin.5     56.51%    failed      0.00%
+1092  SRR26457752_bin.9     19.04%    failed      0.00%
+1093  SRR26457778_bin.10    41.20%    failed      0.00%
+1094  SRR26457778_bin.12    30.98%    failed      0.01%
+1095  SRR26457778_bin.13    61.89%    passed      9.10%
+1096  SRR26457778_bin.14    34.45%    failed      0.00%
+1097  SRR26457778_bin.16    57.76%    failed      0.03%
+1098  SRR26457778_bin.17    35.96%    failed      0.28%
+1099  SRR26457778_bin.18    25.97%    failed      0.16%
+1100  SRR26457778_bin.2      8.60%    failed      0.00%
+1101  SRR26457778_bin.22    26.51%    failed      0.00%
+1102  SRR26457778_bin.25    56.97%    failed      0.25%
+1103  SRR26457778_bin.4     26.23%    failed      0.00%
+1104  SRR26457778_bin.5     32.17%    passed      9.11%
+1105  SRR26457778_bin.7     43.53%    failed      0.01%
+1106  SRR26457778_bin.8     53.10%    failed      0.00%
+1107  SRR26457778_bin.9     22.40%    passed     30.62%
+1108  SRR26663054_bin.2     67.91%    failed      0.01%
+1109  SRR26663069_bin.1     11.22%    failed      0.00%
+1110  SRR26663069_bin.2     39.32%    failed      0.00%
+1111  SRR26663069_bin.3     45.83%    failed      0.94%
+1112  SRR26663069_bin.5     41.40%    failed      3.59%
+1113  SRR26663093_bin.1     15.41%    failed      1.92%
+1114  SRR26663093_bin.10    18.71%    failed      0.35%
+1115  SRR26663093_bin.11    36.30%    passed      7.82%
+1116  SRR26663093_bin.13    47.90%    failed      0.02%
+1117  SRR26663093_bin.14    16.34%    failed      0.08%
+1118  SRR26663093_bin.15    58.14%    failed      0.00%
+1119  SRR26663093_bin.16    38.26%    failed      0.02%
+1120  SRR26663093_bin.17    16.14%    passed     68.21%
+1121  SRR26663093_bin.18    44.32%    passed     17.30%
+1122  SRR26663093_bin.19    35.35%    failed      0.00%
+1123  SRR26663093_bin.2     42.75%    passed      8.55%
+1124  SRR26663093_bin.20    50.02%    failed      0.04%
+1125  SRR26663093_bin.21    26.99%    passed      8.16%
+1126  SRR26663093_bin.3     51.13%    failed      0.05%
+1127  SRR26663093_bin.4     58.64%    passed     37.76%
+1128  SRR26663093_bin.5     67.10%    passed      7.24%
+1129  SRR26663093_bin.7     35.50%    failed      1.14%
+1130  SRR26663093_bin.8     64.97%    failed      0.00%
+1131  SRR26663121_bin.1     35.54%    passed     42.84%
+1132  SRR26663121_bin.2      7.43%    failed      0.00%
+1133  SRR26663121_bin.4     45.71%    failed      0.00%
+1134  SRR26663121_bin.5     57.33%    failed      0.00%
+1135  SRR26663121_bin.6     60.25%    passed     17.48%
+1136  SRR26663121_bin.7     45.49%    failed      0.00%
+1137  SRR26663121_bin.9     43.07%    failed      0.00%
+1138  SRR26663125_bin.10    49.58%    failed      0.60%
+1139  SRR26663125_bin.12    50.73%    failed      0.00%
+1140  SRR26663125_bin.13    56.45%    passed     56.11%
+1141  SRR26663125_bin.2     39.52%    failed      0.00%
+1142  SRR26663125_bin.5     55.42%    failed      0.00%
+1143  SRR26663160_bin.1      5.02%    failed      0.00%
+1144  SRR26663160_bin.2     42.87%    failed      0.00%
+1145  SRR26663160_bin.4     50.46%    failed      0.01%
+1146  SRR26663160_bin.7     67.69%    passed     13.73%
+1147  SRR26663163_bin.14    21.62%    failed      0.00%
+1148  SRR26663163_bin.2     45.49%    failed      0.00%
+1149  SRR26663163_bin.21    35.13%    failed      0.00%
+1150  SRR26663163_bin.22    54.15%    failed      0.01%
+1151  SRR26663163_bin.26    40.98%    failed      0.77%
+1152  SRR26663163_bin.29    39.91%    failed      0.00%
+1153  SRR26663163_bin.3     56.83%    passed      8.63%
+1154  SRR26663163_bin.32    38.48%    failed      0.00%
+1155  SRR26663163_bin.36    59.23%    passed      9.92%
+1156  SRR26663163_bin.38    11.00%    failed      1.46%
+1157  SRR26663163_bin.4     49.72%    failed      0.01%
+1158  SRR26663163_bin.40    50.04%    failed      0.00%
+1159  SRR26663163_bin.6     48.65%    failed      0.00%
+1160  SRR26663163_bin.7     51.79%    failed      0.47%
+1161  SRR26663179_bin.1     41.06%    failed      0.00%
+1162  SRR26663179_bin.4      5.94%    failed      0.00%
+1163  SRR26663179_bin.6     64.06%    passed      5.45%
+1164  SRR26700323_bin.4     55.92%    failed      0.24%
+1165  SRR26700324_bin.2     14.46%    failed      0.03%
+1166  SRR26700325_bin.2     48.93%    passed     36.66%
+1167  SRR26700330_bin.2     33.02%    failed      0.00%
+1168  SRR26700332_bin.5     53.81%    failed      0.03%
+1169  SRR28085318_bin.12    40.23%    failed      0.00%
+1170  SRR28085318_bin.15    35.19%    failed      0.00%
+1171  SRR28085318_bin.18    53.71%    failed      0.09%
+1172  SRR28085318_bin.19    21.15%    failed      0.00%
+1173  SRR28085318_bin.23    45.15%    passed      6.64%
+1174  SRR28085318_bin.24    59.97%    failed      1.22%
+1175  SRR28085318_bin.26    56.63%    passed     21.49%
+1176  SRR28085318_bin.36    55.94%    failed      0.00%
+1177  SRR28085318_bin.39    39.04%    failed      0.70%
+1178  SRR28085318_bin.42    59.25%    failed      1.69%
+1179  SRR28085319_bin.1     20.77%    failed      0.00%
+1180  SRR28085319_bin.10     7.21%    passed     31.48%
+1181  SRR28085319_bin.15    30.90%    failed      0.00%
+1182  SRR28085319_bin.16    38.52%    failed      0.00%
+1183  SRR28085319_bin.2     37.01%    failed      0.00%
+1184  SRR28085319_bin.21    29.31%    failed      0.00%
+1185  SRR28085319_bin.22    26.15%    failed      0.00%
+1186  SRR28085319_bin.23    26.57%    failed      0.00%
+1187  SRR28085319_bin.27    38.88%    passed     15.81%
+1188  SRR28085319_bin.29    20.12%    failed      0.26%
+1189  SRR28085319_bin.34    66.38%    failed      0.00%
+1190  SRR28085319_bin.40    55.84%    passed     62.44%
+1191  SRR28085319_bin.6     34.45%    passed     27.16%
+1192  SRR28085321_bin.1     44.78%    failed      0.01%
+1193  SRR28085321_bin.13    56.53%    failed      0.00%
+1194  SRR28085321_bin.16    21.98%    failed      0.14%
+1195  SRR28085321_bin.31    11.32%    failed      0.00%
+1196  SRR28085321_bin.39    18.55%    failed      1.47%
+1197  SRR28085321_bin.6     42.12%    failed      0.00%
+1198  SRR28085321_bin.9     33.88%    failed      0.00%
+1199  SRR28085322_bin.1     14.93%    failed      0.00%
+1200  SRR28085322_bin.14    54.86%    failed      0.00%
+1201  SRR28085322_bin.16    64.28%    passed     25.71%
+1202  SRR28085322_bin.24    20.51%    passed      9.53%
+1203  SRR28085322_bin.3     63.52%    failed      0.15%
+1204  SRR28085322_bin.4     50.58%    failed      0.00%
+1205  SRR28085322_bin.5     50.77%    failed      0.00%
+1206  SRR28085322_bin.9     53.20%    failed      0.51%
+1207  SRR28085323_bin.15    20.47%    failed      0.00%
+1208  SRR28085323_bin.19    50.36%    failed      0.06%
+1209  SRR28085323_bin.22    66.94%    failed      0.00%
+1210  SRR28085323_bin.3     48.07%    failed      0.28%
+1211  SRR28085323_bin.5     15.37%    failed      0.01%
+1212  SRR28085323_bin.7     47.93%    failed      3.26%
+1213  SRR28085323_bin.8     24.36%    failed      0.01%
+1214  SRR28085324_bin.1     20.63%    failed      0.00%
+1215  SRR28085324_bin.11    25.77%    failed      0.00%
+1216  SRR28085324_bin.18    22.38%    passed     30.91%
+1217  SRR28085324_bin.6     54.37%    failed      0.29%
+1218  SRR28085324_bin.8     22.58%    failed      0.00%
+1219  SRR28085329_bin.14    31.91%    failed      0.03%
+1220  SRR28085329_bin.19    35.19%    failed      0.00%
+1221  SRR28085329_bin.22    50.02%    failed      0.60%
+1222  SRR28085329_bin.3     40.98%    failed      0.00%
+1223  SRR28085329_bin.32    58.20%    failed      0.00%
+1224  SRR28085329_bin.36    66.64%    failed      0.00%
+1225  SRR28085329_bin.6     39.79%    failed      0.00%
+1226  SRR28085329_bin.8     24.68%    failed      0.00%
+1227  SRR28209954_bin.1     61.32%    failed      0.28%
+1228  SRR28209957_bin.1     39.89%    failed      0.40%
+1229  SRR28273845_bin.1     37.97%    failed      1.34%
+1230  SRR28522298_bin.1     25.91%    passed      7.14%
+1231  SRR28522298_bin.2     51.31%    failed      0.00%
+1232  SRR28522298_bin.3     27.07%    failed      0.53%
+1233  SRR28522298_bin.4     61.97%    failed      1.56%
+1234  SRR28522298_bin.5     62.61%    passed     27.44%
+1235  SRR28522321_bin.1     53.81%    failed      0.00%
+1236  SRR28522321_bin.2     65.93%    failed      0.08%
+1237  SRR28522321_bin.3     61.02%    passed     61.17%
+1238  SRR28522321_bin.4     55.84%    failed      0.00%
+1239  SRR28522321_bin.5     59.59%    passed      5.96%
+1240  SRR28522321_bin.6     53.49%    passed     50.89%
+1241  SRR28522322_bin.1     61.18%    failed      4.97%
+1242  SRR28522322_bin.2     22.93%    failed      0.00%
+1243  SRR28522322_bin.3     51.97%    passed     80.27%
+1244  SRR28522322_bin.4     14.18%    failed      0.00%
+1245  SRR28522322_bin.5     60.94%    passed     14.47%
+1246  SRR28522322_bin.6     42.71%    failed      0.00%
+1247  SRR28522322_bin.7     25.18%    failed      0.00%
+1248  SRR28522324_bin.1     36.22%    failed      0.00%
+1249  SRR28522324_bin.2     45.10%    failed      0.47%
+1250  SRR28522324_bin.3     32.80%    failed      1.23%
+1251  SRR28527153_bin.12    55.08%    passed      6.64%
+1252  SRR28527153_bin.8     37.31%    passed     53.26%
+1253  SRR28527155_bin.10    40.59%    failed      0.02%
+1254  SRR28527155_bin.4     36.52%    failed      0.64%
+1255  SRR28527157_bin.1     14.99%    passed     60.84%
+1256  SRR28527157_bin.8     56.57%    failed      0.06%
+1257  SRR28527159_bin.8     26.41%    failed      0.90%
+1258  SRR28552078_bin.10    12.13%    failed      0.83%
+1259  SRR28552078_bin.11    57.39%    passed     54.76%
+1260  SRR28552078_bin.12    15.03%    passed     37.35%
+1261  SRR28552078_bin.13    51.39%    failed      0.00%
+1262  SRR28552078_bin.14    15.73%    failed      0.03%
+1263  SRR28552078_bin.15    32.05%    failed      0.00%
+1264  SRR28552078_bin.16    40.31%    failed      0.03%
+1265  SRR28552078_bin.2     31.77%    passed     12.26%
+1266  SRR28552078_bin.20    32.80%    passed      9.09%
+1267  SRR28552078_bin.21    36.18%    failed      2.44%
+1268  SRR28552078_bin.22    30.94%    failed      0.00%
+1269  SRR28552078_bin.24    50.85%    failed      0.00%
+1270  SRR28552078_bin.27    16.22%    passed      9.92%
+1271  SRR28552078_bin.29    20.00%    failed      0.11%
+1272  SRR28552078_bin.3     11.50%    failed      0.21%
+1273  SRR28552078_bin.30    16.68%    passed     34.76%
+1274  SRR28552078_bin.31     6.93%    failed      0.77%
+1275  SRR28552078_bin.32    25.99%    failed      0.09%
+1276  SRR28552078_bin.6     22.92%    passed     73.57%
+1277  SRR28552078_bin.9     13.48%    failed      0.36%
+1278  SRR28552079_bin.1     59.13%    failed      0.00%
+1279  SRR28552079_bin.10    12.21%    failed      0.70%
+1280  SRR28552079_bin.12    11.62%    failed      2.51%
+1281  SRR28552079_bin.14    36.66%    failed      0.00%
+1282  SRR28552079_bin.16    25.32%    failed      0.00%
+1283  SRR28552079_bin.17    15.41%    failed      0.00%
+1284  SRR28552079_bin.18    29.59%    passed     62.17%
+1285  SRR28552079_bin.19    33.00%    failed      0.00%
+1286  SRR28552079_bin.21    54.41%    failed      1.22%
+1287  SRR28552079_bin.22    52.78%    failed      0.00%
+1288  SRR28552079_bin.23    39.97%    passed     82.50%
+1289  SRR28552079_bin.24    18.41%    passed      7.74%
+1290  SRR28552079_bin.6     37.89%    failed      0.00%
+1291  SRR28552079_bin.7     58.38%    passed     15.72%
+1292  SRR28552079_bin.8     38.86%    failed      0.01%
+1293  SRR28552080_bin.1     23.81%    failed      0.00%
+1294  SRR28552080_bin.13     4.77%    failed      4.43%
+1295  SRR28552080_bin.14    25.73%    failed      0.00%
+1296  SRR28552080_bin.15    22.24%    passed     31.80%
+1297  SRR28552080_bin.17    53.59%    failed      0.01%
+1298  SRR28552080_bin.18    19.68%    failed      1.41%
+1299  SRR28552080_bin.19    26.47%    failed      0.00%
+1300  SRR28552080_bin.20    37.25%    failed      0.00%
+1301  SRR28552080_bin.3     31.16%    failed      0.02%
+1302  SRR28552080_bin.4     44.86%    passed     64.40%
+1303  SRR28552080_bin.9     63.56%    failed      0.00%
+1304  SRR29333077_bin.1     50.95%    failed      1.27%
+1305  SRR29333077_bin.2      8.16%    failed      0.14%
+1306  SRR29333077_bin.4     13.84%    failed      2.68%
+1307  SRR29333077_bin.5     12.41%    passed      6.46%
+1308  SRR29333077_bin.6     21.19%    passed     15.05%
+1309  SRR29333117_bin.1     41.88%    passed     23.31%
+1310  SRR29333117_bin.3     44.68%    passed     34.37%
+1311  SRR29784860_bin.1     26.25%    passed     35.03%
+1312  SRR29784860_bin.4      9.87%    failed      0.00%
+1313  SRR29784861_bin.1      4.79%    failed      0.14%
+1314  SRR29784861_bin.2     31.24%    passed      6.35%
+1315  SRR29784861_bin.3     54.31%    failed      0.74%
+1316  SRR32316327_bin.11    60.15%    failed      0.00%
+1317  SRR32316327_bin.14    38.13%    failed      0.00%
+1318  SRR32316327_bin.15    50.38%    passed     55.10%
+1319  SRR32316327_bin.2     38.50%    passed     13.64%
+1320  SRR32316328_bin.10    43.11%    passed     94.11%
+1321  SRR32316328_bin.12    38.13%    failed      0.00%
+1322  SRR32316328_bin.13    49.88%    passed     51.50%
+1323  SRR32316328_bin.16    37.79%    failed      0.00%
+1324  SRR32316328_bin.22    54.75%    failed      0.00%
+1325  SRR32316328_bin.4     64.46%    failed      0.41%
+1326  SRR32316328_bin.5     41.34%    failed      0.00%
+1327  SRR32316328_bin.9     37.71%    failed      0.00%
+1328  SRR32316329_bin.1      9.69%    failed      0.00%
+1329  SRR32316329_bin.10    63.48%    failed      3.65%
+1330  SRR32316329_bin.11    68.67%    failed      0.00%
+1331  SRR32316329_bin.12    24.36%    failed      0.00%
+1332  SRR32316329_bin.13    47.18%    failed      0.01%
+1333  SRR32316329_bin.2     36.48%    passed     17.54%
+1334  SRR32316329_bin.20    23.89%    failed      1.03%
+1335  SRR32316329_bin.21    40.65%    failed      0.00%
+1336  SRR32316329_bin.22    41.98%    failed      0.00%
+1337  SRR32316329_bin.23    60.98%    passed      5.70%
+1338  SRR32316329_bin.25    42.00%    failed      0.00%
+1339  SRR32316329_bin.29    67.18%    failed      0.00%
+1340  SRR32316329_bin.3     44.60%    passed     65.42%
+1341  SRR32316329_bin.4     50.87%    failed      1.03%
+1342  SRR32316329_bin.5     50.89%    failed      0.00%
+1343  SRR32316329_bin.7     12.19%    failed      0.00%
+1344  SRR32316329_bin.8     48.29%    failed      0.00%
+1345  SRR32316330_bin.1     40.15%    failed      0.00%
+1346  SRR32316330_bin.10    42.20%    failed      0.00%
+1347  SRR32316330_bin.4     26.23%    passed      5.69%
+1348  SRR32316330_bin.8     11.93%    passed     26.36%
+1349  SRR32316331_bin.5     25.16%    failed      0.08%
+1350  SRR32316332_bin.10    56.16%    failed      0.00%
+1351  SRR32316332_bin.11    28.18%    failed      0.00%
+1352  SRR32316332_bin.12    62.29%    passed     33.25%
+1353  SRR32316332_bin.15    45.31%    failed      0.00%
+1354  SRR32316332_bin.16    51.95%    failed      0.00%
+1355  SRR32316332_bin.17    41.78%    passed     22.56%
+1356  SRR32316332_bin.18    10.11%    passed     71.80%
+1357  SRR32316332_bin.19    13.98%    passed     45.41%
+1358  SRR32316332_bin.2     14.34%    failed      0.00%
+1359  SRR32316332_bin.23     9.81%    passed     30.66%
+1360  SRR32316332_bin.24    64.30%    passed     45.55%
+1361  SRR32316332_bin.26    55.14%    failed      0.00%
+1362  SRR32316332_bin.5     30.18%    failed      0.00%
+1363  SRR32316332_bin.7     33.60%    failed      0.00%
+1364  SRR32316332_bin.8     27.07%    passed      5.67%
+1365  SRR32316334_bin.11    47.40%    passed     13.02%
+1366  SRR32316334_bin.12    49.19%    failed      0.00%
+1367  SRR32316334_bin.14    45.81%    failed      0.00%
+1368  SRR32316334_bin.3     54.01%    failed      0.00%
+1369  SRR32316334_bin.4     18.05%    failed      0.00%
+1370  SRR32316334_bin.8     46.27%    failed      0.00%
+1371  SRR32316335_bin.1     39.28%    passed     21.30%
+1372  SRR32316335_bin.11    45.81%    failed      0.01%
+1373  SRR32316335_bin.13    52.66%    failed      0.00%
+1374  SRR32316335_bin.14    30.08%    passed     80.30%
+1375  SRR32316335_bin.3     42.55%    failed      0.01%
+1376  SRR32316335_bin.4     57.43%    passed     25.58%
+1377  SRR32316335_bin.7     45.97%    failed      0.00%
+1378  SRR32316335_bin.9     24.90%    failed      0.00%
+1379  SRR32316336_bin.2     45.67%    passed     11.60%
+1380  SRR32316336_bin.3     57.43%    failed      0.01%
+1381  SRR32316336_bin.5     44.48%    failed      0.00%
+1382  SRR32316336_bin.6     47.32%    failed      1.10%
+1383  SRR32316336_bin.7     59.73%    failed      0.41%
+1384  SRR32316336_bin.9     20.23%    failed      0.00%
+1385  SRR32316337_bin.10    50.38%    failed      0.00%
+1386  SRR32316337_bin.11    57.29%    failed      0.00%
+1387  SRR32316337_bin.13    38.19%    passed     13.84%
+1388  SRR32316337_bin.14    20.69%    passed     21.67%
+1389  SRR32316337_bin.4     51.01%    failed      0.00%
+1390  SRR32316337_bin.6     14.52%    failed      0.00%
+1391  SRR32316338_bin.1     50.87%    failed      0.08%
+1392  SRR32316338_bin.7     68.03%    failed      1.74%
+1393  SRR32316339_bin.2     43.98%    failed      2.24%
+1394  SRR32316339_bin.5     45.67%    failed      0.00%
+1395  SRR32316339_bin.6     35.21%    failed      0.00%
+1396  SRR32316340_bin.2     29.49%    failed      0.01%
+1397  SRR32316340_bin.3     38.24%    failed      0.00%
+1398  SRR32316340_bin.5     37.67%    failed      3.46%
+1399  SRR32316342_bin.2      5.04%    failed      0.00%
+1400  SRR32316342_bin.4     63.68%    failed      1.21%
+1401  SRR32316342_bin.5     16.78%    passed     29.89%
+1402  SRR32316342_bin.6     52.68%    failed      0.08%
+1403  SRR32316343_bin.1     15.81%    failed      1.41%
+1404  SRR32316344_bin.4     44.34%    passed     32.11%
+1405  SRR32316345_bin.11    15.23%    failed      0.01%
+1406  SRR32316345_bin.12    14.97%    failed      0.67%
+1407  SRR32316345_bin.13     9.29%    failed      0.00%
+1408  SRR32316345_bin.15    15.13%    failed      0.00%
+1409  SRR32316345_bin.17    19.38%    failed      0.00%
+1410  SRR32316345_bin.19    40.33%    failed      0.00%
+1411  SRR32316345_bin.21     5.58%    failed      0.00%
+1412  SRR32316345_bin.23    62.61%    failed      1.81%
+1413  SRR32316345_bin.27    19.10%    failed      0.00%
+1414  SRR32316345_bin.3     58.96%    failed      0.00%
+1415  SRR32316345_bin.7     49.34%    failed      0.00%
+1416  SRR32316345_bin.8     37.99%    failed      0.00%
+1417  SRR32316346_bin.1     35.84%    passed     23.67%
+1418  SRR32316346_bin.11    21.39%    failed      0.00%
+1419  SRR32316346_bin.14    29.61%    failed      0.00%
+1420  SRR32316346_bin.21    55.78%    passed     21.66%
+1421  SRR32316346_bin.6      6.51%    failed      1.05%
+1422  SRR32316346_bin.8     11.93%    failed      0.00%
+1423  SRR32316346_bin.9      9.19%    passed     11.39%
+1424  SRR32466021_bin.3     56.00%    failed      0.00%
+1425  SRR32466021_bin.7     39.18%    failed      1.14%
+1426  SRR32466022_bin.1     55.18%    failed      4.71%
+1427  SRR32466022_bin.3     35.05%    failed      0.00%
+1428  SRR32466022_bin.5     63.30%    failed      3.81%
+1429  SRR32466022_bin.6      2.64%    passed     21.37%
+1430  SRR32466022_bin.8     51.89%    failed      1.24%
+1431  SRR32466022_bin.9     54.79%    failed      0.09%
+1432  SRR32466023_bin.1     10.94%    failed      0.00%
+1433  SRR32466023_bin.2     39.08%    failed      0.01%
+1434  SRR32466023_bin.3     41.00%    failed      3.53%
+1435  SRR32466024_bin.1     55.30%    failed      0.14%
+1436  SRR32466025_bin.1     22.00%    passed     13.98%
+1437  SRR32466025_bin.11    41.16%    failed      1.10%
+1438  SRR32466025_bin.13    48.59%    failed      0.00%
+1439  SRR32466025_bin.14    51.09%    failed      1.87%
+1440  SRR32466025_bin.15    40.33%    passed     12.36%
+1441  SRR32466025_bin.2     12.43%    failed      0.00%
+1442  SRR32466025_bin.8     43.71%    passed     19.36%
+1443  SRR32466025_bin.9     22.34%    failed      0.00%
+1444  SRR32466026_bin.1     18.11%    failed      4.15%
+1445  SRR32466026_bin.2     44.68%    passed      8.65%
+1446  SRR32466026_bin.3     18.78%    failed      3.17%
+1447  SRR32466031_bin.5      9.51%    passed     36.28%
+1448  SRR32466054_bin.1     55.88%    passed      9.21%
+1449  SRR5152881_bin.1      50.60%    failed      0.02%
+1450  SRR5512132_bin.4      51.55%    failed      0.01%
+1451  SRR5512133_bin.1      30.22%    passed      6.94%
+1452  SRR5512133_bin.2      50.02%    failed      0.00%
+1453  SRR5512133_bin.4      41.48%    failed      0.00%
+1454  SRR5512133_bin.5      60.92%    failed      0.00%
+1455  SRR5512141_bin.1      48.27%    passed     17.62%
+1456  SRR5512141_bin.2      42.59%    passed     22.25%
+1457  SRR6201908_bin.2      52.34%    failed      0.00%
+1458  SRR6201923_bin.1      60.03%    failed      0.00%
+1459  SRR7011944_bin.3      65.49%    passed     33.79%
+1460  SRR7011945_bin.2      64.75%    passed     83.48%
+1461  SRR7011954_bin.1      34.55%    failed      0.00%
+1462  SRR7011991_bin.10     42.61%    passed     31.23%
+1463  SRR7011991_bin.13     25.30%    failed      0.00%
+1464  SRR7011991_bin.15     41.52%    failed      0.00%
+1465  SRR7011991_bin.16     43.05%    failed      0.75%
+1466  SRR7011991_bin.20     54.23%    failed      0.00%
+1467  SRR7011991_bin.22     13.82%    failed      2.44%
+1468  SRR7011991_bin.3      26.39%    passed     50.44%
+1469  SRR7011991_bin.4      50.38%    failed      0.00%
+1470  SRR7011991_bin.5      30.26%    failed      2.80%
+1471  SRR7011991_bin.7      37.27%    failed      0.00%
+1472  SRR7011995_bin.3      56.89%    failed      0.06%
+1473  SRR7011995_bin.5      55.84%    failed      4.39%
+1474  SRR7011996_bin.4      61.00%    passed     29.46%
+1475  SRR7011996_bin.5      52.54%    failed      0.00%
+1476  SRR7011996_bin.6      32.76%    failed      0.01%
+1477  SRR7015886_bin.14     49.44%    failed      1.26%
+1478  SRR7015886_bin.3      58.80%    passed     12.33%
+1479  SRR7015886_bin.4      63.92%    failed      1.90%
+1480  SRR7015886_bin.9      59.85%    passed     59.19%
+1481  SRR7015887_bin.8      40.17%    failed      0.84%
+1482  SRR7015891_bin.1      35.03%    failed      0.00%
+1483  SRR7015891_bin.4      41.92%    failed      0.00%
+1484  SRR7015891_bin.5      21.76%    failed      0.00%
+1485  SRR7015921_bin.12     45.19%    failed      0.05%
+1486  SRR7015921_bin.3      39.34%    failed      0.66%
+1487  SRR7015921_bin.4       8.02%    failed      0.15%
+1488  SRR7015921_bin.8      55.96%    passed     11.90%
+1489  SRR7015921_bin.9      29.79%    passed     21.87%
+1490  SRR7026201_bin.1      57.29%    failed      0.22%
+1491  SRR7026201_bin.3      41.78%    failed      0.37%
+1492  SRR7026202_bin.6      56.91%    passed      8.59%
+1493  SRR7026234_bin.3      62.51%    failed      2.07%
+1494  SRR7026234_bin.5      66.56%    failed      0.26%
+1495  SRR7026234_bin.6      50.58%    failed      0.00%
+1496  SRR7026234_bin.9      53.91%    passed     33.54%
+1497  SRR7026237_bin.2      27.07%    failed      0.42%
+1498  SRR7026237_bin.4      47.95%    failed      4.93%
+1499  SRR7026237_bin.5      39.12%    failed      0.00%
+1500  SRR7026238_bin.4      57.15%    failed      0.00%
+1501  SRR7026313_bin.3      56.69%    passed     13.66%
+1502  SRR7026336_bin.6      74.15%    passed     22.65%
+1503  SRR7026337_bin.4      57.03%    failed      4.51%
+1504  SRR7026343_bin.1      60.13%    failed      0.00%
+1505  SRR7026343_bin.2      29.31%    failed      0.00%
+1506  SRR7026343_bin.5      61.68%    failed      0.00%
+1507  SRR7026343_bin.8      52.03%    failed      1.02%
+1508  SRR7026344_bin.2      58.30%    failed      1.29%
+1509  SRR7026345_bin.1      39.83%    failed      0.00%
+1510  SRR7026345_bin.7      20.19%    failed      0.01%
+1511  SRR7026346_bin.1      58.20%    failed      0.00%
+1512  SRR7026370_bin.3      53.55%    passed     29.69%
+1513  SRR7026372_bin.6      57.07%    passed     95.52%
+1514  SRR7026372_bin.8      52.48%    failed      1.19%
+1515  SRR7026373_bin.1      61.80%    passed      9.45%
+1516  SRR7026374_bin.2      54.61%    failed      4.24%
+1517  SRR7026374_bin.3      66.74%    failed      2.83%
+1518  SRR7026473_bin.2      40.29%    passed     87.91%
+1519  SRR7026473_bin.3      56.37%    failed      3.43%
+1520  SRR7026473_bin.4      50.42%    passed      6.59%
+1521  SRR7026473_bin.5      35.03%    failed      0.00%
+1522  SRR7026474_bin.10     25.87%    passed     26.85%
+1523  SRR7026474_bin.12     52.50%    failed      0.49%
+1524  SRR7026474_bin.14     62.39%    failed      1.18%
+1525  SRR7026474_bin.4      58.66%    passed     34.80%
+1526  SRR7026475_bin.10     61.76%    passed     14.63%
+1527  SRR7026475_bin.14     47.72%    failed      1.12%
+1528  SRR7026475_bin.5      25.36%    passed      5.59%
+1529  SRR7026475_bin.6      22.18%    failed      0.00%
+1530  SRR7026476_bin.11     62.93%    passed     20.65%
+1531  SRR7026476_bin.3      60.15%    passed     38.68%
+1532  SRR7026477_bin.2      32.78%    failed      0.00%
+1533  SRR7026477_bin.6      50.56%    failed      0.00%
+1534  SRR7026477_bin.9      57.96%    passed     77.49%
+1535  SRR7026568_bin.10     52.12%    failed      0.00%
+1536  SRR7026568_bin.12     57.84%    failed      0.11%
+1537  SRR7026568_bin.14     15.93%    failed      2.77%
+1538  SRR7026568_bin.3      43.33%    failed      0.00%
+1539  SRR7026568_bin.5      28.91%    failed      0.00%
+1540  SRR7026568_bin.6      35.94%    passed     22.16%
+1541  SRR7026568_bin.7      40.43%    failed      0.00%
+1542  SRR7026568_bin.8      31.57%    passed     40.94%
+1543  SRR7026568_bin.9      15.77%    failed      0.00%
+1544  SRR7026569_bin.2      51.23%    passed     14.97%
+1545  SRR7026569_bin.3      42.79%    failed      0.02%
+1546  SRR7026569_bin.8      31.43%    failed      2.21%
+1547  SRR7026569_bin.9      71.68%    failed      0.00%
+1548  SRR7524600_bin.1      38.86%    passed     36.41%
+1549  SRR8552836_bin.4      62.55%    failed      2.72%
+1550  SRR8552836_bin.5      36.85%    failed      0.00%
+1551  SRR8552836_bin.6      57.88%    passed     40.62%
+1552  SRR8552838_bin.1      36.14%    failed      0.07%
+1553  SRR8552838_bin.2      49.29%    failed      0.00%
+1554  SRR8552838_bin.5      64.30%    passed     13.94%
+1555  SRR8552838_bin.6      75.50%    passed     17.08%
+1556  SRR8552839_bin.1       8.38%    failed      0.01%
+1557  SRR8552840_bin.2      12.43%    failed      0.08%
+1558  SRR8552840_bin.3      52.62%    failed      0.00%
+1559  SRR8552840_bin.7      46.64%    failed      0.00%
+1560  SRR8552841_bin.7      63.05%    failed      0.00%
+1561  SRR8552841_bin.8      52.88%    passed     50.73%
+1562  SRR8552841_bin.9      54.73%    failed      1.27%
+1563  SRR8552842_bin.1      45.83%    failed      0.00%
+1564  SRR8552842_bin.10     46.94%    failed      0.00%
+1565  SRR8552842_bin.11     67.99%    failed      0.00%
+1566  SRR8552842_bin.12     42.67%    failed      0.00%
+1567  SRR8552842_bin.13     42.22%    failed      0.00%
+1568  SRR8552842_bin.14      9.15%    failed      0.00%
+1569  SRR8552842_bin.15     51.49%    failed      0.53%
+1570  SRR8552842_bin.16     32.82%    failed      0.33%
+1571  SRR8552842_bin.17     25.32%    failed      0.00%
+1572  SRR8552842_bin.2      49.98%    failed      0.08%
+1573  SRR8552842_bin.3      29.11%    failed      0.00%
+1574  SRR8552842_bin.7      46.56%    failed      0.80%
+1575  SRR8552843_bin.2      48.49%    failed      4.98%
+1576  SRR8552843_bin.4      42.71%    failed      0.00%
+1577  SRR8552843_bin.7      60.80%    passed     52.52%
+1578  SRR8552844_bin.13     57.13%    failed      0.16%
+1579  SRR8552844_bin.4      10.70%    failed      0.26%
+1580  SRR8552844_bin.5      28.79%    failed      4.18%
+1581  SRR8552844_bin.8      45.04%    passed     24.47%
+1582  SRR8552845_bin.2      61.04%    passed     17.16%
+1583  SRR8552845_bin.3      18.84%    failed      0.21%
+1584  SRR8552845_bin.6      24.32%    failed      0.40%
+1585  SRR8552845_bin.7      49.78%    passed     82.90%
+1586  SRR8552909_bin.4      36.14%    passed      9.30%
+1587  SRR8552909_bin.6      32.55%    failed      0.00%
+1588  SRR8552910_bin.1      53.08%    failed      0.00%
+1589  SRR8552913_bin.2      44.70%    failed      0.00%
+1590  SRR8552915_bin.3      35.98%    failed      0.79%
+1591  SRR8552918_bin.2      42.39%    failed      0.01%
+1592  SRR8552918_bin.3      54.88%    passed     13.69%
+1593  SRR8552918_bin.7      62.09%    failed      0.00%
+1594  SRR8552936_bin.3      63.60%    failed      0.00%
+1595  SRR8552938_bin.1      14.28%    failed      0.34%
+1596  SRR8552939_bin.1      57.66%    failed      0.10%
+1597  SRR8552939_bin.2      57.66%    failed      0.00%
+1598  SRR8552939_bin.4      44.98%    failed      2.29%
+1599  SRR8552940_bin.3      26.51%    failed      0.85%
+1600  SRR8552940_bin.4      47.36%    failed      0.02%
+1601  SRR8552940_bin.6      28.18%    failed      0.01%
+1602  SRR8552944_bin.11     62.45%    passed     12.31%
+1603  SRR8552944_bin.12     50.66%    failed      0.01%
+1604  SRR8552944_bin.14     28.30%    failed      4.78%
+1605  SRR8552944_bin.20     50.73%    failed      0.21%
+1606  SRR8552947_bin.6      14.79%    failed      0.16%
+1607  SRR8552947_bin.9      56.99%    passed     36.87%
+1608  SRR8552948_bin.3      51.31%    passed      5.60%
+1609  SRR8552948_bin.4      13.84%    failed      0.08%
+1610  SRR8553620_bin.5      55.36%    failed      0.00%
+1611  SRR8553622_bin.10     47.32%    passed     14.10%
+1612  SRR8553622_bin.11     51.99%    failed      0.00%
+1613  SRR8553622_bin.14     43.43%    failed      0.00%
+1614  SRR8553622_bin.8      26.17%    failed      3.52%
+1615  SRR8553623_bin.5      67.30%    failed      0.00%
+1616  SRR8553624_bin.2      18.53%    failed      0.00%
+1617  SRR8553624_bin.3      34.61%    failed      0.00%
+1618  SRR8553624_bin.5      41.30%    failed      0.00%
+1619  SRR8553624_bin.6      55.20%    failed      0.00%
+1620  SRR8553625_bin.2      16.88%    failed      0.22%
+1621  SRR8553627_bin.11     59.69%    failed      0.00%
+1622  SRR8553627_bin.12     67.28%    passed     15.76%
+1623  SRR8553627_bin.2      37.91%    failed      0.01%
+1624  SRR8553627_bin.5      57.29%    failed      0.01%
+1625  SRR8553628_bin.1      60.19%    failed      0.00%
+1626  SRR8553628_bin.6      47.06%    passed     74.43%
+1627  SRR8553629_bin.7      39.24%    failed      0.00%
+1628  SRR8553639_bin.3      59.61%    failed      0.75%
+1629  SRR8553639_bin.4      57.96%    failed      0.01%
+WARNING: 471 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                 36.10%  1243 sequences failed composition chi2 test (p-value<5%; df=19)
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 21.959 seconds
+Perform fast likelihood tree search using LG+G model...
+Estimate model parameters (epsilon = 5.000)
+WARNING: Numerical underflow for lh-branch, use `-safe` option to avoid this warning
+Pattern 475 likelihood is underflown
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -4509508.524
+Optimal log-likelihood: -4509507.638
+Gamma shape alpha: 1.314
+Parameters optimization took 1 rounds (4.721 sec)
+Time for fast ML tree search: 57.131 seconds
+
+NOTE: ModelFinder requires 12743 MB RAM!
+ModelFinder will test up to 616 protein models (sample size: 5036) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  LG            4736493.313  3255 9479496.626  9491404.805  9500733.441
+  2  LG+G4         4509507.644  3256 9025527.288  9037449.482  9046770.628
+  3  LG+R2         4567605.638  3257 9141725.275  9153661.503  9162975.140
+  4  LG+R3         4525728.982  3259 9057975.964  9069940.310  9079238.877
+  5  LG+R4         4508886.358  3261 9024294.717  9036287.256  9045570.679
+  6  LG+R5         4501222.787  3263 9008971.574  9020992.377  9030260.585
+  7  LG+R6         4497138.591  3265 9000807.183  9012856.324  9022109.242
+  8  LG+R7         4494722.852  3267 8995979.704  9008057.256  9017294.812
+  9  LG+R8         4493221.240  3269 8992980.480  9005086.516  9014308.637
+ 10  LG+R9         4492160.733  3271 8990863.467  9002998.061  9012204.672
+ 11  LG+R10        4491609.720  3273 8989765.439  9001928.665  9011119.694
+ 22  LG+F+R10      4477058.216  3292 8960700.432  8973139.395  8982178.650
+ 33  WAG+R10       4519477.563  3273 9045501.127  9057664.353  9066855.381
+ 44  WAG+F+R10     4506278.992  3292 9019141.983  9031580.946  9040620.201
+ 55  JTT+R10       4548782.612  3273 9104111.223  9116274.449  9125465.478
+ 66  JTT+F+R10     4539664.374  3292 9085912.748  9098351.711  9107390.965
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+ 77  Q.pfam+R10    4483409.889  3273 8973365.778  8985529.004  8994720.033
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+ 88  Q.pfam+F+R10  4479527.542  3292 8965639.085  8978078.047  8987117.302
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+ 99  Q.bird+R10    4670651.361  3273 9347848.722  9360011.948  9369202.977
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+110  Q.bird+F+R10  4671543.992  3292 9349671.984  9362110.947  9371150.202
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+121  Q.mammal+R10  4619455.240  3273 9245456.481  9257619.706  9266810.735
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+132  Q.mammal+F+R10 4617110.571  3292 9240805.143  9253244.105  9262283.360
+143  Q.insect+R10  4513996.787  3273 9034539.574  9046702.800  9055893.829
+154  Q.insect+F+R10 4490403.646  3292 8987391.291  8999830.254  9008869.509
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+165  Q.plant+R10   4563000.770  3273 9132547.540  9144710.765  9153901.794
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+176  Q.plant+F+R10 4553390.863  3292 9113365.727  9125804.690  9134843.944
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+187  Q.yeast+R10   4518028.788  3273 9042603.575  9054766.801  9063957.830
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+198  Q.yeast+F+R10 4483128.099  3292 8972840.199  8985279.162  8994318.416
+209  JTTDCMut+R10  4548432.140  3273 9103410.280  9115573.506  9124764.535
+220  JTTDCMut+F+R10 4538876.633  3292 9084337.265  9096776.228  9105815.482
+231  DCMut+R10     4575942.030  3273 9158430.060  9170593.286  9179784.314
+242  DCMut+F+R10   4552082.194  3292 9110748.388  9123187.351  9132226.606
+253  VT+R10        4535655.030  3273 9077856.060  9090019.285  9099210.314
+264  VT+F+R10      4521554.051  3292 9049692.101  9062131.064  9071170.319
+275  PMB+R10       4566647.850  3273 9139841.700  9152004.926  9161195.955
+286  PMB+F+R10     4554017.778  3292 9114619.557  9127058.520  9136097.774
+297  Blosum62+R10  4563219.062  3273 9132984.125  9145147.351  9154338.379
+308  Blosum62+F+R10 4549661.932  3292 9105907.865  9118346.827  9127386.082
+319  Dayhoff+R10   4575580.143  3273 9157706.285  9169869.511  9179060.540
+330  Dayhoff+F+R10 4551947.083  3292 9110478.166  9122917.129  9131956.384
+341  mtREV+R10     4822832.825  3273 9652211.651  9664374.876  9673565.905
+352  mtREV+F+R10   4630585.406  3292 9267754.812  9280193.775  9289233.030
+363  mtART+R10     4897494.097  3273 9801534.194  9813697.419  9822888.448
+374  mtART+F+R10   4710201.002  3292 9426986.004  9439424.967  9448464.222
+385  mtZOA+R10     4728087.288  3273 9462720.576  9474883.801  9484074.830
+396  mtZOA+F+R10   4617146.087  3292 9240876.175  9253315.137  9262354.392
+407  mtMet+R10     4836666.289  3273 9679878.579  9692041.805  9701232.833
+418  mtMet+F+R10   4642613.413  3292 9291810.827  9304249.790  9313289.044
+429  mtVer+R10     4891586.028  3273 9789718.057  9801881.283  9811072.311
+440  mtVer+F+R10   4731100.859  3292 9468785.717  9481224.680  9490263.935
+451  mtInv+R10     4833526.266  3273 9673598.532  9685761.758  9694952.787
+462  mtInv+F+R10   4585746.734  3292 9178077.468  9190516.431  9199555.686
+473  mtMAM+R10     4980854.991  3273 9968255.982  9980419.208  9989610.237
+484  mtMAM+F+R10   4796156.436  3292 9598896.871  9611335.834  9620375.089
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+495  FLAVI+R10     4831040.310  3273 9668626.620  9680789.846  9689980.874
+WARNING: Normalizing state frequencies so that sum of them equals to 1
+506  FLAVI+F+R10   4825629.621  3292 9657843.242  9670282.205  9679321.460
+517  HIVb+R10      4716909.583  3273 9440365.167  9452528.393  9461719.421
+528  HIVb+F+R10    4695990.689  3292 9398565.378  9411004.341  9420043.595
+539  HIVw+R10      4975454.653  3273 9957455.306  9969618.531  9978809.560
+550  HIVw+F+R10    4888962.702  3292 9784509.403  9796948.366  9805987.621
+561  FLU+R10       4682557.618  3273 9371661.235  9383824.461  9393015.490
+572  FLU+F+R10     4639384.757  3292 9285353.515  9297792.477  9306831.732
+583  rtREV+R10     4550719.975  3273 9107985.950  9120149.176  9129340.205
+594  rtREV+F+R10   4500503.079  3292 9007590.157  9020029.120  9029068.375
+605  cpREV+R10     4577053.582  3273 9160653.164  9172816.390  9182007.418
+616  cpREV+F+R10   4556382.466  3292 9119348.931  9131787.894  9140827.149
+Akaike Information Criterion:           LG+F+R10
+Corrected Akaike Information Criterion: LG+F+R10
+Bayesian Information Criterion:         LG+F+R10
+Best-fit model: LG+F+R10 chosen according to BIC
+
+All model information printed to bac120_SRR_tree.model.gz
+CPU time for ModelFinder: 1892651.957 seconds (525h:44m:11s)
+Wall-clock time for ModelFinder: 59820.354 seconds (16h:37m:0s)
+Generating 1000 samples for ultrafast bootstrap (seed: 667683)...
+
+NOTE: 12743 MB RAM (12 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -4477058.216
+Optimal log-likelihood: -4477058.198
+Site proportion and rates:  (0.068,0.103) (0.115,0.225) (0.134,0.389) (0.137,0.569) (0.141,0.805) (0.118,1.082) (0.110,1.426) (0.086,1.923) (0.061,2.618) (0.030,3.820)
+Parameters optimization took 1 rounds (11.975 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 25.613 secs using 3199% CPU
+Computing ML distances took 25.619296 sec (of wall-clock time) 819.519312 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.012916 secs using 767.9% CPU
+Computing RapidNJ tree took 3.832007 sec (of wall-clock time) 4.942868 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -4502429.486
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 2220.385 second
+Computing log-likelihood of 98 initial trees ... 409.154 seconds
+Current best score: -4477058.198
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -4476939.267
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 6: -4476786.898
+Iteration 10 / LogL: -4477355.973 / Time: 1h:6m:1s
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 11: -4476711.678
+Iteration 20 / LogL: -4476945.884 / Time: 1h:30m:23s
+Finish initializing candidate tree set (20)
+Current best tree score: -4476711.678 / CPU time: 5287.843
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 23: -4476705.913
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 25: -4476692.413
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 30: -4476622.821
+Iteration 30 / LogL: -4476622.821 / Time: 1h:50m:6s (6h:19m:42s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 33: -4476612.430
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 36: -4476563.805
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 38: -4476552.468
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 40: -4476518.504
+Iteration 40 / LogL: -4476518.504 / Time: 2h:10m:46s (5h:35m:19s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 49: -4476504.086
+Iteration 50 / LogL: -4476554.199 / Time: 2h:28m:22s (4h:59m:47s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 52: -4476482.004
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 53: -4476445.776
+Iteration 60 / LogL: -4476600.186 / Time: 2h:47m:27s (4h:23m:56s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 62: -4476439.952
+Iteration 70 / LogL: -4476505.978 / Time: 3h:5m:20s (4h:7m:7s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 71: -4476408.768
+Iteration 80 / LogL: -4476772.723 / Time: 3h:23m:49s (3h:54m:47s left)
+Iteration 90 / LogL: -4476512.525 / Time: 3h:40m:12s (3h:20m:24s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 91: -4476377.540
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 95: -4476338.672
+Iteration 100 / LogL: -4476508.406 / Time: 3h:58m:26s (3h:48m:47s left)
+Iteration 110 / LogL: -4476403.049 / Time: 4h:14m:48s (3h:18m:42s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 114: -4476322.983
+Iteration 120 / LogL: -4476346.673 / Time: 4h:32m:27s (3h:35m:13s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 129: -4476286.917
+Iteration 130 / LogL: -4476406.117 / Time: 4h:50m:1s (3h:42m:34s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 132: -4476276.303
+Iteration 140 / LogL: -4476446.973 / Time: 5h:7m:42s (3h:23m:39s left)
+Iteration 150 / LogL: -4476436.144 / Time: 5h:24m:43s (2h:58m:42s left)
+Iteration 160 / LogL: -4476579.100 / Time: 5h:41m:4s (2h:34m:26s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 165: -4476255.555
+Iteration 170 / LogL: -4476409.190 / Time: 5h:58m:59s (3h:21m:48s left)
+Iteration 180 / LogL: -4476531.461 / Time: 6h:15m:37s (2h:58m:22s left)
+Iteration 190 / LogL: -4476446.053 / Time: 6h:32m:20s (2h:35m:41s left)
+Iteration 200 / LogL: -4476362.912 / Time: 6h:48m:41s (2h:13m:29s left)
+Iteration 210 / LogL: -4476373.649 / Time: 7h:5m:48s (1h:52m:3s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 220: -4476244.507
+Iteration 220 / LogL: -4476244.507 / Time: 7h:23m:59s (3h:22m:44s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 224: -4476234.276
+Iteration 230 / LogL: -4476536.470 / Time: 7h:42m:35s (3h:9m:53s left)
+Iteration 240 / LogL: -4476303.499 / Time: 7h:58m:37s (2h:48m:13s left)
+Iteration 250 / LogL: -4476341.844 / Time: 8h:15m:31s (2h:27m:15s left)
+Iteration 260 / LogL: -4476329.884 / Time: 8h:32m:25s (2h:6m:37s left)
+Iteration 270 / LogL: -4476415.478 / Time: 8h:48m:52s (1h:46m:10s left)
+Iteration 280 / LogL: -4476343.087 / Time: 9h:5m:26s (1h:26m:1s left)
+Iteration 290 / LogL: -4476388.669 / Time: 9h:21m:28s (1h:6m:3s left)
+Iteration 300 / LogL: -4476631.335 / Time: 9h:38m:21s (0h:46m:25s left)
+NOTE: 3.025 seconds to dump checkpoint file, increase to 61.000
+Iteration 310 / LogL: -4476431.531 / Time: 9h:55m:21s (0h:26m:58s left)
+Iteration 320 / LogL: -4476306.203 / Time: 10h:11m:59s (0h:7m:40s left)
+NOTE: 3.964 seconds to dump checkpoint file, increase to 80.000
+NOTE: 4.100 seconds to dump checkpoint file, increase to 83.000
+NOTE: 4.190 seconds to dump checkpoint file, increase to 84.000
+Refining ufboot trees with NNI 1 branch...
+NOTE: 4.316 seconds to dump checkpoint file, increase to 87.000
+NOTE: 4.674 seconds to dump checkpoint file, increase to 94.000
+NOTE: 4.990 seconds to dump checkpoint file, increase to 100.000
+100 samples done
+200 samples done
+300 samples done
+400 samples done
+NOTE: 17.146 seconds to dump checkpoint file, increase to 343.000
+500 samples done
+600 samples done
+700 samples done
+800 samples done
+900 samples done
+1000 samples done
+Total 1000 ufboot trees refined
+TREE SEARCH COMPLETED AFTER 325 ITERATIONS / Time: 17h:7m:41s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -4476234.276
+2. Current log-likelihood: -4476234.100
+3. Current log-likelihood: -4476233.934
+4. Current log-likelihood: -4476233.855
+5. Current log-likelihood: -4476233.832
+6. Current log-likelihood: -4476233.720
+7. Current log-likelihood: -4476233.669
+Optimal log-likelihood: -4476233.654
+Site proportion and rates:  (0.070,0.106) (0.115,0.227) (0.137,0.394) (0.138,0.577) (0.142,0.816) (0.117,1.097) (0.106,1.438) (0.085,1.925) (0.061,2.616) (0.030,3.814)
+Parameters optimization took 7 rounds (158.812 sec)
+BEST SCORE FOUND : -4476233.654
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+Alternative NNI shows better log-likelihood -4476232.664 > -4476233.654
+Alternative NNI shows better log-likelihood -4476231.885 > -4476233.654
+Alternative NNI shows better log-likelihood -4476233.638 > -4476233.654
+Alternative NNI shows better log-likelihood -4476233.222 > -4476233.654
+Alternative NNI shows better log-likelihood -4476233.407 > -4476233.654
+22.852 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file bac120_SRR_tree.splits.nex
+Total tree length: 361.413
+
+Total number of iterations: 325
+CPU time used for tree search: 1798449.868 sec (499h:34m:9s)
+Wall-clock time used for tree search: 61524.574 sec (17h:5m:24s)
+Total CPU time used: 1807782.605 sec (502h:9m:42s)
+Total wall-clock time used: 61861.658 sec (17h:11m:1s)
+UFBoot trees printed to bac120_SRR_tree.ufboot
+
+Computing bootstrap consensus tree...
+Reading input file bac120_SRR_tree.splits.nex...
+1629 taxa and 6313 splits.
+Consensus tree written to bac120_SRR_tree.contree
+Reading input trees file bac120_SRR_tree.contree
+Log-likelihood of consensus tree: -4476201.050
+
+Analysis results written to: 
+  IQ-TREE report:                bac120_SRR_tree.iqtree
+  Maximum-likelihood tree:       bac120_SRR_tree.treefile
+  Likelihood distances:          bac120_SRR_tree.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          bac120_SRR_tree.splits.nex
+  Consensus tree:                bac120_SRR_tree.contree
+  UFBoot trees:                  bac120_SRR_tree.ufboot
+  Screen log file:               bac120_SRR_tree.log
+
+Date and Time: Wed Nov 18 01:00:17 2026

@@ -1,0 +1,363 @@
+#PBS -N tRNA_3791_auto
+#PBS -q P512
+#PBS -l nodes=1:ppn=16
+#PBS -l mem=64gb
+#PBS -l walltime=120:00:00
+#PBS -j oe
+#PBS -o /public/home/zxy/blacksoil_work/fastp/Refinement/tRNA_3791/tRNA_3791.log
+
+set -eo pipefail
+
+echo "============================================================"
+echo "tRNAscan-SE for 3791 MAGs"
+echo "Automatic Bacteria / Archaea / General model"
+echo "Start : $(date)"
+echo "Node  : $(hostname)"
+echo "============================================================"
+
+
+# ============================================================
+# Paths
+# ============================================================
+
+WORKDIR="/public/home/zxy/blacksoil_work/fastp/Refinement"
+
+GENOMEDIR="${WORKDIR}/3791_mags_all"
+
+OUTDIR="${WORKDIR}/tRNA_3791"
+
+RESULTDIR="${OUTDIR}/results"
+
+SUMMARY="${OUTDIR}/tRNA_count.tsv"
+
+DOMAIN_TABLE="${OUTDIR}/MAG_domain.tsv"
+
+
+# GTDB-Tk classification files
+GTDB_CLASSIFY="/public/home/zxy/blacksoil_work/fastp/bylw/MAGs/GTDB226/classify"
+
+BAC_SUMMARY="${GTDB_CLASSIFY}/gtdbtk.bac120.summary.tsv"
+ARC_SUMMARY="${GTDB_CLASSIFY}/gtdbtk.ar53.summary.tsv"
+
+
+mkdir -p "$OUTDIR"
+mkdir -p "$RESULTDIR"
+
+
+# ============================================================
+# Activate tRNAscan-SE
+# 如果你的环境名不是 trnascan-se，只修改这一行
+# ============================================================
+
+source /public/home/lcy/miniconda3/bin/activate
+conda activate trnascan-se
+
+
+# ============================================================
+# Check program
+# ============================================================
+
+echo
+echo "tRNAscan-SE path:"
+which tRNAscan-SE
+
+echo
+echo "tRNAscan-SE version:"
+tRNAscan-SE --version || true
+
+
+# ============================================================
+# Count MAGs
+# ============================================================
+
+N=$(find "$GENOMEDIR" \
+    -maxdepth 1 \
+    -type f \
+    \( -name "*.fa" -o -name "*.fasta" -o -name "*.fna" \) \
+    | wc -l)
+
+echo
+echo "MAG fasta files found: $N"
+
+if [ "$N" -eq 0 ]; then
+    echo "ERROR: no MAG fasta files found"
+    exit 1
+fi
+
+
+# ============================================================
+# Build genome-domain table from GTDB-Tk
+# ============================================================
+
+echo -e "Genome\tDomain" > "$DOMAIN_TABLE"
+
+
+if [ -s "$BAC_SUMMARY" ]; then
+
+    awk -F'\t' '
+        NR > 1 && $1 != "" {
+            print $1 "\tBacteria"
+        }
+    ' "$BAC_SUMMARY" \
+    >> "$DOMAIN_TABLE"
+
+fi
+
+
+if [ -s "$ARC_SUMMARY" ]; then
+
+    awk -F'\t' '
+        NR > 1 && $1 != "" {
+            print $1 "\tArchaea"
+        }
+    ' "$ARC_SUMMARY" \
+    >> "$DOMAIN_TABLE"
+
+fi
+
+
+# Remove duplicate entries
+{
+    head -1 "$DOMAIN_TABLE"
+
+    tail -n +2 "$DOMAIN_TABLE" \
+    | sort -u
+
+} > "${DOMAIN_TABLE}.tmp"
+
+mv "${DOMAIN_TABLE}.tmp" "$DOMAIN_TABLE"
+
+
+echo
+echo "GTDB domain records:"
+
+echo -n "Bacteria: "
+awk -F'\t' 'NR>1 && $2=="Bacteria"{n++} END{print n+0}' "$DOMAIN_TABLE"
+
+echo -n "Archaea : "
+awk -F'\t' 'NR>1 && $2=="Archaea"{n++} END{print n+0}' "$DOMAIN_TABLE"
+
+
+# ============================================================
+# Prepare summary table
+#
+# Pass_tRNA:
+# YES = total predicted tRNAs >= 18
+# ============================================================
+
+echo -e \
+"Genome\tDomain\tModel\tTotal_tRNA\tPass_tRNA" \
+> "$SUMMARY"
+
+
+# ============================================================
+# Run tRNAscan-SE
+# ============================================================
+
+find "$GENOMEDIR" \
+    -maxdepth 1 \
+    -type f \
+    \( -name "*.fa" -o -name "*.fasta" -o -name "*.fna" \) \
+    -print0 \
+| sort -z \
+| while IFS= read -r -d '' fa
+
+do
+
+    filename=$(basename "$fa")
+
+    case "$filename" in
+
+        *.fasta)
+            base="${filename%.fasta}"
+            ;;
+
+        *.fna)
+            base="${filename%.fna}"
+            ;;
+
+        *.fa)
+            base="${filename%.fa}"
+            ;;
+
+    esac
+
+
+    echo
+    echo "============================================================"
+    echo "Processing: $base"
+    echo "Time      : $(date)"
+    echo "============================================================"
+
+
+    # ========================================================
+    # Look up domain
+    # ========================================================
+
+    DOMAIN=$(awk -F'\t' \
+        -v id="$base" \
+        '$1==id {print $2; exit}' \
+        "$DOMAIN_TABLE")
+
+
+    RESULT="${RESULTDIR}/${base}.trnascan.tsv"
+    STRUCT="${RESULTDIR}/${base}.trnascan.struct"
+    STATS="${RESULTDIR}/${base}.trnascan.stats"
+
+
+    # ========================================================
+    # Select model
+    # ========================================================
+
+    if [ "$DOMAIN" = "Bacteria" ]; then
+
+        MODEL="B"
+
+        tRNAscan-SE \
+            -B \
+            --thread 16 \
+            -Q \
+            -o "$RESULT" \
+            -f "$STRUCT" \
+            -m "$STATS" \
+            "$fa"
+
+
+    elif [ "$DOMAIN" = "Archaea" ]; then
+
+        MODEL="A"
+
+        tRNAscan-SE \
+            -A \
+            --thread 16 \
+            -Q \
+            -o "$RESULT" \
+            -f "$STRUCT" \
+            -m "$STATS" \
+            "$fa"
+
+
+    else
+
+        DOMAIN="Unknown"
+        MODEL="G"
+
+        tRNAscan-SE \
+            -G \
+            --thread 16 \
+            -Q \
+            -o "$RESULT" \
+            -f "$STRUCT" \
+            -m "$STATS" \
+            "$fa"
+
+    fi
+
+
+    # ========================================================
+    # Count tRNA predictions
+    #
+    # Standard tRNAscan-SE output contains 3 header lines.
+    # Count all non-empty prediction records after them.
+    # ========================================================
+
+    if [ -s "$RESULT" ]; then
+
+        TOTAL=$(awk '
+            NR > 3 && NF > 0 {
+                n++
+            }
+            END {
+                print n+0
+            }
+        ' "$RESULT")
+
+    else
+
+        TOTAL=0
+
+    fi
+
+
+    # ========================================================
+    # MIMAG criterion:
+    # at least 18 tRNAs
+    # ========================================================
+
+    if [ "$TOTAL" -ge 18 ]; then
+        PASS="YES"
+    else
+        PASS="NO"
+    fi
+
+
+    # ========================================================
+    # Write summary
+    # ========================================================
+
+    echo -e \
+"${base}\t${DOMAIN}\t${MODEL}\t${TOTAL}\t${PASS}" \
+    >> "$SUMMARY"
+
+
+    echo "Domain     : $DOMAIN"
+    echo "Model      : $MODEL"
+    echo "Total tRNA : $TOTAL"
+    echo "Pass >=18  : $PASS"
+
+done
+
+
+# ============================================================
+# Final statistics
+# ============================================================
+
+echo
+echo "============================================================"
+echo "FINAL SUMMARY"
+echo "============================================================"
+
+echo -n "Total MAGs analysed: "
+tail -n +2 "$SUMMARY" | wc -l
+
+
+echo -n "Bacteria model (-B): "
+awk -F'\t' \
+'NR>1 && $3=="B"{n++} END{print n+0}' \
+"$SUMMARY"
+
+
+echo -n "Archaea model (-A): "
+awk -F'\t' \
+'NR>1 && $3=="A"{n++} END{print n+0}' \
+"$SUMMARY"
+
+
+echo -n "General model (-G): "
+awk -F'\t' \
+'NR>1 && $3=="G"{n++} END{print n+0}' \
+"$SUMMARY"
+
+
+echo -n "MAGs with >=18 tRNAs: "
+awk -F'\t' \
+'NR>1 && $5=="YES"{n++} END{print n+0}' \
+"$SUMMARY"
+
+
+echo -n "MAGs with <18 tRNAs: "
+awk -F'\t' \
+'NR>1 && $5=="NO"{n++} END{print n+0}' \
+"$SUMMARY"
+
+
+echo
+echo "Summary file:"
+echo "$SUMMARY"
+
+echo
+echo "============================================================"
+echo "SUCCESS_TRNA_3791"
+echo "Finish: $(date)"
+echo "============================================================"
+

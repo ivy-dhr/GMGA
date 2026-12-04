@@ -1,0 +1,1282 @@
+d	p	Category	Subcategory	count
+d__Archaea	p__Aenigmatarchaeota	Cellular Processes	Cell growth and death	6
+d__Archaea	p__Asgardarchaeota	Cellular Processes	Cell growth and death	81
+d__Archaea	p__Halobacteriota	Cellular Processes	Cell growth and death	123
+d__Archaea	p__Methanobacteriota	Cellular Processes	Cell growth and death	12
+d__Archaea	p__Nanobdellota	Cellular Processes	Cell growth and death	71
+d__Archaea	p__SpSt-1190	Cellular Processes	Cell growth and death	10
+d__Archaea	p__Thermoplasmatota	Cellular Processes	Cell growth and death	181
+d__Archaea	p__Thermoproteota	Cellular Processes	Cell growth and death	856
+d__Bacteria	p__	Cellular Processes	Cell growth and death	12
+d__Bacteria	p__4484-113	Cellular Processes	Cell growth and death	22
+d__Bacteria	p__Acidobacteriota	Cellular Processes	Cell growth and death	6672
+d__Bacteria	p__Actinomycetota	Cellular Processes	Cell growth and death	11730
+d__Bacteria	p__Armatimonadota	Cellular Processes	Cell growth and death	73
+d__Bacteria	p__Babelota	Cellular Processes	Cell growth and death	60
+d__Bacteria	p__Bacillota	Cellular Processes	Cell growth and death	217
+d__Bacteria	p__Bacteroidota	Cellular Processes	Cell growth and death	3296
+d__Bacteria	p__Bacteroidota_A	Cellular Processes	Cell growth and death	398
+d__Bacteria	p__Bdellovibrionota	Cellular Processes	Cell growth and death	45
+d__Bacteria	p__Calditrichota	Cellular Processes	Cell growth and death	58
+d__Bacteria	p__Campylobacterota	Cellular Processes	Cell growth and death	109
+d__Bacteria	p__Chlamydiota	Cellular Processes	Cell growth and death	43
+d__Bacteria	p__Chloroflexota	Cellular Processes	Cell growth and death	4722
+d__Bacteria	p__Cyanobacteriota	Cellular Processes	Cell growth and death	26
+d__Bacteria	p__Deinococcota	Cellular Processes	Cell growth and death	58
+d__Bacteria	p__Desulfobacterota	Cellular Processes	Cell growth and death	1490
+d__Bacteria	p__Desulfobacterota_B	Cellular Processes	Cell growth and death	677
+d__Bacteria	p__Desulfobacterota_E	Cellular Processes	Cell growth and death	124
+d__Bacteria	p__Desulfobacterota_G	Cellular Processes	Cell growth and death	59
+d__Bacteria	p__Edwardsbacteria	Cellular Processes	Cell growth and death	27
+d__Bacteria	p__Eisenbacteria	Cellular Processes	Cell growth and death	280
+d__Bacteria	p__Fermentibacterota	Cellular Processes	Cell growth and death	24
+d__Bacteria	p__Fibrobacterota	Cellular Processes	Cell growth and death	25
+d__Bacteria	p__Gemmatimonadota	Cellular Processes	Cell growth and death	2920
+d__Bacteria	p__Hydrogenedentota	Cellular Processes	Cell growth and death	101
+d__Bacteria	p__Joyebacterota	Cellular Processes	Cell growth and death	23
+d__Bacteria	p__Krumholzibacteriota	Cellular Processes	Cell growth and death	190
+d__Bacteria	p__Margulisbacteria	Cellular Processes	Cell growth and death	17
+d__Bacteria	p__Methylomirabilota	Cellular Processes	Cell growth and death	961
+d__Bacteria	p__Myxococcota	Cellular Processes	Cell growth and death	2706
+d__Bacteria	p__Myxococcota_A	Cellular Processes	Cell growth and death	66
+d__Bacteria	p__Nitrospirota	Cellular Processes	Cell growth and death	589
+d__Bacteria	p__Omnitrophota	Cellular Processes	Cell growth and death	70
+d__Bacteria	p__Orphanbacterota	Cellular Processes	Cell growth and death	34
+d__Bacteria	p__Patescibacteriota	Cellular Processes	Cell growth and death	537
+d__Bacteria	p__Planctomycetota	Cellular Processes	Cell growth and death	955
+d__Bacteria	p__Pseudomonadota	Cellular Processes	Cell growth and death	18150
+d__Bacteria	p__PUNC01	Cellular Processes	Cell growth and death	19
+d__Bacteria	p__Spirochaetota	Cellular Processes	Cell growth and death	80
+d__Bacteria	p__Sumerlaeota	Cellular Processes	Cell growth and death	61
+d__Bacteria	p__Tectomicrobia	Cellular Processes	Cell growth and death	232
+d__Bacteria	p__UBA1439	Cellular Processes	Cell growth and death	24
+d__Bacteria	p__Verrucomicrobiota	Cellular Processes	Cell growth and death	1383
+d__Bacteria	p__Vulcanimicrobiota	Cellular Processes	Cell growth and death	188
+d__Bacteria	p__WOR-3	Cellular Processes	Cell growth and death	44
+d__Bacteria	p__Zhuqueibacterota	Cellular Processes	Cell growth and death	50
+d__Bacteria	p__Zixibacteria	Cellular Processes	Cell growth and death	230
+d__Archaea	p__Aenigmatarchaeota	Cellular Processes	Cell motility	1
+d__Archaea	p__Asgardarchaeota	Cellular Processes	Cell motility	33
+d__Archaea	p__Halobacteriota	Cellular Processes	Cell motility	146
+d__Archaea	p__Methanobacteriota	Cellular Processes	Cell motility	5
+d__Archaea	p__Nanobdellota	Cellular Processes	Cell motility	23
+d__Archaea	p__SpSt-1190	Cellular Processes	Cell motility	3
+d__Archaea	p__Thermoplasmatota	Cellular Processes	Cell motility	82
+d__Archaea	p__Thermoproteota	Cellular Processes	Cell motility	244
+d__Bacteria	p__	Cellular Processes	Cell motility	5
+d__Bacteria	p__4484-113	Cellular Processes	Cell motility	47
+d__Bacteria	p__Acidobacteriota	Cellular Processes	Cell motility	4833
+d__Bacteria	p__Actinomycetota	Cellular Processes	Cell motility	4840
+d__Bacteria	p__Armatimonadota	Cellular Processes	Cell motility	94
+d__Bacteria	p__Babelota	Cellular Processes	Cell motility	14
+d__Bacteria	p__Bacillota	Cellular Processes	Cell motility	428
+d__Bacteria	p__Bacteroidota	Cellular Processes	Cell motility	1335
+d__Bacteria	p__Bacteroidota_A	Cellular Processes	Cell motility	321
+d__Bacteria	p__Bdellovibrionota	Cellular Processes	Cell motility	104
+d__Bacteria	p__Calditrichota	Cellular Processes	Cell motility	77
+d__Bacteria	p__Campylobacterota	Cellular Processes	Cell motility	350
+d__Bacteria	p__Chlamydiota	Cellular Processes	Cell motility	22
+d__Bacteria	p__Chloroflexota	Cellular Processes	Cell motility	2180
+d__Bacteria	p__Cyanobacteriota	Cellular Processes	Cell motility	9
+d__Bacteria	p__Deinococcota	Cellular Processes	Cell motility	18
+d__Bacteria	p__Desulfobacterota	Cellular Processes	Cell motility	1497
+d__Bacteria	p__Desulfobacterota_B	Cellular Processes	Cell motility	445
+d__Bacteria	p__Desulfobacterota_E	Cellular Processes	Cell motility	46
+d__Bacteria	p__Desulfobacterota_G	Cellular Processes	Cell motility	86
+d__Bacteria	p__Edwardsbacteria	Cellular Processes	Cell motility	34
+d__Bacteria	p__Eisenbacteria	Cellular Processes	Cell motility	170
+d__Bacteria	p__Fermentibacterota	Cellular Processes	Cell motility	13
+d__Bacteria	p__Fibrobacterota	Cellular Processes	Cell motility	109
+d__Bacteria	p__Gemmatimonadota	Cellular Processes	Cell motility	2738
+d__Bacteria	p__Hydrogenedentota	Cellular Processes	Cell motility	134
+d__Bacteria	p__Joyebacterota	Cellular Processes	Cell motility	15
+d__Bacteria	p__Krumholzibacteriota	Cellular Processes	Cell motility	198
+d__Bacteria	p__Margulisbacteria	Cellular Processes	Cell motility	35
+d__Bacteria	p__Methylomirabilota	Cellular Processes	Cell motility	288
+d__Bacteria	p__Myxococcota	Cellular Processes	Cell motility	3878
+d__Bacteria	p__Myxococcota_A	Cellular Processes	Cell motility	50
+d__Bacteria	p__Nitrospirota	Cellular Processes	Cell motility	548
+d__Bacteria	p__Omnitrophota	Cellular Processes	Cell motility	34
+d__Bacteria	p__Orphanbacterota	Cellular Processes	Cell motility	19
+d__Bacteria	p__Patescibacteriota	Cellular Processes	Cell motility	191
+d__Bacteria	p__Planctomycetota	Cellular Processes	Cell motility	1465
+d__Bacteria	p__Pseudomonadota	Cellular Processes	Cell motility	21090
+d__Bacteria	p__PUNC01	Cellular Processes	Cell motility	8
+d__Bacteria	p__Spirochaetota	Cellular Processes	Cell motility	119
+d__Bacteria	p__Sumerlaeota	Cellular Processes	Cell motility	98
+d__Bacteria	p__Tectomicrobia	Cellular Processes	Cell motility	151
+d__Bacteria	p__UBA1439	Cellular Processes	Cell motility	5
+d__Bacteria	p__Verrucomicrobiota	Cellular Processes	Cell motility	1137
+d__Bacteria	p__Vulcanimicrobiota	Cellular Processes	Cell motility	210
+d__Bacteria	p__WOR-3	Cellular Processes	Cell motility	22
+d__Bacteria	p__Zhuqueibacterota	Cellular Processes	Cell motility	21
+d__Bacteria	p__Zixibacteria	Cellular Processes	Cell motility	356
+d__Archaea	p__Aenigmatarchaeota	Cellular Processes	Cellular community - prokaryotes	5
+d__Archaea	p__Asgardarchaeota	Cellular Processes	Cellular community - prokaryotes	180
+d__Archaea	p__Halobacteriota	Cellular Processes	Cellular community - prokaryotes	178
+d__Archaea	p__Methanobacteriota	Cellular Processes	Cellular community - prokaryotes	11
+d__Archaea	p__Nanobdellota	Cellular Processes	Cellular community - prokaryotes	82
+d__Archaea	p__SpSt-1190	Cellular Processes	Cellular community - prokaryotes	3
+d__Archaea	p__Thermoplasmatota	Cellular Processes	Cellular community - prokaryotes	355
+d__Archaea	p__Thermoproteota	Cellular Processes	Cellular community - prokaryotes	1751
+d__Bacteria	p__	Cellular Processes	Cellular community - prokaryotes	44
+d__Bacteria	p__4484-113	Cellular Processes	Cellular community - prokaryotes	58
+d__Bacteria	p__Acidobacteriota	Cellular Processes	Cellular community - prokaryotes	16205
+d__Bacteria	p__Actinomycetota	Cellular Processes	Cellular community - prokaryotes	32811
+d__Bacteria	p__Armatimonadota	Cellular Processes	Cellular community - prokaryotes	272
+d__Bacteria	p__Babelota	Cellular Processes	Cellular community - prokaryotes	98
+d__Bacteria	p__Bacillota	Cellular Processes	Cellular community - prokaryotes	617
+d__Bacteria	p__Bacteroidota	Cellular Processes	Cellular community - prokaryotes	4619
+d__Bacteria	p__Bacteroidota_A	Cellular Processes	Cellular community - prokaryotes	968
+d__Bacteria	p__Bdellovibrionota	Cellular Processes	Cellular community - prokaryotes	97
+d__Bacteria	p__Calditrichota	Cellular Processes	Cellular community - prokaryotes	140
+d__Bacteria	p__Campylobacterota	Cellular Processes	Cellular community - prokaryotes	237
+d__Bacteria	p__Chlamydiota	Cellular Processes	Cellular community - prokaryotes	95
+d__Bacteria	p__Chloroflexota	Cellular Processes	Cellular community - prokaryotes	16166
+d__Bacteria	p__Cyanobacteriota	Cellular Processes	Cellular community - prokaryotes	56
+d__Bacteria	p__Deinococcota	Cellular Processes	Cellular community - prokaryotes	305
+d__Bacteria	p__Desulfobacterota	Cellular Processes	Cellular community - prokaryotes	4815
+d__Bacteria	p__Desulfobacterota_B	Cellular Processes	Cellular community - prokaryotes	2107
+d__Bacteria	p__Desulfobacterota_E	Cellular Processes	Cellular community - prokaryotes	597
+d__Bacteria	p__Desulfobacterota_G	Cellular Processes	Cellular community - prokaryotes	184
+d__Bacteria	p__Edwardsbacteria	Cellular Processes	Cellular community - prokaryotes	66
+d__Bacteria	p__Eisenbacteria	Cellular Processes	Cellular community - prokaryotes	825
+d__Bacteria	p__Fermentibacterota	Cellular Processes	Cellular community - prokaryotes	39
+d__Bacteria	p__Fibrobacterota	Cellular Processes	Cellular community - prokaryotes	96
+d__Bacteria	p__Gemmatimonadota	Cellular Processes	Cellular community - prokaryotes	6111
+d__Bacteria	p__Hydrogenedentota	Cellular Processes	Cellular community - prokaryotes	276
+d__Bacteria	p__Joyebacterota	Cellular Processes	Cellular community - prokaryotes	56
+d__Bacteria	p__Krumholzibacteriota	Cellular Processes	Cellular community - prokaryotes	481
+d__Bacteria	p__Margulisbacteria	Cellular Processes	Cellular community - prokaryotes	37
+d__Bacteria	p__Methylomirabilota	Cellular Processes	Cellular community - prokaryotes	6136
+d__Bacteria	p__Myxococcota	Cellular Processes	Cellular community - prokaryotes	7867
+d__Bacteria	p__Myxococcota_A	Cellular Processes	Cellular community - prokaryotes	153
+d__Bacteria	p__Nitrospirota	Cellular Processes	Cellular community - prokaryotes	1521
+d__Bacteria	p__Omnitrophota	Cellular Processes	Cellular community - prokaryotes	170
+d__Bacteria	p__Orphanbacterota	Cellular Processes	Cellular community - prokaryotes	78
+d__Bacteria	p__Patescibacteriota	Cellular Processes	Cellular community - prokaryotes	857
+d__Bacteria	p__Planctomycetota	Cellular Processes	Cellular community - prokaryotes	3455
+d__Bacteria	p__Pseudomonadota	Cellular Processes	Cellular community - prokaryotes	65780
+d__Bacteria	p__PUNC01	Cellular Processes	Cellular community - prokaryotes	53
+d__Bacteria	p__Spirochaetota	Cellular Processes	Cellular community - prokaryotes	274
+d__Bacteria	p__Sumerlaeota	Cellular Processes	Cellular community - prokaryotes	345
+d__Bacteria	p__Tectomicrobia	Cellular Processes	Cellular community - prokaryotes	995
+d__Bacteria	p__UBA1439	Cellular Processes	Cellular community - prokaryotes	56
+d__Bacteria	p__Verrucomicrobiota	Cellular Processes	Cellular community - prokaryotes	3995
+d__Bacteria	p__Vulcanimicrobiota	Cellular Processes	Cellular community - prokaryotes	635
+d__Bacteria	p__WOR-3	Cellular Processes	Cellular community - prokaryotes	121
+d__Bacteria	p__Zhuqueibacterota	Cellular Processes	Cellular community - prokaryotes	130
+d__Bacteria	p__Zixibacteria	Cellular Processes	Cellular community - prokaryotes	527
+d__Archaea	p__Aenigmatarchaeota	Cellular Processes	Transport and catabolism	5
+d__Archaea	p__Asgardarchaeota	Cellular Processes	Transport and catabolism	126
+d__Archaea	p__Halobacteriota	Cellular Processes	Transport and catabolism	77
+d__Archaea	p__Methanobacteriota	Cellular Processes	Transport and catabolism	10
+d__Archaea	p__Nanobdellota	Cellular Processes	Transport and catabolism	48
+d__Archaea	p__SpSt-1190	Cellular Processes	Transport and catabolism	12
+d__Archaea	p__Thermoplasmatota	Cellular Processes	Transport and catabolism	131
+d__Archaea	p__Thermoproteota	Cellular Processes	Transport and catabolism	811
+d__Bacteria	p__	Cellular Processes	Transport and catabolism	4
+d__Bacteria	p__4484-113	Cellular Processes	Transport and catabolism	9
+d__Bacteria	p__Acidobacteriota	Cellular Processes	Transport and catabolism	4009
+d__Bacteria	p__Actinomycetota	Cellular Processes	Transport and catabolism	5460
+d__Bacteria	p__Armatimonadota	Cellular Processes	Transport and catabolism	50
+d__Bacteria	p__Babelota	Cellular Processes	Transport and catabolism	29
+d__Bacteria	p__Bacillota	Cellular Processes	Transport and catabolism	144
+d__Bacteria	p__Bacteroidota	Cellular Processes	Transport and catabolism	2397
+d__Bacteria	p__Bacteroidota_A	Cellular Processes	Transport and catabolism	318
+d__Bacteria	p__Bdellovibrionota	Cellular Processes	Transport and catabolism	27
+d__Bacteria	p__Calditrichota	Cellular Processes	Transport and catabolism	90
+d__Bacteria	p__Campylobacterota	Cellular Processes	Transport and catabolism	31
+d__Bacteria	p__Chlamydiota	Cellular Processes	Transport and catabolism	13
+d__Bacteria	p__Chloroflexota	Cellular Processes	Transport and catabolism	1804
+d__Bacteria	p__Cyanobacteriota	Cellular Processes	Transport and catabolism	8
+d__Bacteria	p__Deinococcota	Cellular Processes	Transport and catabolism	25
+d__Bacteria	p__Desulfobacterota	Cellular Processes	Transport and catabolism	694
+d__Bacteria	p__Desulfobacterota_B	Cellular Processes	Transport and catabolism	283
+d__Bacteria	p__Desulfobacterota_E	Cellular Processes	Transport and catabolism	42
+d__Bacteria	p__Desulfobacterota_G	Cellular Processes	Transport and catabolism	22
+d__Bacteria	p__Edwardsbacteria	Cellular Processes	Transport and catabolism	8
+d__Bacteria	p__Eisenbacteria	Cellular Processes	Transport and catabolism	151
+d__Bacteria	p__Fermentibacterota	Cellular Processes	Transport and catabolism	8
+d__Bacteria	p__Fibrobacterota	Cellular Processes	Transport and catabolism	21
+d__Bacteria	p__Gemmatimonadota	Cellular Processes	Transport and catabolism	1566
+d__Bacteria	p__Hydrogenedentota	Cellular Processes	Transport and catabolism	85
+d__Bacteria	p__Joyebacterota	Cellular Processes	Transport and catabolism	14
+d__Bacteria	p__Krumholzibacteriota	Cellular Processes	Transport and catabolism	113
+d__Bacteria	p__Margulisbacteria	Cellular Processes	Transport and catabolism	6
+d__Bacteria	p__Methylomirabilota	Cellular Processes	Transport and catabolism	442
+d__Bacteria	p__Myxococcota	Cellular Processes	Transport and catabolism	1625
+d__Bacteria	p__Myxococcota_A	Cellular Processes	Transport and catabolism	51
+d__Bacteria	p__Nitrospirota	Cellular Processes	Transport and catabolism	203
+d__Bacteria	p__Omnitrophota	Cellular Processes	Transport and catabolism	17
+d__Bacteria	p__Orphanbacterota	Cellular Processes	Transport and catabolism	16
+d__Bacteria	p__Patescibacteriota	Cellular Processes	Transport and catabolism	89
+d__Bacteria	p__Planctomycetota	Cellular Processes	Transport and catabolism	827
+d__Bacteria	p__Pseudomonadota	Cellular Processes	Transport and catabolism	7637
+d__Bacteria	p__PUNC01	Cellular Processes	Transport and catabolism	3
+d__Bacteria	p__Spirochaetota	Cellular Processes	Transport and catabolism	29
+d__Bacteria	p__Sumerlaeota	Cellular Processes	Transport and catabolism	37
+d__Bacteria	p__Tectomicrobia	Cellular Processes	Transport and catabolism	77
+d__Bacteria	p__UBA1439	Cellular Processes	Transport and catabolism	5
+d__Bacteria	p__Verrucomicrobiota	Cellular Processes	Transport and catabolism	824
+d__Bacteria	p__Vulcanimicrobiota	Cellular Processes	Transport and catabolism	69
+d__Bacteria	p__WOR-3	Cellular Processes	Transport and catabolism	24
+d__Bacteria	p__Zhuqueibacterota	Cellular Processes	Transport and catabolism	49
+d__Bacteria	p__Zixibacteria	Cellular Processes	Transport and catabolism	143
+d__Archaea	p__Aenigmatarchaeota	Environmental Information Processing	Membrane transport	8
+d__Archaea	p__Asgardarchaeota	Environmental Information Processing	Membrane transport	92
+d__Archaea	p__Halobacteriota	Environmental Information Processing	Membrane transport	339
+d__Archaea	p__Methanobacteriota	Environmental Information Processing	Membrane transport	21
+d__Archaea	p__Nanobdellota	Environmental Information Processing	Membrane transport	58
+d__Archaea	p__SpSt-1190	Environmental Information Processing	Membrane transport	6
+d__Archaea	p__Thermoplasmatota	Environmental Information Processing	Membrane transport	302
+d__Archaea	p__Thermoproteota	Environmental Information Processing	Membrane transport	1296
+d__Bacteria	p__	Environmental Information Processing	Membrane transport	42
+d__Bacteria	p__4484-113	Environmental Information Processing	Membrane transport	72
+d__Bacteria	p__Acidobacteriota	Environmental Information Processing	Membrane transport	16774
+d__Bacteria	p__Actinomycetota	Environmental Information Processing	Membrane transport	43610
+d__Bacteria	p__Armatimonadota	Environmental Information Processing	Membrane transport	334
+d__Bacteria	p__Babelota	Environmental Information Processing	Membrane transport	183
+d__Bacteria	p__Bacillota	Environmental Information Processing	Membrane transport	1659
+d__Bacteria	p__Bacteroidota	Environmental Information Processing	Membrane transport	5947
+d__Bacteria	p__Bacteroidota_A	Environmental Information Processing	Membrane transport	819
+d__Bacteria	p__Bdellovibrionota	Environmental Information Processing	Membrane transport	103
+d__Bacteria	p__Calditrichota	Environmental Information Processing	Membrane transport	147
+d__Bacteria	p__Campylobacterota	Environmental Information Processing	Membrane transport	261
+d__Bacteria	p__Chlamydiota	Environmental Information Processing	Membrane transport	134
+d__Bacteria	p__Chloroflexota	Environmental Information Processing	Membrane transport	17933
+d__Bacteria	p__Cyanobacteriota	Environmental Information Processing	Membrane transport	97
+d__Bacteria	p__Deinococcota	Environmental Information Processing	Membrane transport	382
+d__Bacteria	p__Desulfobacterota	Environmental Information Processing	Membrane transport	5373
+d__Bacteria	p__Desulfobacterota_B	Environmental Information Processing	Membrane transport	4256
+d__Bacteria	p__Desulfobacterota_E	Environmental Information Processing	Membrane transport	700
+d__Bacteria	p__Desulfobacterota_G	Environmental Information Processing	Membrane transport	207
+d__Bacteria	p__Edwardsbacteria	Environmental Information Processing	Membrane transport	78
+d__Bacteria	p__Eisenbacteria	Environmental Information Processing	Membrane transport	909
+d__Bacteria	p__Fermentibacterota	Environmental Information Processing	Membrane transport	51
+d__Bacteria	p__Fibrobacterota	Environmental Information Processing	Membrane transport	111
+d__Bacteria	p__Gemmatimonadota	Environmental Information Processing	Membrane transport	7896
+d__Bacteria	p__Hydrogenedentota	Environmental Information Processing	Membrane transport	369
+d__Bacteria	p__Joyebacterota	Environmental Information Processing	Membrane transport	83
+d__Bacteria	p__Krumholzibacteriota	Environmental Information Processing	Membrane transport	497
+d__Bacteria	p__Margulisbacteria	Environmental Information Processing	Membrane transport	37
+d__Bacteria	p__Methylomirabilota	Environmental Information Processing	Membrane transport	5063
+d__Bacteria	p__Myxococcota	Environmental Information Processing	Membrane transport	8206
+d__Bacteria	p__Myxococcota_A	Environmental Information Processing	Membrane transport	174
+d__Bacteria	p__Nitrospirota	Environmental Information Processing	Membrane transport	1714
+d__Bacteria	p__Omnitrophota	Environmental Information Processing	Membrane transport	236
+d__Bacteria	p__Orphanbacterota	Environmental Information Processing	Membrane transport	94
+d__Bacteria	p__Patescibacteriota	Environmental Information Processing	Membrane transport	900
+d__Bacteria	p__Planctomycetota	Environmental Information Processing	Membrane transport	3771
+d__Bacteria	p__Pseudomonadota	Environmental Information Processing	Membrane transport	74421
+d__Bacteria	p__PUNC01	Environmental Information Processing	Membrane transport	90
+d__Bacteria	p__Spirochaetota	Environmental Information Processing	Membrane transport	490
+d__Bacteria	p__Sumerlaeota	Environmental Information Processing	Membrane transport	407
+d__Bacteria	p__Tectomicrobia	Environmental Information Processing	Membrane transport	692
+d__Bacteria	p__UBA1439	Environmental Information Processing	Membrane transport	89
+d__Bacteria	p__Verrucomicrobiota	Environmental Information Processing	Membrane transport	4872
+d__Bacteria	p__Vulcanimicrobiota	Environmental Information Processing	Membrane transport	491
+d__Bacteria	p__WOR-3	Environmental Information Processing	Membrane transport	149
+d__Bacteria	p__Zhuqueibacterota	Environmental Information Processing	Membrane transport	140
+d__Bacteria	p__Zixibacteria	Environmental Information Processing	Membrane transport	575
+d__Archaea	p__Aenigmatarchaeota	Environmental Information Processing	Signal transduction	10
+d__Archaea	p__Asgardarchaeota	Environmental Information Processing	Signal transduction	148
+d__Archaea	p__Halobacteriota	Environmental Information Processing	Signal transduction	355
+d__Archaea	p__Methanobacteriota	Environmental Information Processing	Signal transduction	22
+d__Archaea	p__Nanobdellota	Environmental Information Processing	Signal transduction	99
+d__Archaea	p__SpSt-1190	Environmental Information Processing	Signal transduction	23
+d__Archaea	p__Thermoplasmatota	Environmental Information Processing	Signal transduction	375
+d__Archaea	p__Thermoproteota	Environmental Information Processing	Signal transduction	2561
+d__Bacteria	p__	Environmental Information Processing	Signal transduction	45
+d__Bacteria	p__4484-113	Environmental Information Processing	Signal transduction	73
+d__Bacteria	p__Acidobacteriota	Environmental Information Processing	Signal transduction	23443
+d__Bacteria	p__Actinomycetota	Environmental Information Processing	Signal transduction	32507
+d__Bacteria	p__Armatimonadota	Environmental Information Processing	Signal transduction	226
+d__Bacteria	p__Babelota	Environmental Information Processing	Signal transduction	81
+d__Bacteria	p__Bacillota	Environmental Information Processing	Signal transduction	1090
+d__Bacteria	p__Bacteroidota	Environmental Information Processing	Signal transduction	7842
+d__Bacteria	p__Bacteroidota_A	Environmental Information Processing	Signal transduction	1280
+d__Bacteria	p__Bdellovibrionota	Environmental Information Processing	Signal transduction	169
+d__Bacteria	p__Calditrichota	Environmental Information Processing	Signal transduction	247
+d__Bacteria	p__Campylobacterota	Environmental Information Processing	Signal transduction	450
+d__Bacteria	p__Chlamydiota	Environmental Information Processing	Signal transduction	83
+d__Bacteria	p__Chloroflexota	Environmental Information Processing	Signal transduction	14231
+d__Bacteria	p__Cyanobacteriota	Environmental Information Processing	Signal transduction	84
+d__Bacteria	p__Deinococcota	Environmental Information Processing	Signal transduction	119
+d__Bacteria	p__Desulfobacterota	Environmental Information Processing	Signal transduction	4364
+d__Bacteria	p__Desulfobacterota_B	Environmental Information Processing	Signal transduction	2426
+d__Bacteria	p__Desulfobacterota_E	Environmental Information Processing	Signal transduction	519
+d__Bacteria	p__Desulfobacterota_G	Environmental Information Processing	Signal transduction	209
+d__Bacteria	p__Edwardsbacteria	Environmental Information Processing	Signal transduction	85
+d__Bacteria	p__Eisenbacteria	Environmental Information Processing	Signal transduction	1208
+d__Bacteria	p__Fermentibacterota	Environmental Information Processing	Signal transduction	64
+d__Bacteria	p__Fibrobacterota	Environmental Information Processing	Signal transduction	177
+d__Bacteria	p__Gemmatimonadota	Environmental Information Processing	Signal transduction	9731
+d__Bacteria	p__Hydrogenedentota	Environmental Information Processing	Signal transduction	346
+d__Bacteria	p__Joyebacterota	Environmental Information Processing	Signal transduction	82
+d__Bacteria	p__Krumholzibacteriota	Environmental Information Processing	Signal transduction	692
+d__Bacteria	p__Margulisbacteria	Environmental Information Processing	Signal transduction	49
+d__Bacteria	p__Methylomirabilota	Environmental Information Processing	Signal transduction	2848
+d__Bacteria	p__Myxococcota	Environmental Information Processing	Signal transduction	11353
+d__Bacteria	p__Myxococcota_A	Environmental Information Processing	Signal transduction	278
+d__Bacteria	p__Nitrospirota	Environmental Information Processing	Signal transduction	2491
+d__Bacteria	p__Omnitrophota	Environmental Information Processing	Signal transduction	198
+d__Bacteria	p__Orphanbacterota	Environmental Information Processing	Signal transduction	130
+d__Bacteria	p__Patescibacteriota	Environmental Information Processing	Signal transduction	981
+d__Bacteria	p__Planctomycetota	Environmental Information Processing	Signal transduction	3700
+d__Bacteria	p__Pseudomonadota	Environmental Information Processing	Signal transduction	64548
+d__Bacteria	p__PUNC01	Environmental Information Processing	Signal transduction	52
+d__Bacteria	p__Spirochaetota	Environmental Information Processing	Signal transduction	204
+d__Bacteria	p__Sumerlaeota	Environmental Information Processing	Signal transduction	315
+d__Bacteria	p__Tectomicrobia	Environmental Information Processing	Signal transduction	638
+d__Bacteria	p__UBA1439	Environmental Information Processing	Signal transduction	48
+d__Bacteria	p__Verrucomicrobiota	Environmental Information Processing	Signal transduction	4783
+d__Bacteria	p__Vulcanimicrobiota	Environmental Information Processing	Signal transduction	465
+d__Bacteria	p__WOR-3	Environmental Information Processing	Signal transduction	172
+d__Bacteria	p__Zhuqueibacterota	Environmental Information Processing	Signal transduction	160
+d__Bacteria	p__Zixibacteria	Environmental Information Processing	Signal transduction	896
+d__Archaea	p__Halobacteriota	Environmental Information Processing	Signaling molecules and interaction	14
+d__Archaea	p__Methanobacteriota	Environmental Information Processing	Signaling molecules and interaction	1
+d__Archaea	p__Nanobdellota	Environmental Information Processing	Signaling molecules and interaction	5
+d__Archaea	p__SpSt-1190	Environmental Information Processing	Signaling molecules and interaction	1
+d__Archaea	p__Thermoplasmatota	Environmental Information Processing	Signaling molecules and interaction	1
+d__Archaea	p__Thermoproteota	Environmental Information Processing	Signaling molecules and interaction	4
+d__Bacteria	p__Acidobacteriota	Environmental Information Processing	Signaling molecules and interaction	67
+d__Bacteria	p__Actinomycetota	Environmental Information Processing	Signaling molecules and interaction	96
+d__Bacteria	p__Armatimonadota	Environmental Information Processing	Signaling molecules and interaction	1
+d__Bacteria	p__Babelota	Environmental Information Processing	Signaling molecules and interaction	1
+d__Bacteria	p__Bacteroidota	Environmental Information Processing	Signaling molecules and interaction	44
+d__Bacteria	p__Bacteroidota_A	Environmental Information Processing	Signaling molecules and interaction	2
+d__Bacteria	p__Bdellovibrionota	Environmental Information Processing	Signaling molecules and interaction	1
+d__Bacteria	p__Chlamydiota	Environmental Information Processing	Signaling molecules and interaction	2
+d__Bacteria	p__Chloroflexota	Environmental Information Processing	Signaling molecules and interaction	55
+d__Bacteria	p__Cyanobacteriota	Environmental Information Processing	Signaling molecules and interaction	1
+d__Bacteria	p__Deinococcota	Environmental Information Processing	Signaling molecules and interaction	3
+d__Bacteria	p__Desulfobacterota	Environmental Information Processing	Signaling molecules and interaction	9
+d__Bacteria	p__Desulfobacterota_B	Environmental Information Processing	Signaling molecules and interaction	12
+d__Bacteria	p__Desulfobacterota_E	Environmental Information Processing	Signaling molecules and interaction	1
+d__Bacteria	p__Eisenbacteria	Environmental Information Processing	Signaling molecules and interaction	3
+d__Bacteria	p__Gemmatimonadota	Environmental Information Processing	Signaling molecules and interaction	29
+d__Bacteria	p__Krumholzibacteriota	Environmental Information Processing	Signaling molecules and interaction	1
+d__Bacteria	p__Margulisbacteria	Environmental Information Processing	Signaling molecules and interaction	1
+d__Bacteria	p__Myxococcota	Environmental Information Processing	Signaling molecules and interaction	103
+d__Bacteria	p__Nitrospirota	Environmental Information Processing	Signaling molecules and interaction	9
+d__Bacteria	p__Omnitrophota	Environmental Information Processing	Signaling molecules and interaction	2
+d__Bacteria	p__Patescibacteriota	Environmental Information Processing	Signaling molecules and interaction	25
+d__Bacteria	p__Planctomycetota	Environmental Information Processing	Signaling molecules and interaction	22
+d__Bacteria	p__Pseudomonadota	Environmental Information Processing	Signaling molecules and interaction	150
+d__Bacteria	p__Spirochaetota	Environmental Information Processing	Signaling molecules and interaction	3
+d__Bacteria	p__Sumerlaeota	Environmental Information Processing	Signaling molecules and interaction	5
+d__Bacteria	p__UBA1439	Environmental Information Processing	Signaling molecules and interaction	1
+d__Bacteria	p__Verrucomicrobiota	Environmental Information Processing	Signaling molecules and interaction	8
+d__Bacteria	p__WOR-3	Environmental Information Processing	Signaling molecules and interaction	2
+d__Bacteria	p__Zhuqueibacterota	Environmental Information Processing	Signaling molecules and interaction	2
+d__Bacteria	p__Zixibacteria	Environmental Information Processing	Signaling molecules and interaction	10
+d__Archaea	p__Asgardarchaeota	Genetic Information Processing	Chromosome	4
+d__Archaea	p__SpSt-1190	Genetic Information Processing	Chromosome	1
+d__Archaea	p__Thermoplasmatota	Genetic Information Processing	Chromosome	2
+d__Archaea	p__Thermoproteota	Genetic Information Processing	Chromosome	4
+d__Bacteria	p__4484-113	Genetic Information Processing	Chromosome	1
+d__Bacteria	p__Acidobacteriota	Genetic Information Processing	Chromosome	25
+d__Bacteria	p__Actinomycetota	Genetic Information Processing	Chromosome	1
+d__Bacteria	p__Babelota	Genetic Information Processing	Chromosome	2
+d__Bacteria	p__Bacteroidota	Genetic Information Processing	Chromosome	1
+d__Bacteria	p__Chloroflexota	Genetic Information Processing	Chromosome	8
+d__Bacteria	p__Desulfobacterota_B	Genetic Information Processing	Chromosome	3
+d__Bacteria	p__Eisenbacteria	Genetic Information Processing	Chromosome	2
+d__Bacteria	p__Gemmatimonadota	Genetic Information Processing	Chromosome	2
+d__Bacteria	p__Krumholzibacteriota	Genetic Information Processing	Chromosome	1
+d__Bacteria	p__Myxococcota	Genetic Information Processing	Chromosome	2
+d__Bacteria	p__Nitrospirota	Genetic Information Processing	Chromosome	1
+d__Bacteria	p__Planctomycetota	Genetic Information Processing	Chromosome	4
+d__Bacteria	p__Pseudomonadota	Genetic Information Processing	Chromosome	2
+d__Bacteria	p__Sumerlaeota	Genetic Information Processing	Chromosome	1
+d__Bacteria	p__Tectomicrobia	Genetic Information Processing	Chromosome	2
+d__Bacteria	p__Verrucomicrobiota	Genetic Information Processing	Chromosome	1
+d__Archaea	p__Aenigmatarchaeota	Genetic Information Processing	Folding, sorting and degradation	22
+d__Archaea	p__Asgardarchaeota	Genetic Information Processing	Folding, sorting and degradation	135
+d__Archaea	p__Halobacteriota	Genetic Information Processing	Folding, sorting and degradation	336
+d__Archaea	p__Methanobacteriota	Genetic Information Processing	Folding, sorting and degradation	53
+d__Archaea	p__Nanobdellota	Genetic Information Processing	Folding, sorting and degradation	241
+d__Archaea	p__SpSt-1190	Genetic Information Processing	Folding, sorting and degradation	31
+d__Archaea	p__Thermoplasmatota	Genetic Information Processing	Folding, sorting and degradation	386
+d__Archaea	p__Thermoproteota	Genetic Information Processing	Folding, sorting and degradation	2821
+d__Bacteria	p__	Genetic Information Processing	Folding, sorting and degradation	25
+d__Bacteria	p__4484-113	Genetic Information Processing	Folding, sorting and degradation	34
+d__Bacteria	p__Acidobacteriota	Genetic Information Processing	Folding, sorting and degradation	9960
+d__Bacteria	p__Actinomycetota	Genetic Information Processing	Folding, sorting and degradation	20748
+d__Bacteria	p__Armatimonadota	Genetic Information Processing	Folding, sorting and degradation	123
+d__Bacteria	p__Babelota	Genetic Information Processing	Folding, sorting and degradation	105
+d__Bacteria	p__Bacillota	Genetic Information Processing	Folding, sorting and degradation	513
+d__Bacteria	p__Bacteroidota	Genetic Information Processing	Folding, sorting and degradation	5374
+d__Bacteria	p__Bacteroidota_A	Genetic Information Processing	Folding, sorting and degradation	526
+d__Bacteria	p__Bdellovibrionota	Genetic Information Processing	Folding, sorting and degradation	69
+d__Bacteria	p__Calditrichota	Genetic Information Processing	Folding, sorting and degradation	66
+d__Bacteria	p__Campylobacterota	Genetic Information Processing	Folding, sorting and degradation	195
+d__Bacteria	p__Chlamydiota	Genetic Information Processing	Folding, sorting and degradation	70
+d__Bacteria	p__Chloroflexota	Genetic Information Processing	Folding, sorting and degradation	6969
+d__Bacteria	p__Cyanobacteriota	Genetic Information Processing	Folding, sorting and degradation	51
+d__Bacteria	p__Deinococcota	Genetic Information Processing	Folding, sorting and degradation	102
+d__Bacteria	p__Desulfobacterota	Genetic Information Processing	Folding, sorting and degradation	1848
+d__Bacteria	p__Desulfobacterota_B	Genetic Information Processing	Folding, sorting and degradation	971
+d__Bacteria	p__Desulfobacterota_E	Genetic Information Processing	Folding, sorting and degradation	215
+d__Bacteria	p__Desulfobacterota_G	Genetic Information Processing	Folding, sorting and degradation	88
+d__Bacteria	p__Edwardsbacteria	Genetic Information Processing	Folding, sorting and degradation	33
+d__Bacteria	p__Eisenbacteria	Genetic Information Processing	Folding, sorting and degradation	429
+d__Bacteria	p__Fermentibacterota	Genetic Information Processing	Folding, sorting and degradation	34
+d__Bacteria	p__Fibrobacterota	Genetic Information Processing	Folding, sorting and degradation	46
+d__Bacteria	p__Gemmatimonadota	Genetic Information Processing	Folding, sorting and degradation	4165
+d__Bacteria	p__Hydrogenedentota	Genetic Information Processing	Folding, sorting and degradation	130
+d__Bacteria	p__Joyebacterota	Genetic Information Processing	Folding, sorting and degradation	30
+d__Bacteria	p__Krumholzibacteriota	Genetic Information Processing	Folding, sorting and degradation	253
+d__Bacteria	p__Margulisbacteria	Genetic Information Processing	Folding, sorting and degradation	22
+d__Bacteria	p__Methylomirabilota	Genetic Information Processing	Folding, sorting and degradation	1314
+d__Bacteria	p__Myxococcota	Genetic Information Processing	Folding, sorting and degradation	3655
+d__Bacteria	p__Myxococcota_A	Genetic Information Processing	Folding, sorting and degradation	125
+d__Bacteria	p__Nitrospirota	Genetic Information Processing	Folding, sorting and degradation	1049
+d__Bacteria	p__Omnitrophota	Genetic Information Processing	Folding, sorting and degradation	127
+d__Bacteria	p__Orphanbacterota	Genetic Information Processing	Folding, sorting and degradation	53
+d__Bacteria	p__Patescibacteriota	Genetic Information Processing	Folding, sorting and degradation	1011
+d__Bacteria	p__Planctomycetota	Genetic Information Processing	Folding, sorting and degradation	1694
+d__Bacteria	p__Pseudomonadota	Genetic Information Processing	Folding, sorting and degradation	23960
+d__Bacteria	p__PUNC01	Genetic Information Processing	Folding, sorting and degradation	39
+d__Bacteria	p__Spirochaetota	Genetic Information Processing	Folding, sorting and degradation	97
+d__Bacteria	p__Sumerlaeota	Genetic Information Processing	Folding, sorting and degradation	121
+d__Bacteria	p__Tectomicrobia	Genetic Information Processing	Folding, sorting and degradation	301
+d__Bacteria	p__UBA1439	Genetic Information Processing	Folding, sorting and degradation	32
+d__Bacteria	p__Verrucomicrobiota	Genetic Information Processing	Folding, sorting and degradation	2346
+d__Bacteria	p__Vulcanimicrobiota	Genetic Information Processing	Folding, sorting and degradation	309
+d__Bacteria	p__WOR-3	Genetic Information Processing	Folding, sorting and degradation	64
+d__Bacteria	p__Zhuqueibacterota	Genetic Information Processing	Folding, sorting and degradation	59
+d__Bacteria	p__Zixibacteria	Genetic Information Processing	Folding, sorting and degradation	280
+d__Archaea	p__Asgardarchaeota	Genetic Information Processing	Information processing in viruses	10
+d__Archaea	p__Halobacteriota	Genetic Information Processing	Information processing in viruses	10
+d__Archaea	p__Nanobdellota	Genetic Information Processing	Information processing in viruses	1
+d__Archaea	p__SpSt-1190	Genetic Information Processing	Information processing in viruses	1
+d__Archaea	p__Thermoplasmatota	Genetic Information Processing	Information processing in viruses	8
+d__Archaea	p__Thermoproteota	Genetic Information Processing	Information processing in viruses	18
+d__Bacteria	p__4484-113	Genetic Information Processing	Information processing in viruses	1
+d__Bacteria	p__Acidobacteriota	Genetic Information Processing	Information processing in viruses	652
+d__Bacteria	p__Actinomycetota	Genetic Information Processing	Information processing in viruses	451
+d__Bacteria	p__Armatimonadota	Genetic Information Processing	Information processing in viruses	3
+d__Bacteria	p__Bacillota	Genetic Information Processing	Information processing in viruses	2
+d__Bacteria	p__Bacteroidota	Genetic Information Processing	Information processing in viruses	417
+d__Bacteria	p__Bacteroidota_A	Genetic Information Processing	Information processing in viruses	37
+d__Bacteria	p__Bdellovibrionota	Genetic Information Processing	Information processing in viruses	3
+d__Bacteria	p__Calditrichota	Genetic Information Processing	Information processing in viruses	2
+d__Bacteria	p__Campylobacterota	Genetic Information Processing	Information processing in viruses	3
+d__Bacteria	p__Chlamydiota	Genetic Information Processing	Information processing in viruses	3
+d__Bacteria	p__Chloroflexota	Genetic Information Processing	Information processing in viruses	116
+d__Bacteria	p__Cyanobacteriota	Genetic Information Processing	Information processing in viruses	1
+d__Bacteria	p__Deinococcota	Genetic Information Processing	Information processing in viruses	1
+d__Bacteria	p__Desulfobacterota	Genetic Information Processing	Information processing in viruses	27
+d__Bacteria	p__Desulfobacterota_B	Genetic Information Processing	Information processing in viruses	28
+d__Bacteria	p__Desulfobacterota_E	Genetic Information Processing	Information processing in viruses	5
+d__Bacteria	p__Desulfobacterota_G	Genetic Information Processing	Information processing in viruses	2
+d__Bacteria	p__Edwardsbacteria	Genetic Information Processing	Information processing in viruses	2
+d__Bacteria	p__Eisenbacteria	Genetic Information Processing	Information processing in viruses	10
+d__Bacteria	p__Gemmatimonadota	Genetic Information Processing	Information processing in viruses	243
+d__Bacteria	p__Hydrogenedentota	Genetic Information Processing	Information processing in viruses	5
+d__Bacteria	p__Krumholzibacteriota	Genetic Information Processing	Information processing in viruses	15
+d__Bacteria	p__Margulisbacteria	Genetic Information Processing	Information processing in viruses	1
+d__Bacteria	p__Methylomirabilota	Genetic Information Processing	Information processing in viruses	14
+d__Bacteria	p__Myxococcota	Genetic Information Processing	Information processing in viruses	219
+d__Bacteria	p__Myxococcota_A	Genetic Information Processing	Information processing in viruses	3
+d__Bacteria	p__Nitrospirota	Genetic Information Processing	Information processing in viruses	46
+d__Bacteria	p__Omnitrophota	Genetic Information Processing	Information processing in viruses	2
+d__Bacteria	p__Orphanbacterota	Genetic Information Processing	Information processing in viruses	3
+d__Bacteria	p__Patescibacteriota	Genetic Information Processing	Information processing in viruses	17
+d__Bacteria	p__Planctomycetota	Genetic Information Processing	Information processing in viruses	87
+d__Bacteria	p__Pseudomonadota	Genetic Information Processing	Information processing in viruses	561
+d__Bacteria	p__Spirochaetota	Genetic Information Processing	Information processing in viruses	2
+d__Bacteria	p__Sumerlaeota	Genetic Information Processing	Information processing in viruses	4
+d__Bacteria	p__Tectomicrobia	Genetic Information Processing	Information processing in viruses	10
+d__Bacteria	p__UBA1439	Genetic Information Processing	Information processing in viruses	1
+d__Bacteria	p__Verrucomicrobiota	Genetic Information Processing	Information processing in viruses	70
+d__Bacteria	p__Vulcanimicrobiota	Genetic Information Processing	Information processing in viruses	19
+d__Bacteria	p__Zhuqueibacterota	Genetic Information Processing	Information processing in viruses	5
+d__Bacteria	p__Zixibacteria	Genetic Information Processing	Information processing in viruses	9
+d__Archaea	p__Aenigmatarchaeota	Genetic Information Processing	Replication and repair	16
+d__Archaea	p__Asgardarchaeota	Genetic Information Processing	Replication and repair	150
+d__Archaea	p__Halobacteriota	Genetic Information Processing	Replication and repair	332
+d__Archaea	p__Methanobacteriota	Genetic Information Processing	Replication and repair	35
+d__Archaea	p__Nanobdellota	Genetic Information Processing	Replication and repair	226
+d__Archaea	p__SpSt-1190	Genetic Information Processing	Replication and repair	30
+d__Archaea	p__Thermoplasmatota	Genetic Information Processing	Replication and repair	374
+d__Archaea	p__Thermoproteota	Genetic Information Processing	Replication and repair	2508
+d__Bacteria	p__	Genetic Information Processing	Replication and repair	36
+d__Bacteria	p__4484-113	Genetic Information Processing	Replication and repair	36
+d__Bacteria	p__Acidobacteriota	Genetic Information Processing	Replication and repair	10881
+d__Bacteria	p__Actinomycetota	Genetic Information Processing	Replication and repair	23443
+d__Bacteria	p__Armatimonadota	Genetic Information Processing	Replication and repair	127
+d__Bacteria	p__Babelota	Genetic Information Processing	Replication and repair	144
+d__Bacteria	p__Bacillota	Genetic Information Processing	Replication and repair	564
+d__Bacteria	p__Bacteroidota	Genetic Information Processing	Replication and repair	6118
+d__Bacteria	p__Bacteroidota_A	Genetic Information Processing	Replication and repair	612
+d__Bacteria	p__Bdellovibrionota	Genetic Information Processing	Replication and repair	95
+d__Bacteria	p__Calditrichota	Genetic Information Processing	Replication and repair	62
+d__Bacteria	p__Campylobacterota	Genetic Information Processing	Replication and repair	197
+d__Bacteria	p__Chlamydiota	Genetic Information Processing	Replication and repair	126
+d__Bacteria	p__Chloroflexota	Genetic Information Processing	Replication and repair	8265
+d__Bacteria	p__Cyanobacteriota	Genetic Information Processing	Replication and repair	47
+d__Bacteria	p__Deinococcota	Genetic Information Processing	Replication and repair	141
+d__Bacteria	p__Desulfobacterota	Genetic Information Processing	Replication and repair	1670
+d__Bacteria	p__Desulfobacterota_B	Genetic Information Processing	Replication and repair	1008
+d__Bacteria	p__Desulfobacterota_E	Genetic Information Processing	Replication and repair	206
+d__Bacteria	p__Desulfobacterota_G	Genetic Information Processing	Replication and repair	75
+d__Bacteria	p__Edwardsbacteria	Genetic Information Processing	Replication and repair	44
+d__Bacteria	p__Eisenbacteria	Genetic Information Processing	Replication and repair	601
+d__Bacteria	p__Fermentibacterota	Genetic Information Processing	Replication and repair	50
+d__Bacteria	p__Fibrobacterota	Genetic Information Processing	Replication and repair	56
+d__Bacteria	p__Gemmatimonadota	Genetic Information Processing	Replication and repair	5542
+d__Bacteria	p__Hydrogenedentota	Genetic Information Processing	Replication and repair	121
+d__Bacteria	p__Joyebacterota	Genetic Information Processing	Replication and repair	42
+d__Bacteria	p__Krumholzibacteriota	Genetic Information Processing	Replication and repair	319
+d__Bacteria	p__Margulisbacteria	Genetic Information Processing	Replication and repair	42
+d__Bacteria	p__Methylomirabilota	Genetic Information Processing	Replication and repair	1090
+d__Bacteria	p__Myxococcota	Genetic Information Processing	Replication and repair	4024
+d__Bacteria	p__Myxococcota_A	Genetic Information Processing	Replication and repair	108
+d__Bacteria	p__Nitrospirota	Genetic Information Processing	Replication and repair	895
+d__Bacteria	p__Omnitrophota	Genetic Information Processing	Replication and repair	164
+d__Bacteria	p__Orphanbacterota	Genetic Information Processing	Replication and repair	46
+d__Bacteria	p__Patescibacteriota	Genetic Information Processing	Replication and repair	1752
+d__Bacteria	p__Planctomycetota	Genetic Information Processing	Replication and repair	1677
+d__Bacteria	p__Pseudomonadota	Genetic Information Processing	Replication and repair	25845
+d__Bacteria	p__PUNC01	Genetic Information Processing	Replication and repair	43
+d__Bacteria	p__Spirochaetota	Genetic Information Processing	Replication and repair	104
+d__Bacteria	p__Sumerlaeota	Genetic Information Processing	Replication and repair	103
+d__Bacteria	p__Tectomicrobia	Genetic Information Processing	Replication and repair	263
+d__Bacteria	p__UBA1439	Genetic Information Processing	Replication and repair	37
+d__Bacteria	p__Verrucomicrobiota	Genetic Information Processing	Replication and repair	2791
+d__Bacteria	p__Vulcanimicrobiota	Genetic Information Processing	Replication and repair	396
+d__Bacteria	p__WOR-3	Genetic Information Processing	Replication and repair	99
+d__Bacteria	p__Zhuqueibacterota	Genetic Information Processing	Replication and repair	70
+d__Bacteria	p__Zixibacteria	Genetic Information Processing	Replication and repair	312
+d__Archaea	p__Aenigmatarchaeota	Genetic Information Processing	Transcription	13
+d__Archaea	p__Asgardarchaeota	Genetic Information Processing	Transcription	66
+d__Archaea	p__Halobacteriota	Genetic Information Processing	Transcription	115
+d__Archaea	p__Methanobacteriota	Genetic Information Processing	Transcription	20
+d__Archaea	p__Nanobdellota	Genetic Information Processing	Transcription	145
+d__Archaea	p__SpSt-1190	Genetic Information Processing	Transcription	21
+d__Archaea	p__Thermoplasmatota	Genetic Information Processing	Transcription	169
+d__Archaea	p__Thermoproteota	Genetic Information Processing	Transcription	1202
+d__Bacteria	p__	Genetic Information Processing	Transcription	6
+d__Bacteria	p__4484-113	Genetic Information Processing	Transcription	6
+d__Bacteria	p__Acidobacteriota	Genetic Information Processing	Transcription	930
+d__Bacteria	p__Actinomycetota	Genetic Information Processing	Transcription	1803
+d__Bacteria	p__Armatimonadota	Genetic Information Processing	Transcription	13
+d__Bacteria	p__Babelota	Genetic Information Processing	Transcription	22
+d__Bacteria	p__Bacillota	Genetic Information Processing	Transcription	56
+d__Bacteria	p__Bacteroidota	Genetic Information Processing	Transcription	387
+d__Bacteria	p__Bacteroidota_A	Genetic Information Processing	Transcription	43
+d__Bacteria	p__Bdellovibrionota	Genetic Information Processing	Transcription	7
+d__Bacteria	p__Calditrichota	Genetic Information Processing	Transcription	10
+d__Bacteria	p__Campylobacterota	Genetic Information Processing	Transcription	24
+d__Bacteria	p__Chlamydiota	Genetic Information Processing	Transcription	11
+d__Bacteria	p__Chloroflexota	Genetic Information Processing	Transcription	608
+d__Bacteria	p__Cyanobacteriota	Genetic Information Processing	Transcription	6
+d__Bacteria	p__Deinococcota	Genetic Information Processing	Transcription	14
+d__Bacteria	p__Desulfobacterota	Genetic Information Processing	Transcription	163
+d__Bacteria	p__Desulfobacterota_B	Genetic Information Processing	Transcription	97
+d__Bacteria	p__Desulfobacterota_E	Genetic Information Processing	Transcription	24
+d__Bacteria	p__Desulfobacterota_G	Genetic Information Processing	Transcription	8
+d__Bacteria	p__Edwardsbacteria	Genetic Information Processing	Transcription	4
+d__Bacteria	p__Eisenbacteria	Genetic Information Processing	Transcription	48
+d__Bacteria	p__Fermentibacterota	Genetic Information Processing	Transcription	3
+d__Bacteria	p__Fibrobacterota	Genetic Information Processing	Transcription	4
+d__Bacteria	p__Gemmatimonadota	Genetic Information Processing	Transcription	302
+d__Bacteria	p__Hydrogenedentota	Genetic Information Processing	Transcription	22
+d__Bacteria	p__Joyebacterota	Genetic Information Processing	Transcription	4
+d__Bacteria	p__Krumholzibacteriota	Genetic Information Processing	Transcription	28
+d__Bacteria	p__Margulisbacteria	Genetic Information Processing	Transcription	4
+d__Bacteria	p__Methylomirabilota	Genetic Information Processing	Transcription	124
+d__Bacteria	p__Myxococcota	Genetic Information Processing	Transcription	229
+d__Bacteria	p__Myxococcota_A	Genetic Information Processing	Transcription	7
+d__Bacteria	p__Nitrospirota	Genetic Information Processing	Transcription	97
+d__Bacteria	p__Omnitrophota	Genetic Information Processing	Transcription	27
+d__Bacteria	p__Orphanbacterota	Genetic Information Processing	Transcription	4
+d__Bacteria	p__Patescibacteriota	Genetic Information Processing	Transcription	211
+d__Bacteria	p__Planctomycetota	Genetic Information Processing	Transcription	214
+d__Bacteria	p__Pseudomonadota	Genetic Information Processing	Transcription	1929
+d__Bacteria	p__PUNC01	Genetic Information Processing	Transcription	4
+d__Bacteria	p__Spirochaetota	Genetic Information Processing	Transcription	6
+d__Bacteria	p__Sumerlaeota	Genetic Information Processing	Transcription	8
+d__Bacteria	p__Tectomicrobia	Genetic Information Processing	Transcription	18
+d__Bacteria	p__UBA1439	Genetic Information Processing	Transcription	5
+d__Bacteria	p__Verrucomicrobiota	Genetic Information Processing	Transcription	290
+d__Bacteria	p__Vulcanimicrobiota	Genetic Information Processing	Transcription	30
+d__Bacteria	p__WOR-3	Genetic Information Processing	Transcription	8
+d__Bacteria	p__Zhuqueibacterota	Genetic Information Processing	Transcription	4
+d__Bacteria	p__Zixibacteria	Genetic Information Processing	Transcription	42
+d__Archaea	p__Aenigmatarchaeota	Genetic Information Processing	Translation	74
+d__Archaea	p__Asgardarchaeota	Genetic Information Processing	Translation	278
+d__Archaea	p__Halobacteriota	Genetic Information Processing	Translation	674
+d__Archaea	p__Methanobacteriota	Genetic Information Processing	Translation	102
+d__Archaea	p__Nanobdellota	Genetic Information Processing	Translation	870
+d__Archaea	p__SpSt-1190	Genetic Information Processing	Translation	95
+d__Archaea	p__Thermoplasmatota	Genetic Information Processing	Translation	914
+d__Archaea	p__Thermoproteota	Genetic Information Processing	Translation	5634
+d__Bacteria	p__	Genetic Information Processing	Translation	68
+d__Bacteria	p__4484-113	Genetic Information Processing	Translation	57
+d__Bacteria	p__Acidobacteriota	Genetic Information Processing	Translation	14531
+d__Bacteria	p__Actinomycetota	Genetic Information Processing	Translation	30729
+d__Bacteria	p__Armatimonadota	Genetic Information Processing	Translation	230
+d__Bacteria	p__Babelota	Genetic Information Processing	Translation	306
+d__Bacteria	p__Bacillota	Genetic Information Processing	Translation	816
+d__Bacteria	p__Bacteroidota	Genetic Information Processing	Translation	8409
+d__Bacteria	p__Bacteroidota_A	Genetic Information Processing	Translation	748
+d__Bacteria	p__Bdellovibrionota	Genetic Information Processing	Translation	98
+d__Bacteria	p__Calditrichota	Genetic Information Processing	Translation	70
+d__Bacteria	p__Campylobacterota	Genetic Information Processing	Translation	280
+d__Bacteria	p__Chlamydiota	Genetic Information Processing	Translation	164
+d__Bacteria	p__Chloroflexota	Genetic Information Processing	Translation	11370
+d__Bacteria	p__Cyanobacteriota	Genetic Information Processing	Translation	82
+d__Bacteria	p__Deinococcota	Genetic Information Processing	Translation	216
+d__Bacteria	p__Desulfobacterota	Genetic Information Processing	Translation	2736
+d__Bacteria	p__Desulfobacterota_B	Genetic Information Processing	Translation	1475
+d__Bacteria	p__Desulfobacterota_E	Genetic Information Processing	Translation	371
+d__Bacteria	p__Desulfobacterota_G	Genetic Information Processing	Translation	151
+d__Bacteria	p__Edwardsbacteria	Genetic Information Processing	Translation	81
+d__Bacteria	p__Eisenbacteria	Genetic Information Processing	Translation	927
+d__Bacteria	p__Fermentibacterota	Genetic Information Processing	Translation	61
+d__Bacteria	p__Fibrobacterota	Genetic Information Processing	Translation	48
+d__Bacteria	p__Gemmatimonadota	Genetic Information Processing	Translation	6600
+d__Bacteria	p__Hydrogenedentota	Genetic Information Processing	Translation	232
+d__Bacteria	p__Joyebacterota	Genetic Information Processing	Translation	77
+d__Bacteria	p__Krumholzibacteriota	Genetic Information Processing	Translation	488
+d__Bacteria	p__Margulisbacteria	Genetic Information Processing	Translation	83
+d__Bacteria	p__Methylomirabilota	Genetic Information Processing	Translation	1773
+d__Bacteria	p__Myxococcota	Genetic Information Processing	Translation	4334
+d__Bacteria	p__Myxococcota_A	Genetic Information Processing	Translation	128
+d__Bacteria	p__Nitrospirota	Genetic Information Processing	Translation	1265
+d__Bacteria	p__Omnitrophota	Genetic Information Processing	Translation	343
+d__Bacteria	p__Orphanbacterota	Genetic Information Processing	Translation	80
+d__Bacteria	p__Patescibacteriota	Genetic Information Processing	Translation	3619
+d__Bacteria	p__Planctomycetota	Genetic Information Processing	Translation	2540
+d__Bacteria	p__Pseudomonadota	Genetic Information Processing	Translation	35842
+d__Bacteria	p__PUNC01	Genetic Information Processing	Translation	78
+d__Bacteria	p__Spirochaetota	Genetic Information Processing	Translation	144
+d__Bacteria	p__Sumerlaeota	Genetic Information Processing	Translation	171
+d__Bacteria	p__Tectomicrobia	Genetic Information Processing	Translation	302
+d__Bacteria	p__UBA1439	Genetic Information Processing	Translation	75
+d__Bacteria	p__Verrucomicrobiota	Genetic Information Processing	Translation	4147
+d__Bacteria	p__Vulcanimicrobiota	Genetic Information Processing	Translation	530
+d__Bacteria	p__WOR-3	Genetic Information Processing	Translation	138
+d__Bacteria	p__Zhuqueibacterota	Genetic Information Processing	Translation	88
+d__Bacteria	p__Zixibacteria	Genetic Information Processing	Translation	515
+d__Archaea	p__Aenigmatarchaeota	Metabolism	Amino acid metabolism	16
+d__Archaea	p__Asgardarchaeota	Metabolism	Amino acid metabolism	453
+d__Archaea	p__Halobacteriota	Metabolism	Amino acid metabolism	868
+d__Archaea	p__Methanobacteriota	Metabolism	Amino acid metabolism	122
+d__Archaea	p__Nanobdellota	Metabolism	Amino acid metabolism	134
+d__Archaea	p__SpSt-1190	Metabolism	Amino acid metabolism	41
+d__Archaea	p__Thermoplasmatota	Metabolism	Amino acid metabolism	1409
+d__Archaea	p__Thermoproteota	Metabolism	Amino acid metabolism	8908
+d__Bacteria	p__	Metabolism	Amino acid metabolism	111
+d__Bacteria	p__4484-113	Metabolism	Amino acid metabolism	133
+d__Bacteria	p__Acidobacteriota	Metabolism	Amino acid metabolism	42793
+d__Bacteria	p__Actinomycetota	Metabolism	Amino acid metabolism	102136
+d__Bacteria	p__Armatimonadota	Metabolism	Amino acid metabolism	498
+d__Bacteria	p__Babelota	Metabolism	Amino acid metabolism	77
+d__Bacteria	p__Bacillota	Metabolism	Amino acid metabolism	1996
+d__Bacteria	p__Bacteroidota	Metabolism	Amino acid metabolism	22284
+d__Bacteria	p__Bacteroidota_A	Metabolism	Amino acid metabolism	2335
+d__Bacteria	p__Bdellovibrionota	Metabolism	Amino acid metabolism	259
+d__Bacteria	p__Calditrichota	Metabolism	Amino acid metabolism	319
+d__Bacteria	p__Campylobacterota	Metabolism	Amino acid metabolism	510
+d__Bacteria	p__Chlamydiota	Metabolism	Amino acid metabolism	122
+d__Bacteria	p__Chloroflexota	Metabolism	Amino acid metabolism	30036
+d__Bacteria	p__Cyanobacteriota	Metabolism	Amino acid metabolism	164
+d__Bacteria	p__Deinococcota	Metabolism	Amino acid metabolism	461
+d__Bacteria	p__Desulfobacterota	Metabolism	Amino acid metabolism	7467
+d__Bacteria	p__Desulfobacterota_B	Metabolism	Amino acid metabolism	5464
+d__Bacteria	p__Desulfobacterota_E	Metabolism	Amino acid metabolism	888
+d__Bacteria	p__Desulfobacterota_G	Metabolism	Amino acid metabolism	285
+d__Bacteria	p__Edwardsbacteria	Metabolism	Amino acid metabolism	104
+d__Bacteria	p__Eisenbacteria	Metabolism	Amino acid metabolism	1941
+d__Bacteria	p__Fermentibacterota	Metabolism	Amino acid metabolism	91
+d__Bacteria	p__Fibrobacterota	Metabolism	Amino acid metabolism	174
+d__Bacteria	p__Gemmatimonadota	Metabolism	Amino acid metabolism	18992
+d__Bacteria	p__Hydrogenedentota	Metabolism	Amino acid metabolism	586
+d__Bacteria	p__Joyebacterota	Metabolism	Amino acid metabolism	114
+d__Bacteria	p__Krumholzibacteriota	Metabolism	Amino acid metabolism	980
+d__Bacteria	p__Margulisbacteria	Metabolism	Amino acid metabolism	123
+d__Bacteria	p__Methylomirabilota	Metabolism	Amino acid metabolism	6665
+d__Bacteria	p__Myxococcota	Metabolism	Amino acid metabolism	14600
+d__Bacteria	p__Myxococcota_A	Metabolism	Amino acid metabolism	519
+d__Bacteria	p__Nitrospirota	Metabolism	Amino acid metabolism	2938
+d__Bacteria	p__Omnitrophota	Metabolism	Amino acid metabolism	556
+d__Bacteria	p__Orphanbacterota	Metabolism	Amino acid metabolism	170
+d__Bacteria	p__Patescibacteriota	Metabolism	Amino acid metabolism	943
+d__Bacteria	p__Planctomycetota	Metabolism	Amino acid metabolism	5987
+d__Bacteria	p__Pseudomonadota	Metabolism	Amino acid metabolism	119112
+d__Bacteria	p__PUNC01	Metabolism	Amino acid metabolism	139
+d__Bacteria	p__Spirochaetota	Metabolism	Amino acid metabolism	443
+d__Bacteria	p__Sumerlaeota	Metabolism	Amino acid metabolism	362
+d__Bacteria	p__Tectomicrobia	Metabolism	Amino acid metabolism	1380
+d__Bacteria	p__UBA1439	Metabolism	Amino acid metabolism	124
+d__Bacteria	p__Verrucomicrobiota	Metabolism	Amino acid metabolism	8543
+d__Bacteria	p__Vulcanimicrobiota	Metabolism	Amino acid metabolism	1326
+d__Bacteria	p__WOR-3	Metabolism	Amino acid metabolism	227
+d__Bacteria	p__Zhuqueibacterota	Metabolism	Amino acid metabolism	236
+d__Bacteria	p__Zixibacteria	Metabolism	Amino acid metabolism	1076
+d__Archaea	p__Aenigmatarchaeota	Metabolism	Biosynthesis of other secondary metabolites	7
+d__Archaea	p__Asgardarchaeota	Metabolism	Biosynthesis of other secondary metabolites	104
+d__Archaea	p__Halobacteriota	Metabolism	Biosynthesis of other secondary metabolites	175
+d__Archaea	p__Methanobacteriota	Metabolism	Biosynthesis of other secondary metabolites	21
+d__Archaea	p__Nanobdellota	Metabolism	Biosynthesis of other secondary metabolites	41
+d__Archaea	p__SpSt-1190	Metabolism	Biosynthesis of other secondary metabolites	14
+d__Archaea	p__Thermoplasmatota	Metabolism	Biosynthesis of other secondary metabolites	246
+d__Archaea	p__Thermoproteota	Metabolism	Biosynthesis of other secondary metabolites	1655
+d__Bacteria	p__	Metabolism	Biosynthesis of other secondary metabolites	24
+d__Bacteria	p__4484-113	Metabolism	Biosynthesis of other secondary metabolites	28
+d__Bacteria	p__Acidobacteriota	Metabolism	Biosynthesis of other secondary metabolites	11262
+d__Bacteria	p__Actinomycetota	Metabolism	Biosynthesis of other secondary metabolites	25039
+d__Bacteria	p__Armatimonadota	Metabolism	Biosynthesis of other secondary metabolites	141
+d__Bacteria	p__Babelota	Metabolism	Biosynthesis of other secondary metabolites	27
+d__Bacteria	p__Bacillota	Metabolism	Biosynthesis of other secondary metabolites	403
+d__Bacteria	p__Bacteroidota	Metabolism	Biosynthesis of other secondary metabolites	6197
+d__Bacteria	p__Bacteroidota_A	Metabolism	Biosynthesis of other secondary metabolites	529
+d__Bacteria	p__Bdellovibrionota	Metabolism	Biosynthesis of other secondary metabolites	54
+d__Bacteria	p__Calditrichota	Metabolism	Biosynthesis of other secondary metabolites	108
+d__Bacteria	p__Campylobacterota	Metabolism	Biosynthesis of other secondary metabolites	124
+d__Bacteria	p__Chlamydiota	Metabolism	Biosynthesis of other secondary metabolites	53
+d__Bacteria	p__Chloroflexota	Metabolism	Biosynthesis of other secondary metabolites	7299
+d__Bacteria	p__Cyanobacteriota	Metabolism	Biosynthesis of other secondary metabolites	46
+d__Bacteria	p__Deinococcota	Metabolism	Biosynthesis of other secondary metabolites	104
+d__Bacteria	p__Desulfobacterota	Metabolism	Biosynthesis of other secondary metabolites	1554
+d__Bacteria	p__Desulfobacterota_B	Metabolism	Biosynthesis of other secondary metabolites	1165
+d__Bacteria	p__Desulfobacterota_E	Metabolism	Biosynthesis of other secondary metabolites	218
+d__Bacteria	p__Desulfobacterota_G	Metabolism	Biosynthesis of other secondary metabolites	77
+d__Bacteria	p__Edwardsbacteria	Metabolism	Biosynthesis of other secondary metabolites	31
+d__Bacteria	p__Eisenbacteria	Metabolism	Biosynthesis of other secondary metabolites	459
+d__Bacteria	p__Fermentibacterota	Metabolism	Biosynthesis of other secondary metabolites	23
+d__Bacteria	p__Fibrobacterota	Metabolism	Biosynthesis of other secondary metabolites	66
+d__Bacteria	p__Gemmatimonadota	Metabolism	Biosynthesis of other secondary metabolites	4374
+d__Bacteria	p__Hydrogenedentota	Metabolism	Biosynthesis of other secondary metabolites	165
+d__Bacteria	p__Joyebacterota	Metabolism	Biosynthesis of other secondary metabolites	29
+d__Bacteria	p__Krumholzibacteriota	Metabolism	Biosynthesis of other secondary metabolites	250
+d__Bacteria	p__Margulisbacteria	Metabolism	Biosynthesis of other secondary metabolites	29
+d__Bacteria	p__Methylomirabilota	Metabolism	Biosynthesis of other secondary metabolites	1544
+d__Bacteria	p__Myxococcota	Metabolism	Biosynthesis of other secondary metabolites	3612
+d__Bacteria	p__Myxococcota_A	Metabolism	Biosynthesis of other secondary metabolites	126
+d__Bacteria	p__Nitrospirota	Metabolism	Biosynthesis of other secondary metabolites	810
+d__Bacteria	p__Omnitrophota	Metabolism	Biosynthesis of other secondary metabolites	180
+d__Bacteria	p__Orphanbacterota	Metabolism	Biosynthesis of other secondary metabolites	51
+d__Bacteria	p__Patescibacteriota	Metabolism	Biosynthesis of other secondary metabolites	363
+d__Bacteria	p__Planctomycetota	Metabolism	Biosynthesis of other secondary metabolites	1805
+d__Bacteria	p__Pseudomonadota	Metabolism	Biosynthesis of other secondary metabolites	24397
+d__Bacteria	p__PUNC01	Metabolism	Biosynthesis of other secondary metabolites	34
+d__Bacteria	p__Spirochaetota	Metabolism	Biosynthesis of other secondary metabolites	106
+d__Bacteria	p__Sumerlaeota	Metabolism	Biosynthesis of other secondary metabolites	118
+d__Bacteria	p__Tectomicrobia	Metabolism	Biosynthesis of other secondary metabolites	286
+d__Bacteria	p__UBA1439	Metabolism	Biosynthesis of other secondary metabolites	41
+d__Bacteria	p__Verrucomicrobiota	Metabolism	Biosynthesis of other secondary metabolites	2568
+d__Bacteria	p__Vulcanimicrobiota	Metabolism	Biosynthesis of other secondary metabolites	326
+d__Bacteria	p__WOR-3	Metabolism	Biosynthesis of other secondary metabolites	65
+d__Bacteria	p__Zhuqueibacterota	Metabolism	Biosynthesis of other secondary metabolites	90
+d__Bacteria	p__Zixibacteria	Metabolism	Biosynthesis of other secondary metabolites	257
+d__Archaea	p__Aenigmatarchaeota	Metabolism	Carbohydrate metabolism	40
+d__Archaea	p__Asgardarchaeota	Metabolism	Carbohydrate metabolism	490
+d__Archaea	p__Halobacteriota	Metabolism	Carbohydrate metabolism	712
+d__Archaea	p__Methanobacteriota	Metabolism	Carbohydrate metabolism	88
+d__Archaea	p__Nanobdellota	Metabolism	Carbohydrate metabolism	290
+d__Archaea	p__SpSt-1190	Metabolism	Carbohydrate metabolism	41
+d__Archaea	p__Thermoplasmatota	Metabolism	Carbohydrate metabolism	1149
+d__Archaea	p__Thermoproteota	Metabolism	Carbohydrate metabolism	6456
+d__Bacteria	p__	Metabolism	Carbohydrate metabolism	83
+d__Bacteria	p__4484-113	Metabolism	Carbohydrate metabolism	130
+d__Bacteria	p__Acidobacteriota	Metabolism	Carbohydrate metabolism	43485
+d__Bacteria	p__Actinomycetota	Metabolism	Carbohydrate metabolism	98805
+d__Bacteria	p__Armatimonadota	Metabolism	Carbohydrate metabolism	506
+d__Bacteria	p__Babelota	Metabolism	Carbohydrate metabolism	164
+d__Bacteria	p__Bacillota	Metabolism	Carbohydrate metabolism	2132
+d__Bacteria	p__Bacteroidota	Metabolism	Carbohydrate metabolism	21783
+d__Bacteria	p__Bacteroidota_A	Metabolism	Carbohydrate metabolism	2452
+d__Bacteria	p__Bdellovibrionota	Metabolism	Carbohydrate metabolism	226
+d__Bacteria	p__Calditrichota	Metabolism	Carbohydrate metabolism	492
+d__Bacteria	p__Campylobacterota	Metabolism	Carbohydrate metabolism	394
+d__Bacteria	p__Chlamydiota	Metabolism	Carbohydrate metabolism	186
+d__Bacteria	p__Chloroflexota	Metabolism	Carbohydrate metabolism	33429
+d__Bacteria	p__Cyanobacteriota	Metabolism	Carbohydrate metabolism	167
+d__Bacteria	p__Deinococcota	Metabolism	Carbohydrate metabolism	396
+d__Bacteria	p__Desulfobacterota	Metabolism	Carbohydrate metabolism	8374
+d__Bacteria	p__Desulfobacterota_B	Metabolism	Carbohydrate metabolism	4868
+d__Bacteria	p__Desulfobacterota_E	Metabolism	Carbohydrate metabolism	923
+d__Bacteria	p__Desulfobacterota_G	Metabolism	Carbohydrate metabolism	351
+d__Bacteria	p__Edwardsbacteria	Metabolism	Carbohydrate metabolism	134
+d__Bacteria	p__Eisenbacteria	Metabolism	Carbohydrate metabolism	1975
+d__Bacteria	p__Fermentibacterota	Metabolism	Carbohydrate metabolism	121
+d__Bacteria	p__Fibrobacterota	Metabolism	Carbohydrate metabolism	204
+d__Bacteria	p__Gemmatimonadota	Metabolism	Carbohydrate metabolism	16982
+d__Bacteria	p__Hydrogenedentota	Metabolism	Carbohydrate metabolism	709
+d__Bacteria	p__Joyebacterota	Metabolism	Carbohydrate metabolism	186
+d__Bacteria	p__Krumholzibacteriota	Metabolism	Carbohydrate metabolism	1163
+d__Bacteria	p__Margulisbacteria	Metabolism	Carbohydrate metabolism	112
+d__Bacteria	p__Methylomirabilota	Metabolism	Carbohydrate metabolism	6514
+d__Bacteria	p__Myxococcota	Metabolism	Carbohydrate metabolism	14373
+d__Bacteria	p__Myxococcota_A	Metabolism	Carbohydrate metabolism	503
+d__Bacteria	p__Nitrospirota	Metabolism	Carbohydrate metabolism	2968
+d__Bacteria	p__Omnitrophota	Metabolism	Carbohydrate metabolism	465
+d__Bacteria	p__Orphanbacterota	Metabolism	Carbohydrate metabolism	180
+d__Bacteria	p__Patescibacteriota	Metabolism	Carbohydrate metabolism	1632
+d__Bacteria	p__Planctomycetota	Metabolism	Carbohydrate metabolism	7462
+d__Bacteria	p__Pseudomonadota	Metabolism	Carbohydrate metabolism	102100
+d__Bacteria	p__PUNC01	Metabolism	Carbohydrate metabolism	134
+d__Bacteria	p__Spirochaetota	Metabolism	Carbohydrate metabolism	636
+d__Bacteria	p__Sumerlaeota	Metabolism	Carbohydrate metabolism	541
+d__Bacteria	p__Tectomicrobia	Metabolism	Carbohydrate metabolism	1437
+d__Bacteria	p__UBA1439	Metabolism	Carbohydrate metabolism	129
+d__Bacteria	p__Verrucomicrobiota	Metabolism	Carbohydrate metabolism	9855
+d__Bacteria	p__Vulcanimicrobiota	Metabolism	Carbohydrate metabolism	1240
+d__Bacteria	p__WOR-3	Metabolism	Carbohydrate metabolism	316
+d__Bacteria	p__Zhuqueibacterota	Metabolism	Carbohydrate metabolism	364
+d__Bacteria	p__Zixibacteria	Metabolism	Carbohydrate metabolism	1350
+d__Archaea	p__Aenigmatarchaeota	Metabolism	Energy metabolism	34
+d__Archaea	p__Asgardarchaeota	Metabolism	Energy metabolism	408
+d__Archaea	p__Halobacteriota	Metabolism	Energy metabolism	1078
+d__Archaea	p__Methanobacteriota	Metabolism	Energy metabolism	160
+d__Archaea	p__Nanobdellota	Metabolism	Energy metabolism	194
+d__Archaea	p__SpSt-1190	Metabolism	Energy metabolism	41
+d__Archaea	p__Thermoplasmatota	Metabolism	Energy metabolism	1120
+d__Archaea	p__Thermoproteota	Metabolism	Energy metabolism	6630
+d__Bacteria	p__	Metabolism	Energy metabolism	112
+d__Bacteria	p__4484-113	Metabolism	Energy metabolism	147
+d__Bacteria	p__Acidobacteriota	Metabolism	Energy metabolism	30242
+d__Bacteria	p__Actinomycetota	Metabolism	Energy metabolism	62853
+d__Bacteria	p__Armatimonadota	Metabolism	Energy metabolism	303
+d__Bacteria	p__Babelota	Metabolism	Energy metabolism	128
+d__Bacteria	p__Bacillota	Metabolism	Energy metabolism	1225
+d__Bacteria	p__Bacteroidota	Metabolism	Energy metabolism	14993
+d__Bacteria	p__Bacteroidota_A	Metabolism	Energy metabolism	1916
+d__Bacteria	p__Bdellovibrionota	Metabolism	Energy metabolism	220
+d__Bacteria	p__Calditrichota	Metabolism	Energy metabolism	253
+d__Bacteria	p__Campylobacterota	Metabolism	Energy metabolism	579
+d__Bacteria	p__Chlamydiota	Metabolism	Energy metabolism	109
+d__Bacteria	p__Chloroflexota	Metabolism	Energy metabolism	24557
+d__Bacteria	p__Cyanobacteriota	Metabolism	Energy metabolism	209
+d__Bacteria	p__Deinococcota	Metabolism	Energy metabolism	286
+d__Bacteria	p__Desulfobacterota	Metabolism	Energy metabolism	7513
+d__Bacteria	p__Desulfobacterota_B	Metabolism	Energy metabolism	3461
+d__Bacteria	p__Desulfobacterota_E	Metabolism	Energy metabolism	903
+d__Bacteria	p__Desulfobacterota_G	Metabolism	Energy metabolism	310
+d__Bacteria	p__Edwardsbacteria	Metabolism	Energy metabolism	117
+d__Bacteria	p__Eisenbacteria	Metabolism	Energy metabolism	1379
+d__Bacteria	p__Fermentibacterota	Metabolism	Energy metabolism	96
+d__Bacteria	p__Fibrobacterota	Metabolism	Energy metabolism	120
+d__Bacteria	p__Gemmatimonadota	Metabolism	Energy metabolism	13165
+d__Bacteria	p__Hydrogenedentota	Metabolism	Energy metabolism	403
+d__Bacteria	p__Joyebacterota	Metabolism	Energy metabolism	126
+d__Bacteria	p__Krumholzibacteriota	Metabolism	Energy metabolism	927
+d__Bacteria	p__Margulisbacteria	Metabolism	Energy metabolism	75
+d__Bacteria	p__Methylomirabilota	Metabolism	Energy metabolism	4641
+d__Bacteria	p__Myxococcota	Metabolism	Energy metabolism	10497
+d__Bacteria	p__Myxococcota_A	Metabolism	Energy metabolism	343
+d__Bacteria	p__Nitrospirota	Metabolism	Energy metabolism	3108
+d__Bacteria	p__Omnitrophota	Metabolism	Energy metabolism	424
+d__Bacteria	p__Orphanbacterota	Metabolism	Energy metabolism	173
+d__Bacteria	p__Patescibacteriota	Metabolism	Energy metabolism	1530
+d__Bacteria	p__Planctomycetota	Metabolism	Energy metabolism	5013
+d__Bacteria	p__Pseudomonadota	Metabolism	Energy metabolism	81996
+d__Bacteria	p__PUNC01	Metabolism	Energy metabolism	89
+d__Bacteria	p__Spirochaetota	Metabolism	Energy metabolism	350
+d__Bacteria	p__Sumerlaeota	Metabolism	Energy metabolism	332
+d__Bacteria	p__Tectomicrobia	Metabolism	Energy metabolism	950
+d__Bacteria	p__UBA1439	Metabolism	Energy metabolism	115
+d__Bacteria	p__Verrucomicrobiota	Metabolism	Energy metabolism	7038
+d__Bacteria	p__Vulcanimicrobiota	Metabolism	Energy metabolism	904
+d__Bacteria	p__WOR-3	Metabolism	Energy metabolism	248
+d__Bacteria	p__Zhuqueibacterota	Metabolism	Energy metabolism	235
+d__Bacteria	p__Zixibacteria	Metabolism	Energy metabolism	1212
+d__Archaea	p__Aenigmatarchaeota	Metabolism	Glycan biosynthesis and metabolism	16
+d__Archaea	p__Asgardarchaeota	Metabolism	Glycan biosynthesis and metabolism	174
+d__Archaea	p__Halobacteriota	Metabolism	Glycan biosynthesis and metabolism	196
+d__Archaea	p__Methanobacteriota	Metabolism	Glycan biosynthesis and metabolism	27
+d__Archaea	p__Nanobdellota	Metabolism	Glycan biosynthesis and metabolism	124
+d__Archaea	p__SpSt-1190	Metabolism	Glycan biosynthesis and metabolism	26
+d__Archaea	p__Thermoplasmatota	Metabolism	Glycan biosynthesis and metabolism	295
+d__Archaea	p__Thermoproteota	Metabolism	Glycan biosynthesis and metabolism	1468
+d__Bacteria	p__	Metabolism	Glycan biosynthesis and metabolism	51
+d__Bacteria	p__4484-113	Metabolism	Glycan biosynthesis and metabolism	70
+d__Bacteria	p__Acidobacteriota	Metabolism	Glycan biosynthesis and metabolism	23274
+d__Bacteria	p__Actinomycetota	Metabolism	Glycan biosynthesis and metabolism	35631
+d__Bacteria	p__Armatimonadota	Metabolism	Glycan biosynthesis and metabolism	307
+d__Bacteria	p__Babelota	Metabolism	Glycan biosynthesis and metabolism	199
+d__Bacteria	p__Bacillota	Metabolism	Glycan biosynthesis and metabolism	870
+d__Bacteria	p__Bacteroidota	Metabolism	Glycan biosynthesis and metabolism	12663
+d__Bacteria	p__Bacteroidota_A	Metabolism	Glycan biosynthesis and metabolism	1444
+d__Bacteria	p__Bdellovibrionota	Metabolism	Glycan biosynthesis and metabolism	137
+d__Bacteria	p__Calditrichota	Metabolism	Glycan biosynthesis and metabolism	274
+d__Bacteria	p__Campylobacterota	Metabolism	Glycan biosynthesis and metabolism	297
+d__Bacteria	p__Chlamydiota	Metabolism	Glycan biosynthesis and metabolism	153
+d__Bacteria	p__Chloroflexota	Metabolism	Glycan biosynthesis and metabolism	13578
+d__Bacteria	p__Cyanobacteriota	Metabolism	Glycan biosynthesis and metabolism	90
+d__Bacteria	p__Deinococcota	Metabolism	Glycan biosynthesis and metabolism	138
+d__Bacteria	p__Desulfobacterota	Metabolism	Glycan biosynthesis and metabolism	3287
+d__Bacteria	p__Desulfobacterota_B	Metabolism	Glycan biosynthesis and metabolism	1897
+d__Bacteria	p__Desulfobacterota_E	Metabolism	Glycan biosynthesis and metabolism	478
+d__Bacteria	p__Desulfobacterota_G	Metabolism	Glycan biosynthesis and metabolism	165
+d__Bacteria	p__Edwardsbacteria	Metabolism	Glycan biosynthesis and metabolism	98
+d__Bacteria	p__Eisenbacteria	Metabolism	Glycan biosynthesis and metabolism	1290
+d__Bacteria	p__Fermentibacterota	Metabolism	Glycan biosynthesis and metabolism	86
+d__Bacteria	p__Fibrobacterota	Metabolism	Glycan biosynthesis and metabolism	128
+d__Bacteria	p__Gemmatimonadota	Metabolism	Glycan biosynthesis and metabolism	9661
+d__Bacteria	p__Hydrogenedentota	Metabolism	Glycan biosynthesis and metabolism	416
+d__Bacteria	p__Joyebacterota	Metabolism	Glycan biosynthesis and metabolism	99
+d__Bacteria	p__Krumholzibacteriota	Metabolism	Glycan biosynthesis and metabolism	684
+d__Bacteria	p__Margulisbacteria	Metabolism	Glycan biosynthesis and metabolism	72
+d__Bacteria	p__Methylomirabilota	Metabolism	Glycan biosynthesis and metabolism	2286
+d__Bacteria	p__Myxococcota	Metabolism	Glycan biosynthesis and metabolism	5987
+d__Bacteria	p__Myxococcota_A	Metabolism	Glycan biosynthesis and metabolism	213
+d__Bacteria	p__Nitrospirota	Metabolism	Glycan biosynthesis and metabolism	1620
+d__Bacteria	p__Omnitrophota	Metabolism	Glycan biosynthesis and metabolism	412
+d__Bacteria	p__Orphanbacterota	Metabolism	Glycan biosynthesis and metabolism	111
+d__Bacteria	p__Patescibacteriota	Metabolism	Glycan biosynthesis and metabolism	1735
+d__Bacteria	p__Planctomycetota	Metabolism	Glycan biosynthesis and metabolism	4218
+d__Bacteria	p__Pseudomonadota	Metabolism	Glycan biosynthesis and metabolism	41473
+d__Bacteria	p__PUNC01	Metabolism	Glycan biosynthesis and metabolism	127
+d__Bacteria	p__Spirochaetota	Metabolism	Glycan biosynthesis and metabolism	164
+d__Bacteria	p__Sumerlaeota	Metabolism	Glycan biosynthesis and metabolism	342
+d__Bacteria	p__Tectomicrobia	Metabolism	Glycan biosynthesis and metabolism	436
+d__Bacteria	p__UBA1439	Metabolism	Glycan biosynthesis and metabolism	119
+d__Bacteria	p__Verrucomicrobiota	Metabolism	Glycan biosynthesis and metabolism	6000
+d__Bacteria	p__Vulcanimicrobiota	Metabolism	Glycan biosynthesis and metabolism	645
+d__Bacteria	p__WOR-3	Metabolism	Glycan biosynthesis and metabolism	135
+d__Bacteria	p__Zhuqueibacterota	Metabolism	Glycan biosynthesis and metabolism	198
+d__Bacteria	p__Zixibacteria	Metabolism	Glycan biosynthesis and metabolism	711
+d__Archaea	p__Aenigmatarchaeota	Metabolism	Lipid metabolism	9
+d__Archaea	p__Asgardarchaeota	Metabolism	Lipid metabolism	127
+d__Archaea	p__Halobacteriota	Metabolism	Lipid metabolism	94
+d__Archaea	p__Methanobacteriota	Metabolism	Lipid metabolism	16
+d__Archaea	p__Nanobdellota	Metabolism	Lipid metabolism	48
+d__Archaea	p__SpSt-1190	Metabolism	Lipid metabolism	13
+d__Archaea	p__Thermoplasmatota	Metabolism	Lipid metabolism	275
+d__Archaea	p__Thermoproteota	Metabolism	Lipid metabolism	1294
+d__Bacteria	p__	Metabolism	Lipid metabolism	25
+d__Bacteria	p__4484-113	Metabolism	Lipid metabolism	26
+d__Bacteria	p__Acidobacteriota	Metabolism	Lipid metabolism	15057
+d__Bacteria	p__Actinomycetota	Metabolism	Lipid metabolism	34786
+d__Bacteria	p__Armatimonadota	Metabolism	Lipid metabolism	135
+d__Bacteria	p__Babelota	Metabolism	Lipid metabolism	72
+d__Bacteria	p__Bacillota	Metabolism	Lipid metabolism	777
+d__Bacteria	p__Bacteroidota	Metabolism	Lipid metabolism	7420
+d__Bacteria	p__Bacteroidota_A	Metabolism	Lipid metabolism	713
+d__Bacteria	p__Bdellovibrionota	Metabolism	Lipid metabolism	110
+d__Bacteria	p__Calditrichota	Metabolism	Lipid metabolism	132
+d__Bacteria	p__Campylobacterota	Metabolism	Lipid metabolism	147
+d__Bacteria	p__Chlamydiota	Metabolism	Lipid metabolism	73
+d__Bacteria	p__Chloroflexota	Metabolism	Lipid metabolism	9496
+d__Bacteria	p__Cyanobacteriota	Metabolism	Lipid metabolism	49
+d__Bacteria	p__Deinococcota	Metabolism	Lipid metabolism	119
+d__Bacteria	p__Desulfobacterota	Metabolism	Lipid metabolism	2576
+d__Bacteria	p__Desulfobacterota_B	Metabolism	Lipid metabolism	1645
+d__Bacteria	p__Desulfobacterota_E	Metabolism	Lipid metabolism	306
+d__Bacteria	p__Desulfobacterota_G	Metabolism	Lipid metabolism	105
+d__Bacteria	p__Edwardsbacteria	Metabolism	Lipid metabolism	34
+d__Bacteria	p__Eisenbacteria	Metabolism	Lipid metabolism	587
+d__Bacteria	p__Fermentibacterota	Metabolism	Lipid metabolism	25
+d__Bacteria	p__Fibrobacterota	Metabolism	Lipid metabolism	70
+d__Bacteria	p__Gemmatimonadota	Metabolism	Lipid metabolism	6266
+d__Bacteria	p__Hydrogenedentota	Metabolism	Lipid metabolism	294
+d__Bacteria	p__Joyebacterota	Metabolism	Lipid metabolism	41
+d__Bacteria	p__Krumholzibacteriota	Metabolism	Lipid metabolism	318
+d__Bacteria	p__Margulisbacteria	Metabolism	Lipid metabolism	31
+d__Bacteria	p__Methylomirabilota	Metabolism	Lipid metabolism	2394
+d__Bacteria	p__Myxococcota	Metabolism	Lipid metabolism	6434
+d__Bacteria	p__Myxococcota_A	Metabolism	Lipid metabolism	311
+d__Bacteria	p__Nitrospirota	Metabolism	Lipid metabolism	981
+d__Bacteria	p__Omnitrophota	Metabolism	Lipid metabolism	151
+d__Bacteria	p__Orphanbacterota	Metabolism	Lipid metabolism	44
+d__Bacteria	p__Patescibacteriota	Metabolism	Lipid metabolism	271
+d__Bacteria	p__Planctomycetota	Metabolism	Lipid metabolism	2611
+d__Bacteria	p__Pseudomonadota	Metabolism	Lipid metabolism	38182
+d__Bacteria	p__PUNC01	Metabolism	Lipid metabolism	32
+d__Bacteria	p__Spirochaetota	Metabolism	Lipid metabolism	144
+d__Bacteria	p__Sumerlaeota	Metabolism	Lipid metabolism	123
+d__Bacteria	p__Tectomicrobia	Metabolism	Lipid metabolism	451
+d__Bacteria	p__UBA1439	Metabolism	Lipid metabolism	45
+d__Bacteria	p__Verrucomicrobiota	Metabolism	Lipid metabolism	3291
+d__Bacteria	p__Vulcanimicrobiota	Metabolism	Lipid metabolism	479
+d__Bacteria	p__WOR-3	Metabolism	Lipid metabolism	72
+d__Bacteria	p__Zhuqueibacterota	Metabolism	Lipid metabolism	108
+d__Bacteria	p__Zixibacteria	Metabolism	Lipid metabolism	333
+d__Archaea	p__Aenigmatarchaeota	Metabolism	Metabolism of cofactors and vitamins	8
+d__Archaea	p__Asgardarchaeota	Metabolism	Metabolism of cofactors and vitamins	297
+d__Archaea	p__Halobacteriota	Metabolism	Metabolism of cofactors and vitamins	811
+d__Archaea	p__Methanobacteriota	Metabolism	Metabolism of cofactors and vitamins	107
+d__Archaea	p__Nanobdellota	Metabolism	Metabolism of cofactors and vitamins	127
+d__Archaea	p__SpSt-1190	Metabolism	Metabolism of cofactors and vitamins	37
+d__Archaea	p__Thermoplasmatota	Metabolism	Metabolism of cofactors and vitamins	957
+d__Archaea	p__Thermoproteota	Metabolism	Metabolism of cofactors and vitamins	7950
+d__Bacteria	p__	Metabolism	Metabolism of cofactors and vitamins	86
+d__Bacteria	p__4484-113	Metabolism	Metabolism of cofactors and vitamins	93
+d__Bacteria	p__Acidobacteriota	Metabolism	Metabolism of cofactors and vitamins	32004
+d__Bacteria	p__Actinomycetota	Metabolism	Metabolism of cofactors and vitamins	75698
+d__Bacteria	p__Armatimonadota	Metabolism	Metabolism of cofactors and vitamins	421
+d__Bacteria	p__Babelota	Metabolism	Metabolism of cofactors and vitamins	56
+d__Bacteria	p__Bacillota	Metabolism	Metabolism of cofactors and vitamins	1698
+d__Bacteria	p__Bacteroidota	Metabolism	Metabolism of cofactors and vitamins	17220
+d__Bacteria	p__Bacteroidota_A	Metabolism	Metabolism of cofactors and vitamins	1862
+d__Bacteria	p__Bdellovibrionota	Metabolism	Metabolism of cofactors and vitamins	224
+d__Bacteria	p__Calditrichota	Metabolism	Metabolism of cofactors and vitamins	226
+d__Bacteria	p__Campylobacterota	Metabolism	Metabolism of cofactors and vitamins	505
+d__Bacteria	p__Chlamydiota	Metabolism	Metabolism of cofactors and vitamins	155
+d__Bacteria	p__Chloroflexota	Metabolism	Metabolism of cofactors and vitamins	22906
+d__Bacteria	p__Cyanobacteriota	Metabolism	Metabolism of cofactors and vitamins	212
+d__Bacteria	p__Deinococcota	Metabolism	Metabolism of cofactors and vitamins	339
+d__Bacteria	p__Desulfobacterota	Metabolism	Metabolism of cofactors and vitamins	5899
+d__Bacteria	p__Desulfobacterota_B	Metabolism	Metabolism of cofactors and vitamins	4159
+d__Bacteria	p__Desulfobacterota_E	Metabolism	Metabolism of cofactors and vitamins	778
+d__Bacteria	p__Desulfobacterota_G	Metabolism	Metabolism of cofactors and vitamins	245
+d__Bacteria	p__Edwardsbacteria	Metabolism	Metabolism of cofactors and vitamins	111
+d__Bacteria	p__Eisenbacteria	Metabolism	Metabolism of cofactors and vitamins	1534
+d__Bacteria	p__Fermentibacterota	Metabolism	Metabolism of cofactors and vitamins	73
+d__Bacteria	p__Fibrobacterota	Metabolism	Metabolism of cofactors and vitamins	165
+d__Bacteria	p__Gemmatimonadota	Metabolism	Metabolism of cofactors and vitamins	15073
+d__Bacteria	p__Hydrogenedentota	Metabolism	Metabolism of cofactors and vitamins	515
+d__Bacteria	p__Joyebacterota	Metabolism	Metabolism of cofactors and vitamins	105
+d__Bacteria	p__Krumholzibacteriota	Metabolism	Metabolism of cofactors and vitamins	802
+d__Bacteria	p__Margulisbacteria	Metabolism	Metabolism of cofactors and vitamins	89
+d__Bacteria	p__Methylomirabilota	Metabolism	Metabolism of cofactors and vitamins	4925
+d__Bacteria	p__Myxococcota	Metabolism	Metabolism of cofactors and vitamins	11702
+d__Bacteria	p__Myxococcota_A	Metabolism	Metabolism of cofactors and vitamins	388
+d__Bacteria	p__Nitrospirota	Metabolism	Metabolism of cofactors and vitamins	2781
+d__Bacteria	p__Omnitrophota	Metabolism	Metabolism of cofactors and vitamins	433
+d__Bacteria	p__Orphanbacterota	Metabolism	Metabolism of cofactors and vitamins	150
+d__Bacteria	p__Patescibacteriota	Metabolism	Metabolism of cofactors and vitamins	860
+d__Bacteria	p__Planctomycetota	Metabolism	Metabolism of cofactors and vitamins	5634
+d__Bacteria	p__Pseudomonadota	Metabolism	Metabolism of cofactors and vitamins	88051
+d__Bacteria	p__PUNC01	Metabolism	Metabolism of cofactors and vitamins	127
+d__Bacteria	p__Spirochaetota	Metabolism	Metabolism of cofactors and vitamins	380
+d__Bacteria	p__Sumerlaeota	Metabolism	Metabolism of cofactors and vitamins	384
+d__Bacteria	p__Tectomicrobia	Metabolism	Metabolism of cofactors and vitamins	1005
+d__Bacteria	p__UBA1439	Metabolism	Metabolism of cofactors and vitamins	126
+d__Bacteria	p__Verrucomicrobiota	Metabolism	Metabolism of cofactors and vitamins	7970
+d__Bacteria	p__Vulcanimicrobiota	Metabolism	Metabolism of cofactors and vitamins	1103
+d__Bacteria	p__WOR-3	Metabolism	Metabolism of cofactors and vitamins	183
+d__Bacteria	p__Zhuqueibacterota	Metabolism	Metabolism of cofactors and vitamins	187
+d__Bacteria	p__Zixibacteria	Metabolism	Metabolism of cofactors and vitamins	895
+d__Archaea	p__Aenigmatarchaeota	Metabolism	Metabolism of other amino acids	6
+d__Archaea	p__Asgardarchaeota	Metabolism	Metabolism of other amino acids	121
+d__Archaea	p__Halobacteriota	Metabolism	Metabolism of other amino acids	115
+d__Archaea	p__Methanobacteriota	Metabolism	Metabolism of other amino acids	16
+d__Archaea	p__Nanobdellota	Metabolism	Metabolism of other amino acids	56
+d__Archaea	p__SpSt-1190	Metabolism	Metabolism of other amino acids	11
+d__Archaea	p__Thermoplasmatota	Metabolism	Metabolism of other amino acids	237
+d__Archaea	p__Thermoproteota	Metabolism	Metabolism of other amino acids	1294
+d__Bacteria	p__	Metabolism	Metabolism of other amino acids	18
+d__Bacteria	p__4484-113	Metabolism	Metabolism of other amino acids	37
+d__Bacteria	p__Acidobacteriota	Metabolism	Metabolism of other amino acids	12773
+d__Bacteria	p__Actinomycetota	Metabolism	Metabolism of other amino acids	27504
+d__Bacteria	p__Armatimonadota	Metabolism	Metabolism of other amino acids	132
+d__Bacteria	p__Babelota	Metabolism	Metabolism of other amino acids	70
+d__Bacteria	p__Bacillota	Metabolism	Metabolism of other amino acids	507
+d__Bacteria	p__Bacteroidota	Metabolism	Metabolism of other amino acids	7051
+d__Bacteria	p__Bacteroidota_A	Metabolism	Metabolism of other amino acids	760
+d__Bacteria	p__Bdellovibrionota	Metabolism	Metabolism of other amino acids	79
+d__Bacteria	p__Calditrichota	Metabolism	Metabolism of other amino acids	111
+d__Bacteria	p__Campylobacterota	Metabolism	Metabolism of other amino acids	136
+d__Bacteria	p__Chlamydiota	Metabolism	Metabolism of other amino acids	38
+d__Bacteria	p__Chloroflexota	Metabolism	Metabolism of other amino acids	8042
+d__Bacteria	p__Cyanobacteriota	Metabolism	Metabolism of other amino acids	53
+d__Bacteria	p__Deinococcota	Metabolism	Metabolism of other amino acids	117
+d__Bacteria	p__Desulfobacterota	Metabolism	Metabolism of other amino acids	1777
+d__Bacteria	p__Desulfobacterota_B	Metabolism	Metabolism of other amino acids	1508
+d__Bacteria	p__Desulfobacterota_E	Metabolism	Metabolism of other amino acids	195
+d__Bacteria	p__Desulfobacterota_G	Metabolism	Metabolism of other amino acids	53
+d__Bacteria	p__Edwardsbacteria	Metabolism	Metabolism of other amino acids	36
+d__Bacteria	p__Eisenbacteria	Metabolism	Metabolism of other amino acids	540
+d__Bacteria	p__Fermentibacterota	Metabolism	Metabolism of other amino acids	28
+d__Bacteria	p__Fibrobacterota	Metabolism	Metabolism of other amino acids	48
+d__Bacteria	p__Gemmatimonadota	Metabolism	Metabolism of other amino acids	5544
+d__Bacteria	p__Hydrogenedentota	Metabolism	Metabolism of other amino acids	153
+d__Bacteria	p__Joyebacterota	Metabolism	Metabolism of other amino acids	33
+d__Bacteria	p__Krumholzibacteriota	Metabolism	Metabolism of other amino acids	341
+d__Bacteria	p__Margulisbacteria	Metabolism	Metabolism of other amino acids	22
+d__Bacteria	p__Methylomirabilota	Metabolism	Metabolism of other amino acids	1760
+d__Bacteria	p__Myxococcota	Metabolism	Metabolism of other amino acids	4857
+d__Bacteria	p__Myxococcota_A	Metabolism	Metabolism of other amino acids	177
+d__Bacteria	p__Nitrospirota	Metabolism	Metabolism of other amino acids	854
+d__Bacteria	p__Omnitrophota	Metabolism	Metabolism of other amino acids	116
+d__Bacteria	p__Orphanbacterota	Metabolism	Metabolism of other amino acids	52
+d__Bacteria	p__Patescibacteriota	Metabolism	Metabolism of other amino acids	503
+d__Bacteria	p__Planctomycetota	Metabolism	Metabolism of other amino acids	1766
+d__Bacteria	p__Pseudomonadota	Metabolism	Metabolism of other amino acids	36763
+d__Bacteria	p__PUNC01	Metabolism	Metabolism of other amino acids	36
+d__Bacteria	p__Spirochaetota	Metabolism	Metabolism of other amino acids	135
+d__Bacteria	p__Sumerlaeota	Metabolism	Metabolism of other amino acids	112
+d__Bacteria	p__Tectomicrobia	Metabolism	Metabolism of other amino acids	324
+d__Bacteria	p__UBA1439	Metabolism	Metabolism of other amino acids	33
+d__Bacteria	p__Verrucomicrobiota	Metabolism	Metabolism of other amino acids	2546
+d__Bacteria	p__Vulcanimicrobiota	Metabolism	Metabolism of other amino acids	333
+d__Bacteria	p__WOR-3	Metabolism	Metabolism of other amino acids	65
+d__Bacteria	p__Zhuqueibacterota	Metabolism	Metabolism of other amino acids	88
+d__Bacteria	p__Zixibacteria	Metabolism	Metabolism of other amino acids	287
+d__Archaea	p__Aenigmatarchaeota	Metabolism	Metabolism of terpenoids and polyketides	17
+d__Archaea	p__Asgardarchaeota	Metabolism	Metabolism of terpenoids and polyketides	67
+d__Archaea	p__Halobacteriota	Metabolism	Metabolism of terpenoids and polyketides	129
+d__Archaea	p__Methanobacteriota	Metabolism	Metabolism of terpenoids and polyketides	19
+d__Archaea	p__Nanobdellota	Metabolism	Metabolism of terpenoids and polyketides	35
+d__Archaea	p__SpSt-1190	Metabolism	Metabolism of terpenoids and polyketides	29
+d__Archaea	p__Thermoplasmatota	Metabolism	Metabolism of terpenoids and polyketides	244
+d__Archaea	p__Thermoproteota	Metabolism	Metabolism of terpenoids and polyketides	1173
+d__Bacteria	p__	Metabolism	Metabolism of terpenoids and polyketides	17
+d__Bacteria	p__4484-113	Metabolism	Metabolism of terpenoids and polyketides	37
+d__Bacteria	p__Acidobacteriota	Metabolism	Metabolism of terpenoids and polyketides	8537
+d__Bacteria	p__Actinomycetota	Metabolism	Metabolism of terpenoids and polyketides	22091
+d__Bacteria	p__Armatimonadota	Metabolism	Metabolism of terpenoids and polyketides	92
+d__Bacteria	p__Babelota	Metabolism	Metabolism of terpenoids and polyketides	28
+d__Bacteria	p__Bacillota	Metabolism	Metabolism of terpenoids and polyketides	296
+d__Bacteria	p__Bacteroidota	Metabolism	Metabolism of terpenoids and polyketides	4022
+d__Bacteria	p__Bacteroidota_A	Metabolism	Metabolism of terpenoids and polyketides	449
+d__Bacteria	p__Bdellovibrionota	Metabolism	Metabolism of terpenoids and polyketides	66
+d__Bacteria	p__Calditrichota	Metabolism	Metabolism of terpenoids and polyketides	70
+d__Bacteria	p__Campylobacterota	Metabolism	Metabolism of terpenoids and polyketides	77
+d__Bacteria	p__Chlamydiota	Metabolism	Metabolism of terpenoids and polyketides	42
+d__Bacteria	p__Chloroflexota	Metabolism	Metabolism of terpenoids and polyketides	5710
+d__Bacteria	p__Cyanobacteriota	Metabolism	Metabolism of terpenoids and polyketides	44
+d__Bacteria	p__Deinococcota	Metabolism	Metabolism of terpenoids and polyketides	69
+d__Bacteria	p__Desulfobacterota	Metabolism	Metabolism of terpenoids and polyketides	1480
+d__Bacteria	p__Desulfobacterota_B	Metabolism	Metabolism of terpenoids and polyketides	831
+d__Bacteria	p__Desulfobacterota_E	Metabolism	Metabolism of terpenoids and polyketides	117
+d__Bacteria	p__Desulfobacterota_G	Metabolism	Metabolism of terpenoids and polyketides	60
+d__Bacteria	p__Edwardsbacteria	Metabolism	Metabolism of terpenoids and polyketides	26
+d__Bacteria	p__Eisenbacteria	Metabolism	Metabolism of terpenoids and polyketides	477
+d__Bacteria	p__Fermentibacterota	Metabolism	Metabolism of terpenoids and polyketides	19
+d__Bacteria	p__Fibrobacterota	Metabolism	Metabolism of terpenoids and polyketides	36
+d__Bacteria	p__Gemmatimonadota	Metabolism	Metabolism of terpenoids and polyketides	3081
+d__Bacteria	p__Hydrogenedentota	Metabolism	Metabolism of terpenoids and polyketides	150
+d__Bacteria	p__Joyebacterota	Metabolism	Metabolism of terpenoids and polyketides	32
+d__Bacteria	p__Krumholzibacteriota	Metabolism	Metabolism of terpenoids and polyketides	204
+d__Bacteria	p__Margulisbacteria	Metabolism	Metabolism of terpenoids and polyketides	22
+d__Bacteria	p__Methylomirabilota	Metabolism	Metabolism of terpenoids and polyketides	1121
+d__Bacteria	p__Myxococcota	Metabolism	Metabolism of terpenoids and polyketides	3137
+d__Bacteria	p__Myxococcota_A	Metabolism	Metabolism of terpenoids and polyketides	144
+d__Bacteria	p__Nitrospirota	Metabolism	Metabolism of terpenoids and polyketides	593
+d__Bacteria	p__Omnitrophota	Metabolism	Metabolism of terpenoids and polyketides	103
+d__Bacteria	p__Orphanbacterota	Metabolism	Metabolism of terpenoids and polyketides	36
+d__Bacteria	p__Patescibacteriota	Metabolism	Metabolism of terpenoids and polyketides	452
+d__Bacteria	p__Planctomycetota	Metabolism	Metabolism of terpenoids and polyketides	1111
+d__Bacteria	p__Pseudomonadota	Metabolism	Metabolism of terpenoids and polyketides	18332
+d__Bacteria	p__PUNC01	Metabolism	Metabolism of terpenoids and polyketides	31
+d__Bacteria	p__Spirochaetota	Metabolism	Metabolism of terpenoids and polyketides	89
+d__Bacteria	p__Sumerlaeota	Metabolism	Metabolism of terpenoids and polyketides	57
+d__Bacteria	p__Tectomicrobia	Metabolism	Metabolism of terpenoids and polyketides	233
+d__Bacteria	p__UBA1439	Metabolism	Metabolism of terpenoids and polyketides	30
+d__Bacteria	p__Verrucomicrobiota	Metabolism	Metabolism of terpenoids and polyketides	1780
+d__Bacteria	p__Vulcanimicrobiota	Metabolism	Metabolism of terpenoids and polyketides	302
+d__Bacteria	p__WOR-3	Metabolism	Metabolism of terpenoids and polyketides	46
+d__Bacteria	p__Zhuqueibacterota	Metabolism	Metabolism of terpenoids and polyketides	56
+d__Bacteria	p__Zixibacteria	Metabolism	Metabolism of terpenoids and polyketides	230
+d__Archaea	p__Aenigmatarchaeota	Metabolism	Nucleotide metabolism	15
+d__Archaea	p__Asgardarchaeota	Metabolism	Nucleotide metabolism	178
+d__Archaea	p__Halobacteriota	Metabolism	Nucleotide metabolism	376
+d__Archaea	p__Methanobacteriota	Metabolism	Nucleotide metabolism	61
+d__Archaea	p__Nanobdellota	Metabolism	Nucleotide metabolism	231
+d__Archaea	p__SpSt-1190	Metabolism	Nucleotide metabolism	31
+d__Archaea	p__Thermoplasmatota	Metabolism	Nucleotide metabolism	547
+d__Archaea	p__Thermoproteota	Metabolism	Nucleotide metabolism	4122
+d__Bacteria	p__	Metabolism	Nucleotide metabolism	35
+d__Bacteria	p__4484-113	Metabolism	Nucleotide metabolism	56
+d__Bacteria	p__Acidobacteriota	Metabolism	Nucleotide metabolism	16008
+d__Bacteria	p__Actinomycetota	Metabolism	Nucleotide metabolism	34975
+d__Bacteria	p__Armatimonadota	Metabolism	Nucleotide metabolism	213
+d__Bacteria	p__Babelota	Metabolism	Nucleotide metabolism	87
+d__Bacteria	p__Bacillota	Metabolism	Nucleotide metabolism	849
+d__Bacteria	p__Bacteroidota	Metabolism	Nucleotide metabolism	8261
+d__Bacteria	p__Bacteroidota_A	Metabolism	Nucleotide metabolism	1066
+d__Bacteria	p__Bdellovibrionota	Metabolism	Nucleotide metabolism	103
+d__Bacteria	p__Calditrichota	Metabolism	Nucleotide metabolism	134
+d__Bacteria	p__Campylobacterota	Metabolism	Nucleotide metabolism	263
+d__Bacteria	p__Chlamydiota	Metabolism	Nucleotide metabolism	87
+d__Bacteria	p__Chloroflexota	Metabolism	Nucleotide metabolism	11986
+d__Bacteria	p__Cyanobacteriota	Metabolism	Nucleotide metabolism	68
+d__Bacteria	p__Deinococcota	Metabolism	Nucleotide metabolism	214
+d__Bacteria	p__Desulfobacterota	Metabolism	Nucleotide metabolism	2713
+d__Bacteria	p__Desulfobacterota_B	Metabolism	Nucleotide metabolism	1521
+d__Bacteria	p__Desulfobacterota_E	Metabolism	Nucleotide metabolism	317
+d__Bacteria	p__Desulfobacterota_G	Metabolism	Nucleotide metabolism	137
+d__Bacteria	p__Edwardsbacteria	Metabolism	Nucleotide metabolism	88
+d__Bacteria	p__Eisenbacteria	Metabolism	Nucleotide metabolism	820
+d__Bacteria	p__Fermentibacterota	Metabolism	Nucleotide metabolism	68
+d__Bacteria	p__Fibrobacterota	Metabolism	Nucleotide metabolism	69
+d__Bacteria	p__Gemmatimonadota	Metabolism	Nucleotide metabolism	6920
+d__Bacteria	p__Hydrogenedentota	Metabolism	Nucleotide metabolism	203
+d__Bacteria	p__Joyebacterota	Metabolism	Nucleotide metabolism	81
+d__Bacteria	p__Krumholzibacteriota	Metabolism	Nucleotide metabolism	438
+d__Bacteria	p__Margulisbacteria	Metabolism	Nucleotide metabolism	64
+d__Bacteria	p__Methylomirabilota	Metabolism	Nucleotide metabolism	2153
+d__Bacteria	p__Myxococcota	Metabolism	Nucleotide metabolism	5069
+d__Bacteria	p__Myxococcota_A	Metabolism	Nucleotide metabolism	128
+d__Bacteria	p__Nitrospirota	Metabolism	Nucleotide metabolism	1184
+d__Bacteria	p__Omnitrophota	Metabolism	Nucleotide metabolism	248
+d__Bacteria	p__Orphanbacterota	Metabolism	Nucleotide metabolism	89
+d__Bacteria	p__Patescibacteriota	Metabolism	Nucleotide metabolism	1250
+d__Bacteria	p__Planctomycetota	Metabolism	Nucleotide metabolism	2459
+d__Bacteria	p__Pseudomonadota	Metabolism	Nucleotide metabolism	39119
+d__Bacteria	p__PUNC01	Metabolism	Nucleotide metabolism	69
+d__Bacteria	p__Spirochaetota	Metabolism	Nucleotide metabolism	202
+d__Bacteria	p__Sumerlaeota	Metabolism	Nucleotide metabolism	180
+d__Bacteria	p__Tectomicrobia	Metabolism	Nucleotide metabolism	464
+d__Bacteria	p__UBA1439	Metabolism	Nucleotide metabolism	53
+d__Bacteria	p__Verrucomicrobiota	Metabolism	Nucleotide metabolism	3650
+d__Bacteria	p__Vulcanimicrobiota	Metabolism	Nucleotide metabolism	517
+d__Bacteria	p__WOR-3	Metabolism	Nucleotide metabolism	129
+d__Bacteria	p__Zhuqueibacterota	Metabolism	Nucleotide metabolism	128
+d__Bacteria	p__Zixibacteria	Metabolism	Nucleotide metabolism	425
+d__Archaea	p__Aenigmatarchaeota	Metabolism	Xenobiotics biodegradation and metabolism	8
+d__Archaea	p__Asgardarchaeota	Metabolism	Xenobiotics biodegradation and metabolism	97
+d__Archaea	p__Halobacteriota	Metabolism	Xenobiotics biodegradation and metabolism	177
+d__Archaea	p__Methanobacteriota	Metabolism	Xenobiotics biodegradation and metabolism	20
+d__Archaea	p__Nanobdellota	Metabolism	Xenobiotics biodegradation and metabolism	50
+d__Archaea	p__SpSt-1190	Metabolism	Xenobiotics biodegradation and metabolism	10
+d__Archaea	p__Thermoplasmatota	Metabolism	Xenobiotics biodegradation and metabolism	246
+d__Archaea	p__Thermoproteota	Metabolism	Xenobiotics biodegradation and metabolism	1673
+d__Bacteria	p__	Metabolism	Xenobiotics biodegradation and metabolism	17
+d__Bacteria	p__4484-113	Metabolism	Xenobiotics biodegradation and metabolism	19
+d__Bacteria	p__Acidobacteriota	Metabolism	Xenobiotics biodegradation and metabolism	11123
+d__Bacteria	p__Actinomycetota	Metabolism	Xenobiotics biodegradation and metabolism	28967
+d__Bacteria	p__Armatimonadota	Metabolism	Xenobiotics biodegradation and metabolism	77
+d__Bacteria	p__Babelota	Metabolism	Xenobiotics biodegradation and metabolism	20
+d__Bacteria	p__Bacillota	Metabolism	Xenobiotics biodegradation and metabolism	368
+d__Bacteria	p__Bacteroidota	Metabolism	Xenobiotics biodegradation and metabolism	4156
+d__Bacteria	p__Bacteroidota_A	Metabolism	Xenobiotics biodegradation and metabolism	325
+d__Bacteria	p__Bdellovibrionota	Metabolism	Xenobiotics biodegradation and metabolism	64
+d__Bacteria	p__Calditrichota	Metabolism	Xenobiotics biodegradation and metabolism	54
+d__Bacteria	p__Campylobacterota	Metabolism	Xenobiotics biodegradation and metabolism	67
+d__Bacteria	p__Chlamydiota	Metabolism	Xenobiotics biodegradation and metabolism	27
+d__Bacteria	p__Chloroflexota	Metabolism	Xenobiotics biodegradation and metabolism	7322
+d__Bacteria	p__Cyanobacteriota	Metabolism	Xenobiotics biodegradation and metabolism	37
+d__Bacteria	p__Deinococcota	Metabolism	Xenobiotics biodegradation and metabolism	75
+d__Bacteria	p__Desulfobacterota	Metabolism	Xenobiotics biodegradation and metabolism	2030
+d__Bacteria	p__Desulfobacterota_B	Metabolism	Xenobiotics biodegradation and metabolism	2563
+d__Bacteria	p__Desulfobacterota_E	Metabolism	Xenobiotics biodegradation and metabolism	212
+d__Bacteria	p__Desulfobacterota_G	Metabolism	Xenobiotics biodegradation and metabolism	90
+d__Bacteria	p__Edwardsbacteria	Metabolism	Xenobiotics biodegradation and metabolism	25
+d__Bacteria	p__Eisenbacteria	Metabolism	Xenobiotics biodegradation and metabolism	448
+d__Bacteria	p__Fermentibacterota	Metabolism	Xenobiotics biodegradation and metabolism	15
+d__Bacteria	p__Fibrobacterota	Metabolism	Xenobiotics biodegradation and metabolism	26
+d__Bacteria	p__Gemmatimonadota	Metabolism	Xenobiotics biodegradation and metabolism	3731
+d__Bacteria	p__Hydrogenedentota	Metabolism	Xenobiotics biodegradation and metabolism	153
+d__Bacteria	p__Joyebacterota	Metabolism	Xenobiotics biodegradation and metabolism	28
+d__Bacteria	p__Krumholzibacteriota	Metabolism	Xenobiotics biodegradation and metabolism	210
+d__Bacteria	p__Margulisbacteria	Metabolism	Xenobiotics biodegradation and metabolism	15
+d__Bacteria	p__Methylomirabilota	Metabolism	Xenobiotics biodegradation and metabolism	2536
+d__Bacteria	p__Myxococcota	Metabolism	Xenobiotics biodegradation and metabolism	4543
+d__Bacteria	p__Myxococcota_A	Metabolism	Xenobiotics biodegradation and metabolism	227
+d__Bacteria	p__Nitrospirota	Metabolism	Xenobiotics biodegradation and metabolism	679
+d__Bacteria	p__Omnitrophota	Metabolism	Xenobiotics biodegradation and metabolism	50
+d__Bacteria	p__Orphanbacterota	Metabolism	Xenobiotics biodegradation and metabolism	31
+d__Bacteria	p__Patescibacteriota	Metabolism	Xenobiotics biodegradation and metabolism	237
+d__Bacteria	p__Planctomycetota	Metabolism	Xenobiotics biodegradation and metabolism	1097
+d__Bacteria	p__Pseudomonadota	Metabolism	Xenobiotics biodegradation and metabolism	39968
+d__Bacteria	p__PUNC01	Metabolism	Xenobiotics biodegradation and metabolism	23
+d__Bacteria	p__Spirochaetota	Metabolism	Xenobiotics biodegradation and metabolism	78
+d__Bacteria	p__Sumerlaeota	Metabolism	Xenobiotics biodegradation and metabolism	68
+d__Bacteria	p__Tectomicrobia	Metabolism	Xenobiotics biodegradation and metabolism	612
+d__Bacteria	p__UBA1439	Metabolism	Xenobiotics biodegradation and metabolism	20
+d__Bacteria	p__Verrucomicrobiota	Metabolism	Xenobiotics biodegradation and metabolism	1303
+d__Bacteria	p__Vulcanimicrobiota	Metabolism	Xenobiotics biodegradation and metabolism	295
+d__Bacteria	p__WOR-3	Metabolism	Xenobiotics biodegradation and metabolism	46
+d__Bacteria	p__Zhuqueibacterota	Metabolism	Xenobiotics biodegradation and metabolism	41
+d__Bacteria	p__Zixibacteria	Metabolism	Xenobiotics biodegradation and metabolism	187

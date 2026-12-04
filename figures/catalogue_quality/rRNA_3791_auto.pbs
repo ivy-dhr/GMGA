@@ -1,0 +1,488 @@
+#PBS -N rRNA_3791_auto
+#PBS -q P512
+#PBS -l nodes=1:ppn=16
+#PBS -l mem=64gb
+#PBS -l walltime=120:00:00
+#PBS -j oe
+#PBS -o /public/home/zxy/blacksoil_work/fastp/Refinement/RNA_3791/rRNA_3791_auto.log
+
+set -eo pipefail
+
+echo "============================================================"
+echo "Barrnap rRNA prediction for 3791 MAGs"
+echo "Automatic Bacteria / Archaea model selection"
+echo "Start : $(date)"
+echo "Node  : $(hostname)"
+echo "============================================================"
+
+
+# ============================================================
+# Paths
+# ============================================================
+
+WORKDIR="/public/home/zxy/blacksoil_work/fastp/Refinement"
+
+GENOMEDIR="${WORKDIR}/3791_mags_all"
+
+OUTDIR="${WORKDIR}/RNA_3791"
+
+RRNADIR="${OUTDIR}/rrna_fasta"
+
+SUMMARY="${OUTDIR}/rRNA_count.tsv"
+
+DOMAIN_TABLE="${OUTDIR}/MAG_domain.tsv"
+
+
+# GTDB-Tk results
+GTDB_CLASSIFY="/public/home/zxy/blacksoil_work/fastp/bylw/MAGs/GTDB226/classify"
+
+BAC_SUMMARY="${GTDB_CLASSIFY}/gtdbtk.bac120.summary.tsv"
+ARC_SUMMARY="${GTDB_CLASSIFY}/gtdbtk.ar53.summary.tsv"
+
+
+mkdir -p "$OUTDIR"
+mkdir -p "$RRNADIR"
+
+
+# ============================================================
+# Activate barrnap
+# ============================================================
+
+source /public/home/lcy/miniconda3/bin/activate
+conda activate barrnap
+
+echo
+echo "Barrnap:"
+which barrnap
+barrnap --version || true
+
+
+# ============================================================
+# Count MAGs
+# ============================================================
+
+N=$(find "$GENOMEDIR" \
+    -maxdepth 1 \
+    -type f \
+    \( -name "*.fa" -o -name "*.fasta" -o -name "*.fna" \) \
+    | wc -l)
+
+echo
+echo "MAG fasta files found: $N"
+
+if [ "$N" -eq 0 ]; then
+    echo "ERROR: no MAG fasta files found"
+    exit 1
+fi
+
+
+# ============================================================
+# Build genome -> domain table from GTDB-Tk
+#
+# GTDB summary:
+# column 1 = user_genome
+# ============================================================
+
+echo -e "Genome\tDomain" > "$DOMAIN_TABLE"
+
+if [ -s "$BAC_SUMMARY" ]; then
+
+    awk -F'\t' '
+        NR > 1 && $1 != "" {
+            print $1 "\tBacteria"
+        }
+    ' "$BAC_SUMMARY" \
+    >> "$DOMAIN_TABLE"
+
+fi
+
+
+if [ -s "$ARC_SUMMARY" ]; then
+
+    awk -F'\t' '
+        NR > 1 && $1 != "" {
+            print $1 "\tArchaea"
+        }
+    ' "$ARC_SUMMARY" \
+    >> "$DOMAIN_TABLE"
+
+fi
+
+
+# Remove duplicates
+{
+    head -1 "$DOMAIN_TABLE"
+
+    tail -n +2 "$DOMAIN_TABLE" \
+    | sort -u
+
+} > "${DOMAIN_TABLE}.tmp"
+
+mv "${DOMAIN_TABLE}.tmp" "$DOMAIN_TABLE"
+
+
+echo
+echo "GTDB domain assignments available:"
+
+echo -n "Bacteria: "
+awk -F'\t' 'NR>1 && $2=="Bacteria"{n++} END{print n+0}' "$DOMAIN_TABLE"
+
+echo -n "Archaea : "
+awk -F'\t' 'NR>1 && $2=="Archaea"{n++} END{print n+0}' "$DOMAIN_TABLE"
+
+
+# ============================================================
+# Prepare final summary
+# ============================================================
+
+echo -e \
+"Genome\tDomain\tBarrnap_model\tNum_16S\tNum_23S\tNum_5S\tPass_rRNA" \
+> "$SUMMARY"
+
+
+# ============================================================
+# Function: count rRNA
+# ============================================================
+
+count_rrna () {
+
+    local FILE="$1"
+
+    if [ ! -s "$FILE" ]; then
+        echo "0 0 0"
+        return
+    fi
+
+    local N16
+    local N23
+    local N5
+
+    N16=$(grep -c "^>16S" "$FILE" || true)
+    N23=$(grep -c "^>23S" "$FILE" || true)
+    N5=$(grep -c "^>5S" "$FILE" || true)
+
+    echo "$N16 $N23 $N5"
+}
+
+
+# ============================================================
+# Run barrnap
+# ============================================================
+
+find "$GENOMEDIR" \
+    -maxdepth 1 \
+    -type f \
+    \( -name "*.fa" -o -name "*.fasta" -o -name "*.fna" \) \
+    -print0 \
+| sort -z \
+| while IFS= read -r -d '' fa
+
+do
+
+    filename=$(basename "$fa")
+
+    case "$filename" in
+
+        *.fasta)
+            base="${filename%.fasta}"
+            ;;
+
+        *.fna)
+            base="${filename%.fna}"
+            ;;
+
+        *.fa)
+            base="${filename%.fa}"
+            ;;
+
+    esac
+
+
+    echo
+    echo "============================================================"
+    echo "Processing: $base"
+    echo "Time      : $(date)"
+    echo "============================================================"
+
+
+    # ========================================================
+    # Check GTDB domain
+    # ========================================================
+
+    DOMAIN=$(awk -F'\t' \
+        -v id="$base" \
+        '$1==id {print $2; exit}' \
+        "$DOMAIN_TABLE")
+
+
+    FINAL_RRNA="${RRNADIR}/${base}.rrna.fa"
+
+
+    # ========================================================
+    # Known Bacteria
+    # ========================================================
+
+    if [ "$DOMAIN" = "Bacteria" ]; then
+
+        MODEL="bac"
+
+        barrnap \
+            --quiet \
+            -k bac \
+            "$fa" \
+            --outseq "$FINAL_RRNA"
+
+        read N16 N23 N5 <<< "$(count_rrna "$FINAL_RRNA")"
+
+
+    # ========================================================
+    # Known Archaea
+    # ========================================================
+
+    elif [ "$DOMAIN" = "Archaea" ]; then
+
+        MODEL="arc"
+
+        barrnap \
+            --quiet \
+            -k arc \
+            "$fa" \
+            --outseq "$FINAL_RRNA"
+
+        read N16 N23 N5 <<< "$(count_rrna "$FINAL_RRNA")"
+
+
+    # ========================================================
+    # No GTDB classification available
+    #
+    # Run both bac and arc models.
+    # Select model based on number of expected rRNA types,
+    # then total rRNA count.
+    # ========================================================
+
+    else
+
+        DOMAIN="Unknown"
+
+        BAC_TMP="${RRNADIR}/${base}.bac.tmp.fa"
+        ARC_TMP="${RRNADIR}/${base}.arc.tmp.fa"
+
+        barrnap \
+            --quiet \
+            -k bac \
+            "$fa" \
+            --outseq "$BAC_TMP"
+
+        barrnap \
+            --quiet \
+            -k arc \
+            "$fa" \
+            --outseq "$ARC_TMP"
+
+
+        read B16 B23 B5 <<< "$(count_rrna "$BAC_TMP")"
+        read A16 A23 A5 <<< "$(count_rrna "$ARC_TMP")"
+
+
+        # Number of rRNA TYPES detected
+        B_TYPES=0
+        A_TYPES=0
+
+        [ "$B16" -ge 1 ] && B_TYPES=$((B_TYPES + 1))
+        [ "$B23" -ge 1 ] && B_TYPES=$((B_TYPES + 1))
+        [ "$B5"  -ge 1 ] && B_TYPES=$((B_TYPES + 1))
+
+        [ "$A16" -ge 1 ] && A_TYPES=$((A_TYPES + 1))
+        [ "$A23" -ge 1 ] && A_TYPES=$((A_TYPES + 1))
+        [ "$A5"  -ge 1 ] && A_TYPES=$((A_TYPES + 1))
+
+
+        # Total rRNA genes
+        B_TOTAL=$((B16 + B23 + B5))
+        A_TOTAL=$((A16 + A23 + A5))
+
+
+        # ----------------------------------------------------
+        # Select best model
+        #
+        # Priority 1:
+        # More distinct rRNA types (16S/23S/5S)
+        #
+        # Priority 2:
+        # More total rRNA hits
+        #
+        # Tie:
+        # default bac, but marked as inferred
+        # ----------------------------------------------------
+
+        if [ "$A_TYPES" -gt "$B_TYPES" ]; then
+
+            MODEL="arc_inferred"
+
+            N16="$A16"
+            N23="$A23"
+            N5="$A5"
+
+            mv "$ARC_TMP" "$FINAL_RRNA"
+            rm -f "$BAC_TMP"
+
+            DOMAIN="Archaea_inferred"
+
+
+        elif [ "$B_TYPES" -gt "$A_TYPES" ]; then
+
+            MODEL="bac_inferred"
+
+            N16="$B16"
+            N23="$B23"
+            N5="$B5"
+
+            mv "$BAC_TMP" "$FINAL_RRNA"
+            rm -f "$ARC_TMP"
+
+            DOMAIN="Bacteria_inferred"
+
+
+        elif [ "$A_TOTAL" -gt "$B_TOTAL" ]; then
+
+            MODEL="arc_inferred"
+
+            N16="$A16"
+            N23="$A23"
+            N5="$A5"
+
+            mv "$ARC_TMP" "$FINAL_RRNA"
+            rm -f "$BAC_TMP"
+
+            DOMAIN="Archaea_inferred"
+
+
+        else
+
+            MODEL="bac_inferred"
+
+            N16="$B16"
+            N23="$B23"
+            N5="$B5"
+
+            mv "$BAC_TMP" "$FINAL_RRNA"
+            rm -f "$ARC_TMP"
+
+            DOMAIN="Bacteria_inferred"
+
+        fi
+
+    fi
+
+
+    # ========================================================
+    # MIMAG rRNA criterion
+    # Need all three:
+    # 16S >= 1
+    # 23S >= 1
+    # 5S  >= 1
+    # ========================================================
+
+    if [ "$N16" -ge 1 ] && \
+       [ "$N23" -ge 1 ] && \
+       [ "$N5" -ge 1 ]; then
+
+        PASS="YES"
+
+    else
+
+        PASS="NO"
+
+    fi
+
+
+    # ========================================================
+    # Write summary
+    # ========================================================
+
+    echo -e \
+"${base}\t${DOMAIN}\t${MODEL}\t${N16}\t${N23}\t${N5}\t${PASS}" \
+    >> "$SUMMARY"
+
+
+    echo "Domain : $DOMAIN"
+    echo "Model  : $MODEL"
+    echo "16S    : $N16"
+    echo "23S    : $N23"
+    echo "5S     : $N5"
+    echo "Pass   : $PASS"
+
+done
+
+
+# ============================================================
+# Final statistics
+# ============================================================
+
+echo
+echo "============================================================"
+echo "FINAL SUMMARY"
+echo "============================================================"
+
+echo -n "Total MAGs analysed: "
+tail -n +2 "$SUMMARY" | wc -l
+
+
+echo -n "Bacteria (GTDB): "
+awk -F'\t' \
+'NR>1 && $2=="Bacteria"{n++} END{print n+0}' \
+"$SUMMARY"
+
+
+echo -n "Archaea (GTDB): "
+awk -F'\t' \
+'NR>1 && $2=="Archaea"{n++} END{print n+0}' \
+"$SUMMARY"
+
+
+echo -n "Bacteria inferred: "
+awk -F'\t' \
+'NR>1 && $2=="Bacteria_inferred"{n++} END{print n+0}' \
+"$SUMMARY"
+
+
+echo -n "Archaea inferred: "
+awk -F'\t' \
+'NR>1 && $2=="Archaea_inferred"{n++} END{print n+0}' \
+"$SUMMARY"
+
+
+echo -n "MAGs with 16S: "
+awk -F'\t' \
+'NR>1 && $4>=1{n++} END{print n+0}' \
+"$SUMMARY"
+
+
+echo -n "MAGs with 23S: "
+awk -F'\t' \
+'NR>1 && $5>=1{n++} END{print n+0}' \
+"$SUMMARY"
+
+
+echo -n "MAGs with 5S: "
+awk -F'\t' \
+'NR>1 && $6>=1{n++} END{print n+0}' \
+"$SUMMARY"
+
+
+echo -n "MAGs with 16S+23S+5S: "
+awk -F'\t' \
+'NR>1 && $7=="YES"{n++} END{print n+0}' \
+"$SUMMARY"
+
+
+echo
+echo "Summary file:"
+echo "$SUMMARY"
+
+echo
+echo "============================================================"
+echo "SUCCESS_RRNA_3791_AUTO"
+echo "Finish: $(date)"
+echo "============================================================"
+

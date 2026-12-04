@@ -1,0 +1,12 @@
+#PBS -q debug
+#PBS -N {name}
+#PBS -j oe
+#PBS -l walltime=100:00:00
+#PBS -l nodes=1:ppn={ppn}
+#PBS -l mem={mem}
+export PATH="/public/home/zyz/miniconda3/bin:$PATH"
+cd $PBS_O_WORKDIR
+echo my job id is $PBS_JOBID | tee  targets.log
+echo begin time is `date` | tee -a  targets.log
+{command}
+echo end time is `date` | tee -a  targets.log
